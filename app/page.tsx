@@ -16,7 +16,7 @@ const EXCLUDED_FROM_FILTER = new Set([
   'Angie Bompensiero',
   'Brendan Filone',
   'Raymond Curto',
-  'Meadow Soprano',
+
   'Rosalie Aprile',
   'Bakery worker',
   'Da Lux',

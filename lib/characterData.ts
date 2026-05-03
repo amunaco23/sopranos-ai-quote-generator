@@ -24,6 +24,7 @@ export const CHARACTER_IMAGES: Record<string, string> = {
   'Bobby Bacala': '/Bobby.png',
   'Feech La Manna': '/Feech.png',
   'Carmela Soprano': '/Carmela.png',
+  'Meadow Soprano': '/Meadow.png',
   'Eugene Pontecorvo': '/Eugene.png',
   'Mikey Palmice': '/Mikey.png',
 };

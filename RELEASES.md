@@ -1,5 +1,22 @@
 # sopranos-ai-quote-generator — Releases
 
+## May 3, 2026 — Quote DB: 487 quotes + Meadow Soprano added to filters
+**Shipped:** 10:30 PM CT
+
+### What shipped
+- Added Meadow Soprano to character filter row and View All grid (was previously excluded pending image)
+- Added 40 new quotes extracted from Reddit (IDs 448–487) — Paulie Gualtieri (14), Christopher Moltisanti (13), Uncle Junior (13)
+  - Notable additions: Pine Barrens quotes, "Hasidim but I don't believe em", Christopher's intervention, "He was gay, Gary Cooper?", Junior's "cunt hair" quote, "The feds are so far up my ass I can taste Brylcreem", and more
+- Total quote count: 447 → 487
+
+### Stack
+- Modified: `data/quotes.json` — 40 quotes added (IDs 448–487), 487 total
+- Modified: `lib/characterData.ts` — added Meadow Soprano image mapping
+- Modified: `app/page.tsx` — removed Meadow Soprano from EXCLUDED_FROM_FILTER
+- Added: `public/Meadow.png`
+
+---
+
 ## May 3, 2026 — Quote DB: 447 quotes + Carmine character split
 **Shipped:** 10:00 PM CT
 
