@@ -1,5 +1,20 @@
 # sopranos-ai-quote-generator — Releases
 
+## May 3, 2026 — Quote DB: 447 quotes + Carmine character split
+**Shipped:** 10:00 PM CT
+
+### What shipped
+- Replaced quote database with updated CSV — 275 → 447 quotes, adding new characters: Richie Aprile, Big Pussy Bonpensiero, Feech La Manna, Johnny Sack, Phil Leotardo, Adriana La Cerva, Furio Giunta, Tony Blundetto, Artie Bucco, Hesh Rabkin, Meadow Soprano, AJ Soprano, Vito Spatafore, and more
+- Split Carmine characters: Little Carmine Lupertazzi → `LittleCarmine.png`, Carmine Lupertazzi (Sr.) pre-wired with `CarmineLupertazzi.png` — ready for quotes
+
+### Stack
+- Replaced: `data/quotes.json` — 447 quotes (up from 275)
+- Modified: `lib/characterData.ts` — updated Little Carmine image path, added Carmine Lupertazzi entry
+- Added: `public/LittleCarmine.png`, `public/CarmineLupertazzi.png`
+- Removed: `public/Carmine.png`
+
+---
+
 ## May 2, 2026 — Quote DB: Rename Carmine + 17 new quotes
 **Shipped:** 12:10 AM CT
 
