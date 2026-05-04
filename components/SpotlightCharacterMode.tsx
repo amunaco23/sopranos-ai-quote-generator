@@ -91,7 +91,7 @@ function CharacterGridCell({ name, onClick, animationDelay = 0 }: { name: string
           )}
         </button>
       </BorderBeam>
-      <span className="text-[11px] text-[#888] text-center leading-tight">{firstName}</span>
+      <span className="text-[11px] text-[#888] text-center leading-tight font-bold">{firstName}</span>
     </div>
   );
 }
@@ -217,7 +217,7 @@ export default function SpotlightCharacterMode({ allCharacters, quoteCounts, all
                 </div>
               </BorderBeam>
               <div>
-                <p className="text-white text-xl font-semibold leading-tight">{selectedChar}</p>
+                <p className="text-white text-xl font-bold leading-tight">{selectedChar}</p>
                 <p className="text-[#555] text-sm mt-1">
                   {quoteCounts[selectedChar] ?? characterQuotes.length} quote{(quoteCounts[selectedChar] ?? characterQuotes.length) !== 1 ? 's' : ''}
                 </p>
