@@ -1,5 +1,19 @@
 # sopranos-ai-quote-generator — Releases
 
+## May 4, 2026 — Font: Fira Mono site-wide, bold character names
+**Shipped:** 2:00 PM CT
+
+### What shipped
+- Updated site-wide font to Fira Mono (Google Font, self-hosted via next/font)
+- Character names in View All grid labels are now bold
+- Character name in spotlight hero (per-character quote view) is now bold
+
+### Stack
+- Modified: `app/layout.tsx` — Fira Mono via `next/font/google`, weights 400/500/700
+- Modified: `components/SpotlightCharacterMode.tsx` — `font-bold` on grid labels and hero name
+
+---
+
 ## May 4, 2026 — AFM-178/176/177/179: Quote matching fix, View All animation, back button
 **Shipped:** 1:10 PM CT
 
