@@ -91,6 +91,11 @@ body {
   to   { opacity: 1; transform: translateY(0); }
 }
 
+@keyframes gridCellIn {
+  from { opacity: 0; transform: translateY(18px) scale(0.92); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
 /* Character grid — 3 tight columns on mobile, auto-fill on desktop */
 .character-grid {
   display: grid;

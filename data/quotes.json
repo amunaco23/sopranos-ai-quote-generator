@@ -7,7 +7,10 @@
       "season": 2,
       "episode": 6,
       "tags": [
-        "money"
+        "money",
+        "gambling",
+        "accountability",
+        "tough love"
       ]
     },
     {
@@ -17,7 +20,9 @@
       "season": 3,
       "episode": 3,
       "tags": [
-        "food"
+        "food",
+        "crude humor",
+        "one-liner"
       ]
     },
     {
@@ -27,7 +32,10 @@
       "season": 6,
       "episode": 1,
       "tags": [
-        "comedy"
+        "comedy",
+        "one-liner",
+        "dismissal",
+        "deadpan"
       ]
     },
     {
@@ -38,7 +46,8 @@
       "episode": 9,
       "tags": [
         "nature",
-        "animals"
+        "animals",
+        "comedy"
       ]
     },
     {
@@ -48,7 +57,10 @@
       "season": 2,
       "episode": 7,
       "tags": [
-        "technology"
+        "technology",
+        "therapy",
+        "crude humor",
+        "mental health"
       ]
     },
     {
@@ -58,7 +70,10 @@
       "season": 2,
       "episode": 7,
       "tags": [
-        "religion"
+        "religion",
+        "crude humor",
+        "morality",
+        "one-liner"
       ]
     },
     {
@@ -68,7 +83,10 @@
       "season": 2,
       "episode": 6,
       "tags": [
-        "conversation"
+        "conversation",
+        "negativity",
+        "resentment",
+        "self-pity"
       ]
     },
     {
@@ -76,7 +94,10 @@
       "text": "Brandy, go sit on a tuffet.",
       "character": "Tony Soprano",
       "tags": [
-        "comedy"
+        "comedy",
+        "dismissal",
+        "absurd humor",
+        "one-liner"
       ]
     },
     {
@@ -87,7 +108,8 @@
       "episode": 10,
       "tags": [
         "religion",
-        "place"
+        "place",
+        "morality"
       ]
     },
     {
@@ -95,7 +117,9 @@
       "text": "Can’t catch a break.",
       "character": "Tony Soprano",
       "tags": [
-        "negativity"
+        "negativity",
+        "frustration",
+        "self-pity"
       ]
     },
     {
@@ -105,7 +129,10 @@
       "season": 4,
       "episode": 5,
       "tags": [
-        "comedy"
+        "comedy",
+        "frustration",
+        "family",
+        "one-liner"
       ]
     },
     {
@@ -114,7 +141,9 @@
       "character": "Carmela Soprano",
       "tags": [
         "insult",
-        "crude humor"
+        "crude humor",
+        "love",
+        "one-liner"
       ]
     },
     {
@@ -124,7 +153,9 @@
       "season": 6,
       "episode": 1,
       "tags": [
-        "comedy"
+        "comedy",
+        "one-liner",
+        "dark humor"
       ]
     },
     {
@@ -137,7 +168,9 @@
         "power",
         "respect",
         "business",
-        "status"
+        "status",
+        "mob protocol",
+        "work"
       ]
     },
     {
@@ -149,7 +182,9 @@
       "tags": [
         "power",
         "respect",
-        "comedy"
+        "comedy",
+        "identity",
+        "one-liner"
       ]
     },
     {
@@ -160,19 +195,36 @@
       "episode": 10,
       "tags": [
         "depression",
-        "mental health"
+        "mental health",
+        "therapy",
+        "anger",
+        "frustration",
+        "one-liner"
       ]
     },
     {
       "id": 17,
-      "text": "Even a broken clock is right twice a day.",
+      "text": "Don't you love me?",
       "character": "Tony Soprano",
       "tags": [
-        "comedy"
+        "love",
+        "vulnerability",
+        "family",
+        "relationships"
       ]
     },
     {
       "id": 18,
+      "text": "Even a broken clock is right twice a day.",
+      "character": "Tony Soprano",
+      "tags": [
+        "comedy",
+        "optimism",
+        "advice"
+      ]
+    },
+    {
+      "id": 19,
       "text": "Everybody knows you’ve been the biggest fucking cooze-hound around for the past 4-5 years. Your midlife crisis, you’d fuck a catcher’s mitt.",
       "character": "Christopher Moltisanti",
       "season": 5,
@@ -185,34 +237,41 @@
       ]
     },
     {
-      "id": 19,
+      "id": 20,
       "text": "Everything we see and experience is not all there is.",
       "character": "Tony Soprano",
       "tags": [
-        "comedy"
-      ]
-    },
-    {
-      "id": 20,
-      "text": "Fear knocked on the door. Faith answered. There was no one there.",
-      "character": "Christopher Moltisanti",
-      "tags": [
-        "religion"
+        "comedy",
+        "negativity",
+        "philosophy",
+        "existential"
       ]
     },
     {
       "id": 21,
+      "text": "Fear knocked on the door. Faith answered. There was no one there.",
+      "character": "Christopher Moltisanti",
+      "tags": [
+        "religion",
+        "optimism",
+        "advice",
+        "morality"
+      ]
+    },
+    {
+      "id": 22,
       "text": "Focus on the good times.",
       "character": "Tony Soprano",
       "season": 6,
       "episode": 21,
       "tags": [
         "optimism",
-        "self-help"
+        "self-help",
+        "advice"
       ]
     },
     {
-      "id": 22,
+      "id": 23,
       "text": "Fuck him. I hope that parasite eats his asshole out.",
       "character": "Christopher Moltisanti",
       "season": 6,
@@ -222,11 +281,14 @@
         "self-help",
         "insult",
         "crude humor",
-        "nature"
+        "nature",
+        "advice",
+        "anger",
+        "frustration"
       ]
     },
     {
-      "id": 23,
+      "id": 24,
       "text": "Fuck you want, a boutonniere?",
       "character": "Uncle Junior",
       "season": 6,
@@ -234,27 +296,36 @@
       "tags": [
         "insult",
         "crude humor",
-        "clothes"
-      ]
-    },
-    {
-      "id": 24,
-      "text": "Fucking depressing.",
-      "character": "Paulie Gualtieri",
-      "tags": [
-        "negativity"
+        "clothes",
+        "one-liner",
+        "dark humor",
+        "comedy"
       ]
     },
     {
       "id": 25,
-      "text": "Get your hearing checked.",
+      "text": "Fucking depressing.",
       "character": "Paulie Gualtieri",
       "tags": [
-        "health"
+        "negativity",
+        "comedy",
+        "crude humor",
+        "mental health",
+        "one-liner"
       ]
     },
     {
       "id": 26,
+      "text": "Get your hearing checked.",
+      "character": "Paulie Gualtieri",
+      "tags": [
+        "health",
+        "comedy",
+        "one-liner"
+      ]
+    },
+    {
+      "id": 27,
       "text": "Go shit in your hat.",
       "character": "Uncle Junior",
       "season": 5,
@@ -262,43 +333,54 @@
       "tags": [
         "insult",
         "crude humor",
-        "clothes"
+        "clothes",
+        "one-liner",
+        "dark humor"
       ]
     },
     {
-      "id": 27,
+      "id": 28,
       "text": "Goddamn motherfucking orange peel beef!",
       "character": "Tony Soprano",
       "season": 4,
       "episode": 13,
       "tags": [
         "food",
-        "comedy"
+        "comedy",
+        "crude humor",
+        "anger",
+        "frustration",
+        "one-liner"
       ]
     },
     {
-      "id": 28,
+      "id": 29,
       "text": "Grab a sandwich and we’ll talk later… I mean, you’re staying over, right?",
       "character": "Tony Soprano",
       "season": 1,
       "episode": 12,
       "tags": [
         "food",
-        "conversation"
+        "conversation",
+        "hospitality",
+        "family"
       ]
     },
     {
-      "id": 29,
+      "id": 30,
       "text": "Green Grove is a retirement community!",
       "character": "Tony Soprano",
       "season": 1,
       "episode": 1,
       "tags": [
-        "place"
+        "place",
+        "family",
+        "denial",
+        "aging"
       ]
     },
     {
-      "id": 30,
+      "id": 31,
       "text": "Harry Winston, baby! More carrots than Bugs Bunny.",
       "character": "Christopher Moltisanti",
       "season": 4,
@@ -310,7 +392,7 @@
       ]
     },
     {
-      "id": 31,
+      "id": 32,
       "text": "He’s an emotional wreck, Tony! So seeing a pair of tits is gonna send him over the edge?",
       "character": "Carmela Soprano",
       "season": 6,
@@ -324,38 +406,45 @@
       ]
     },
     {
-      "id": 32,
+      "id": 33,
       "text": "His brother was worse!",
       "character": "Hesh Rabkin",
       "season": 3,
       "episode": 2,
       "tags": [
-        "comedy"
+        "comedy",
+        "family",
+        "one-liner"
       ]
     },
     {
-      "id": 33,
+      "id": 34,
       "text": "Hope comes in many forms.",
       "character": "Dr. Jennifer Melfi",
       "season": 1,
       "episode": 1,
       "tags": [
         "optimism",
-        "self-help"
+        "self-help",
+        "therapy",
+        "advice"
       ]
     },
     {
-      "id": 34,
+      "id": 35,
       "text": "I am here! I have things to say!",
       "character": "Carmela Soprano",
       "season": 4,
       "episode": 13,
       "tags": [
-        "comedy"
+        "comedy",
+        "conversation",
+        "defiance",
+        "one-liner"
       ]
     },
     {
-      "id": 35,
+      "id": 36,
       "text": "I been dreaming of that fucking lo mein all the way the fuck over here. Now, who came in here and ate my shit?",
       "character": "Tony Soprano",
       "season": 3,
@@ -367,7 +456,7 @@
       ]
     },
     {
-      "id": 36,
+      "id": 37,
       "text": "I can’t find Pussy anywhere! Nobody knows anything!",
       "character": "Tony Soprano",
       "season": 1,
@@ -375,42 +464,51 @@
       "tags": [
         "insult",
         "crude humor",
-        "sex"
+        "sex",
+        "one-liner"
       ]
     },
     {
-      "id": 37,
+      "id": 38,
       "text": "I'd rather they hold a pillow over my face.",
       "character": "Tony Soprano",
       "season": 6,
       "episode": 1,
       "tags": [
-        "health"
+        "health",
+        "death",
+        "dark humor",
+        "grief"
       ]
     },
     {
-      "id": 38,
+      "id": 39,
       "text": "I don’t care how close you are: in the end, your friends are gonna let you down. Family. They’re the only ones you can depend on.",
       "character": "Tony Soprano",
       "tags": [
         "family",
         "trust",
-        "negativity"
+        "negativity",
+        "loyalty",
+        "conversation",
+        "betrayal"
       ]
     },
     {
-      "id": 39,
+      "id": 40,
       "text": "I find I have to be the sad clown: laughing on the outside, crying on the inside.",
       "character": "Tony Soprano",
       "season": 1,
       "episode": 1,
       "tags": [
         "depression",
-        "mental health"
+        "mental health",
+        "identity",
+        "vulnerability"
       ]
     },
     {
-      "id": 40,
+      "id": 41,
       "text": "I fuckin’ love cheese at my feet! I stick motherfucking Provolone in my socks at night so they’ll smell your sister’s crotch in the morning!",
       "character": "Silvio Dante",
       "season": 2,
@@ -420,53 +518,65 @@
         "family",
         "insult",
         "crude humor",
-        "love"
+        "love",
+        "anger",
+        "frustration",
+        "mob protocol"
       ]
     },
     {
-      "id": 41,
+      "id": 42,
       "text": "I fucking knew it! No you didn’t fucking know it! I just told you!",
       "character": "Mikey Palmice",
       "season": 1,
       "episode": 9,
       "tags": [
         "trust",
-        "negativity"
+        "negativity",
+        "crude humor"
       ]
     },
     {
-      "id": 42,
+      "id": 43,
       "text": "I GET IT!!!",
       "character": "Tony Soprano",
       "season": 6,
       "episode": 18,
       "tags": [
-        "comedy"
+        "comedy",
+        "one-liner",
+        "anger",
+        "frustration"
       ]
     },
     {
-      "id": 43,
+      "id": 44,
       "text": "I got fuckin’ Johnnie Cochran right here for you!",
       "character": "Big Pussy Bonpensiero",
       "season": 1,
       "episode": 11,
       "tags": [
         "pop culture",
-        "history"
+        "history",
+        "crude humor"
       ]
     },
     {
-      "id": 44,
+      "id": 45,
       "text": "I gotta stand here being threatened?",
       "character": "Tony Soprano",
       "tags": [
         "trust",
         "negativity",
-        "violence"
+        "violence",
+        "threat",
+        "anger",
+        "frustration",
+        "one-liner"
       ]
     },
     {
-      "id": 45,
+      "id": 46,
       "text": "I guess you could call that a dick.",
       "character": "Paulie Gualtieri",
       "season": 3,
@@ -474,62 +584,75 @@
       "tags": [
         "insult",
         "crude humor",
-        "sex"
+        "sex",
+        "comedy",
+        "one-liner"
       ]
     },
     {
-      "id": 46,
+      "id": 47,
       "text": "I had a banana in there.",
       "character": "Uncle Junior",
       "season": 6,
       "episode": 1,
       "tags": [
         "food",
-        "comedy"
-      ]
-    },
-    {
-      "id": 47,
-      "text": "I like people who don’t need everyone to like them.",
-      "character": "Tony Soprano",
-      "tags": [
-        "comedy"
+        "comedy",
+        "one-liner",
+        "dark humor"
       ]
     },
     {
       "id": 48,
+      "text": "I like people who don’t need everyone to like them.",
+      "character": "Tony Soprano",
+      "tags": [
+        "comedy",
+        "conversation",
+        "confidence",
+        "approval"
+      ]
+    },
+    {
+      "id": 49,
       "text": "I'll tell ya, one of the best things about droppin' the weight? All new wardrobe. I keep it up I'm gonna need Clothing Anonymous.",
       "character": "Vito Spatafore",
       "season": 6,
       "episode": 1,
       "tags": [
         "clothes",
-        "health"
+        "health",
+        "self-image",
+        "vanity"
       ]
     },
     {
-      "id": 49,
+      "id": 50,
       "text": "I lost my uppers.",
       "character": "Uncle Junior",
       "season": 6,
       "episode": 1,
       "tags": [
-        "clothes"
+        "clothes",
+        "one-liner",
+        "dark humor",
+        "health"
       ]
     },
     {
-      "id": 50,
+      "id": 51,
       "text": "I’m 46 years old. Who am I? Where am I going?",
       "character": "Tony Soprano",
       "season": 6,
       "episode": 2,
       "tags": [
         "confusion",
-        "comedy"
+        "comedy",
+        "identity"
       ]
     },
     {
-      "id": 51,
+      "id": 52,
       "text": "I’m like King Midas in reverse. Everything I touch turns to shit.",
       "character": "Tony Soprano",
       "season": 1,
@@ -543,7 +666,7 @@
       ]
     },
     {
-      "id": 52,
+      "id": 53,
       "text": "I’m not saying there’s nothing out there, but to not live your life? What the fuck are you gonna do?",
       "character": "Tony Soprano",
       "season": 6,
@@ -555,37 +678,50 @@
       ]
     },
     {
-      "id": 53,
+      "id": 54,
       "text": "I presume you got a family. I’m a family man myself, and I gotta tell you I’d rather take two shots to the back of the head than not be able to feed my family.",
       "character": "Tony Soprano",
       "tags": [
         "family",
-        "money"
+        "money",
+        "threat",
+        "violence"
       ]
     },
     {
-      "id": 54,
+      "id": 55,
       "text": "I’ve fucking had it. With what? Everything.",
       "character": "Uncle Junior",
       "season": 4,
       "episode": 11,
       "tags": [
         "confusion",
-        "comedy"
+        "comedy",
+        "one-liner",
+        "dark humor",
+        "crude humor",
+        "negativity",
+        "anger",
+        "frustration"
       ]
     },
     {
-      "id": 55,
+      "id": 56,
       "text": "I wish the Lord would take me now.",
       "character": "Livia Soprano",
       "season": 1,
       "episode": 1,
       "tags": [
-        "religion"
+        "religion",
+        "morality",
+        "death",
+        "dark humor",
+        "grief",
+        "one-liner"
       ]
     },
     {
-      "id": 56,
+      "id": 57,
       "text": "If you can quote the rules, then you can obey them.",
       "character": "Tony Soprano",
       "season": 4,
@@ -593,22 +729,28 @@
       "tags": [
         "power",
         "respect",
-        "duty"
+        "duty",
+        "trust",
+        "loyalty"
       ]
     },
     {
-      "id": 57,
+      "id": 58,
       "text": "If you’re going to lie to me.",
       "character": "Uncle Junior",
       "season": 3,
       "episode": 7,
       "tags": [
         "trust",
-        "negativity"
+        "negativity",
+        "one-liner",
+        "dark humor",
+        "loyalty",
+        "betrayal"
       ]
     },
     {
-      "id": 58,
+      "id": 59,
       "text": "In my thoughts, I use the technique of positive visualization.",
       "character": "Christopher Moltisanti",
       "season": 1,
@@ -616,11 +758,12 @@
       "tags": [
         "optimism",
         "self-help",
-        "conversation"
+        "conversation",
+        "advice"
       ]
     },
     {
-      "id": 59,
+      "id": 60,
       "text": "In my thoughts, I used a technique of positive visualization. How come I always feel undermined?",
       "character": "Christopher Moltisanti",
       "season": 1,
@@ -630,31 +773,39 @@
         "self-help",
         "trust",
         "negativity",
-        "conversation"
-      ]
-    },
-    {
-      "id": 60,
-      "text": "Is everyone in my life fuckin’ bananas?",
-      "character": "Tony Soprano",
-      "tags": [
-        "confusion",
-        "comedy"
+        "conversation",
+        "advice",
+        "loyalty",
+        "betrayal"
       ]
     },
     {
       "id": 61,
+      "text": "Is everyone in my life fuckin’ bananas?",
+      "character": "Tony Soprano",
+      "tags": [
+        "confusion",
+        "comedy",
+        "crude humor",
+        "food",
+        "one-liner"
+      ]
+    },
+    {
+      "id": 62,
       "text": "Is everything about everybody really about their mothers?",
       "character": "Tony Soprano",
       "season": 4,
       "episode": 8,
       "tags": [
         "confusion",
-        "comedy"
+        "comedy",
+        "negativity",
+        "one-liner"
       ]
     },
     {
-      "id": 62,
+      "id": 63,
       "text": "Isaac Newton invented gravity ’cause some asshole hit him with an apple!",
       "character": "Christopher Moltisanti",
       "season": 6,
@@ -664,19 +815,24 @@
         "history",
         "insult",
         "crude humor",
-        "health"
-      ]
-    },
-    {
-      "id": 63,
-      "text": "It'll take more than the Jamaican bobsled team with cap guns to stop your old man.",
-      "character": "Paulie Gualtieri",
-      "tags": [
-        "sports"
+        "health",
+        "nature"
       ]
     },
     {
       "id": 64,
+      "text": "It'll take more than the Jamaican bobsled team with cap guns to stop your old man.",
+      "character": "Paulie Gualtieri",
+      "tags": [
+        "sports",
+        "comedy",
+        "family",
+        "threat",
+        "violence"
+      ]
+    },
+    {
+      "id": 65,
       "text": "It’s like, not only does he shit on our heads, we’re supposed to say thanks for the hat.",
       "character": "Brendan Filone",
       "tags": [
@@ -686,141 +842,171 @@
       ]
     },
     {
-      "id": 65,
+      "id": 66,
       "text": "It’s not a nursing home! It’s a retirement community.",
       "character": "Tony Soprano",
       "season": 1,
       "episode": 1,
       "tags": [
-        "place"
+        "place",
+        "family",
+        "denial",
+        "aging"
       ]
     },
     {
-      "id": 66,
+      "id": 67,
       "text": "It's probably salespeople.",
       "character": "Tony Soprano",
       "season": 6,
       "episode": 1,
       "tags": [
-        "technology"
-      ]
-    },
-    {
-      "id": 67,
-      "text": "It's too bad they don't have a telethon for fuckface-itis, huh?",
-      "character": "Tony Soprano",
-      "tags": [
         "technology",
-        "comedy"
+        "business",
+        "work",
+        "confusion",
+        "conversation"
       ]
     },
     {
       "id": 68,
+      "text": "It's too bad they don't have a telethon for fuckface-itis, huh?",
+      "character": "Tony Soprano",
+      "tags": [
+        "technology",
+        "comedy",
+        "crude humor",
+        "insult"
+      ]
+    },
+    {
+      "id": 69,
       "text": "Just when I thought I was out, they pull me back in.",
       "character": "Silvio Dante",
       "season": 3,
       "episode": 10,
       "tags": [
         "business",
-        "status"
+        "status",
+        "mob protocol"
       ]
     },
     {
-      "id": 69,
+      "id": 70,
       "text": "Kinda feel bad for the guy.",
       "character": "Tony Soprano",
       "season": 6,
       "episode": 1,
       "tags": [
-        "comedy"
+        "comedy",
+        "one-liner",
+        "sympathy",
+        "deadpan"
       ]
     },
     {
-      "id": 70,
+      "id": 71,
       "text": "Let me tell you a couple of three things.",
       "character": "Phil Leotardo",
       "season": 6,
       "episode": 14,
       "tags": [
         "comedy",
-        "one liner"
+        "one-liner",
+        "advice",
+        "mob wisdom"
       ]
     },
     {
-      "id": 71,
+      "id": 72,
       "text": "Let the Pope live with him.",
       "character": "Angie Bompensiero",
       "season": 2,
       "episode": 4,
       "tags": [
-        "religion"
+        "religion",
+        "morality",
+        "dismissal",
+        "family"
       ]
     },
     {
-      "id": 72,
+      "id": 73,
       "text": "Look at this guy. Members Only? How long you been wearin’ that?",
       "character": "Vito Spatafore",
       "season": 6,
       "episode": 1,
       "tags": [
         "confusion",
-        "comedy"
+        "comedy",
+        "clothes"
       ]
     },
     {
-      "id": 73,
+      "id": 74,
       "text": "Marty! Kundun, I liked it!",
       "character": "Christopher Moltisanti",
       "season": 2,
       "episode": 13,
       "tags": [
         "pop culture",
-        "history"
+        "history",
+        "movies",
+        "awkward praise"
       ]
     },
     {
-      "id": 74,
+      "id": 75,
       "text": "Mothafucka.",
       "character": "Artie Bucco",
       "season": 6,
       "episode": 7,
       "tags": [
-        "comedy"
+        "comedy",
+        "crude humor",
+        "one-liner"
       ]
     },
     {
-      "id": 75,
+      "id": 76,
       "text": "Mother of Christ, is this a woman thing? You ask me how I feel, I tell you how I feel, and now you’re gonna torture me with it.",
       "character": "Tony Soprano",
       "season": 2,
       "episode": 6,
       "tags": [
-        "family"
+        "family",
+        "religion",
+        "morality",
+        "relationships"
       ]
     },
     {
-      "id": 76,
+      "id": 77,
       "text": "My advice, we go get our joints copped, and tomorra, the words’ll come blowin’ out your ass.",
       "character": "Paulie Gualtieri",
       "season": 1,
       "episode": 8,
       "tags": [
         "insult",
-        "crude humor"
+        "crude humor",
+        "comedy"
       ]
     },
     {
-      "id": 77,
+      "id": 78,
       "text": "My uterus got pierced. Both of them?",
       "character": "Adriana La Cerva",
       "season": 4,
       "episode": 7,
       "tags": [
-        "sex"
+        "sex",
+        "misunderstanding",
+        "comedy",
+        "one-liner"
       ]
     },
     {
-      "id": 78,
+      "id": 79,
       "text": "Oh. Finally. Startin' to grow mushrooms out my ass.",
       "character": "Vito Spatafore",
       "season": 6,
@@ -829,79 +1015,110 @@
         "insult",
         "crude humor",
         "nature",
-        "animals"
+        "animals",
+        "food"
       ]
     },
     {
-      "id": 79,
+      "id": 80,
       "text": "Oh, I didn’t mean to verge.",
       "character": "Tony Soprano",
       "season": 1,
       "episode": 5,
       "tags": [
-        "comedy"
-      ]
-    },
-    {
-      "id": 80,
-      "text": "Oh, poor baby. What do you want, a Whitman’s Sampler?",
-      "character": "Tony Soprano",
-      "tags": [
-        "negativity"
+        "comedy",
+        "one-liner",
+        "malapropism",
+        "awkwardness"
       ]
     },
     {
       "id": 81,
+      "text": "Oh, poor baby. What do you want, a Whitman’s Sampler?",
+      "character": "Tony Soprano",
+      "tags": [
+        "negativity",
+        "confusion",
+        "comedy",
+        "one-liner"
+      ]
+    },
+    {
+      "id": 82,
       "text": "OHHH I HAD NO IDEA I WAS SO TENSE!",
       "character": "Paulie Gualtieri",
       "season": 5,
       "episode": 2,
       "tags": [
-        "comedy"
+        "comedy",
+        "mental health",
+        "confusion"
       ]
     },
     {
-      "id": 82,
+      "id": 83,
       "text": "Other people’s definitions of you, sometimes they’re more about making themselves feel better. You gotta define yourself.",
       "character": "Christopher Moltisanti",
       "season": 5,
       "episode": 6,
       "tags": [
         "optimism",
-        "self-help"
+        "self-help",
+        "advice",
+        "conversation",
+        "identity"
       ]
     },
     {
-      "id": 83,
+      "id": 84,
       "text": "People only see what you allow them to see.",
       "character": "Dr. Jennifer Melfi",
       "season": 6,
       "episode": 5,
       "tags": [
-        "comedy"
-      ]
-    },
-    {
-      "id": 84,
-      "text": "Pours you a drink with one hand. Judges you with the other if you take it.",
-      "character": "Christopher Moltisanti",
-      "tags": [
-        "trust",
-        "negativity"
+        "comedy",
+        "therapy",
+        "conversation"
       ]
     },
     {
       "id": 85,
+      "text": "Phil treats nickels like manhole covers.",
+      "character": "Johnny Sack",
+      "season": 5,
+      "episode": 11,
+      "tags": [
+        "money",
+        "greed",
+        "cheapness"
+      ]
+    },
+    {
+      "id": 86,
+      "text": "Pours you a drink with one hand. Judges you with the other if you take it.",
+      "character": "Christopher Moltisanti",
+      "tags": [
+        "trust",
+        "negativity",
+        "loyalty",
+        "hypocrisy",
+        "relationships"
+      ]
+    },
+    {
+      "id": 87,
       "text": "Probably upstairs.",
       "character": "Tony Soprano",
       "season": 6,
       "episode": 1,
       "tags": [
-        "comedy"
+        "comedy",
+        "confusion",
+        "one-liner"
       ]
     },
     {
-      "id": 86,
+      "id": 88,
       "text": "Puss… I loved that cocksucker like a brother. And he fucked me in the ass.",
       "character": "Paulie Gualtieri",
       "season": 3,
@@ -909,63 +1126,79 @@
       "tags": [
         "insult",
         "crude humor",
-        "love"
+        "love",
+        "comedy",
+        "family",
+        "sex",
+        "betrayal"
       ]
     },
     {
-      "id": 87,
+      "id": 89,
       "text": "Rage, Anthony, is a big loud flaming distraction, from feelings that are even more frightening.",
       "character": "Dr. Jennifer Melfi",
       "season": 2,
       "episode": 13,
       "tags": [
         "depression",
-        "mental health"
+        "mental health",
+        "therapy",
+        "anger",
+        "frustration"
       ]
     },
     {
-      "id": 88,
+      "id": 90,
       "text": "Remember when is the lowest form of conversation.",
       "character": "Tony Soprano",
       "season": 6,
       "episode": 15,
       "tags": [
         "conversation",
-        "negativity"
+        "negativity",
+        "nostalgia",
+        "dismissal"
       ]
     },
     {
-      "id": 89,
+      "id": 91,
       "text": "So if you love me, stir my eggs.",
       "character": "Christopher Moltisanti",
       "season": 4,
       "episode": 5,
       "tags": [
         "food",
-        "love"
+        "love",
+        "relationships"
       ]
     },
     {
-      "id": 90,
+      "id": 92,
       "text": "Some day soon, you’re gonna have families of your own. And if you’re lucky, you’ll remember the little moments — like this — that were good.",
       "character": "Tony Soprano",
       "season": 1,
       "episode": 13,
       "tags": [
-        "comedy"
+        "comedy",
+        "family",
+        "optimism",
+        "advice"
       ]
     },
     {
-      "id": 91,
+      "id": 93,
       "text": "Some people take pleasure in the simple doing of things.",
       "character": "Dr. Jennifer Melfi",
       "tags": [
         "optimism",
-        "self-help"
+        "self-help",
+        "therapy",
+        "advice",
+        "conversation"
       ]
     },
     {
-      "id": 92,
+      "id": 94,
       "text": "Sometimes it’s important to give people the illusion of being in control.",
       "character": "Tony Soprano",
       "season": 5,
@@ -974,32 +1207,49 @@
         "power",
         "respect",
         "trust",
-        "negativity"
+        "negativity",
+        "status",
+        "mob protocol",
+        "conversation"
       ]
     },
     {
-      "id": 93,
+      "id": 95,
+      "text": "Sometimes we’re all hypocrites.",
+      "character": "Meadow Soprano",
+      "tags": [
+        "trust",
+        "negativity",
+        "loyalty"
+      ]
+    },
+    {
+      "id": 96,
       "text": "Sometimes what happens here is like taking a shit.",
       "character": "Tony Soprano",
       "season": 5,
       "episode": 9,
       "tags": [
         "insult",
-        "crude humor"
+        "crude humor",
+        "therapy",
+        "dark humor"
       ]
     },
     {
-      "id": 94,
+      "id": 97,
       "text": "Sucks to be you. There’s more where that came from!",
       "character": "AJ Soprano",
       "season": 1,
       "episode": 7,
       "tags": [
-        "comedy"
+        "comedy",
+        "insult",
+        "dismissal"
       ]
     },
     {
-      "id": 95,
+      "id": 98,
       "text": "Sun Tzu, you fucking ass-kiss!",
       "character": "Silvio Dante",
       "season": 3,
@@ -1008,11 +1258,14 @@
         "pop culture",
         "history",
         "insult",
-        "crude humor"
+        "crude humor",
+        "mob protocol",
+        "love",
+        "one-liner"
       ]
     },
     {
-      "id": 96,
+      "id": 99,
       "text": "Swingers! He can suck my dick! It swings, too!",
       "character": "Christopher Moltisanti",
       "season": 2,
@@ -1024,7 +1277,7 @@
       ]
     },
     {
-      "id": 97,
+      "id": 100,
       "text": "Teddy Roosevelt once gave an entire speech with a bullet lodged in his chest. Some things are just a matter of duty.",
       "character": "Uncle Junior",
       "season": 3,
@@ -1034,29 +1287,38 @@
         "respect",
         "pop culture",
         "history",
-        "duty"
+        "duty",
+        "one-liner",
+        "dark humor"
       ]
     },
     {
-      "id": 98,
+      "id": 101,
       "text": "Ten years you thought about Janice? There are men in the can better-looking than my sister.",
       "character": "Tony Soprano",
       "season": 2,
       "episode": 5,
       "tags": [
-        "family"
+        "family",
+        "insult",
+        "prison",
+        "crude humor"
       ]
     },
     {
-      "id": 99,
+      "id": 102,
       "text": "The belt was his favorite child development tool.",
       "character": "Tony Soprano",
       "tags": [
-        "family"
+        "family",
+        "clothes",
+        "parenting",
+        "dark humor",
+        "one-liner"
       ]
     },
     {
-      "id": 100,
+      "id": 103,
       "text": "The center cannot hold. The falcon cannot hear the falconer. What the fuck are you talking about?",
       "character": "Dr. Jennifer Melfi",
       "season": 5,
@@ -1065,11 +1327,12 @@
         "insult",
         "crude humor",
         "nature",
-        "animals"
+        "animals",
+        "therapy"
       ]
     },
     {
-      "id": 101,
+      "id": 104,
       "text": "The fuck I did. I grabbed a pillow but it was — just to keep my hands occupied.",
       "character": "Tony Soprano",
       "season": 6,
@@ -1081,39 +1344,49 @@
       ]
     },
     {
-      "id": 102,
+      "id": 105,
       "text": "The only thing I ever found in the street was my first wife.",
       "character": "Eugene Pontecorvo",
       "tags": [
         "family",
-        "place"
+        "place",
+        "marriage",
+        "dark humor",
+        "one-liner",
+        "relationships"
       ]
     },
     {
-      "id": 103,
+      "id": 106,
       "text": "The phone keeps ringing, and then they hang up.",
       "character": "Uncle Junior",
       "season": 6,
       "episode": 1,
       "tags": [
-        "technology"
+        "technology",
+        "one-liner",
+        "dark humor"
       ]
     },
     {
-      "id": 104,
+      "id": 107,
       "text": "The sacred and the propane.",
-      "character": "Little Carmine Lupertazzi",
+      "character": "Carmine Lupertazzi",
       "season": 6,
       "episode": 14,
       "tags": [
         "religion",
-        "comedy"
+        "comedy",
+        "power",
+        "status",
+        "mob protocol",
+        "one-liner"
       ]
     },
     {
-      "id": 105,
+      "id": 108,
       "text": "The Soprano family has always been a little pushy. Family? They're a glorified crew!",
-      "character": "Little Carmine Lupertazzi",
+      "character": "Carmine Lupertazzi",
       "season": 4,
       "episode": 12,
       "tags": [
@@ -1123,18 +1396,20 @@
       ]
     },
     {
-      "id": 106,
+      "id": 109,
       "text": "There's an image.",
       "character": "Phil Leotardo",
       "season": 6,
       "episode": 1,
       "tags": [
         "business",
-        "status"
+        "status",
+        "dry humor",
+        "one-liner"
       ]
     },
     {
-      "id": 107,
+      "id": 110,
       "text": "There’s no geographical solution to an emotional problem.",
       "character": "Tony Soprano",
       "season": 2,
@@ -1146,39 +1421,47 @@
       ]
     },
     {
-      "id": 108,
+      "id": 111,
       "text": "They’re dropping like fucking flies. It’s all that charcoal-broiled meat you people ate. Nobody told us till the 80s!",
       "character": "Uncle Junior",
       "season": 3,
       "episode": 2,
       "tags": [
-        "food"
+        "food",
+        "one-liner",
+        "dark humor",
+        "crude humor",
+        "conversation"
       ]
     },
     {
-      "id": 109,
+      "id": 112,
       "text": "Those who want respect, give respect.",
       "character": "Tony Soprano",
       "season": 2,
       "episode": 12,
       "tags": [
         "power",
-        "respect"
+        "respect",
+        "status",
+        "mob protocol"
       ]
     },
     {
-      "id": 110,
+      "id": 113,
       "text": "Tony Soprano, Original G. Yeah, whatever.",
       "character": "Da Lux",
       "season": 6,
       "episode": 4,
       "tags": [
         "business",
-        "status"
+        "status",
+        "identity",
+        "dismissal"
       ]
     },
     {
-      "id": 111,
+      "id": 114,
       "text": "Trees, ducks. What the fuck are you, Ranger Rick?",
       "character": "Tony Soprano",
       "season": 1,
@@ -1192,18 +1475,20 @@
       ]
     },
     {
-      "id": 112,
+      "id": 115,
       "text": "We go way back to when Moses wore short pants.",
       "character": "Uncle Junior",
       "season": 1,
       "episode": 13,
       "tags": [
         "religion",
-        "comedy"
+        "comedy",
+        "one-liner",
+        "dark humor"
       ]
     },
     {
-      "id": 113,
+      "id": 116,
       "text": "We’re soldiers. Soldiers don’t go to hell.",
       "character": "Tony Soprano",
       "season": 2,
@@ -1213,11 +1498,12 @@
         "respect",
         "religion",
         "duty",
-        "violence"
+        "violence",
+        "morality"
       ]
     },
     {
-      "id": 114,
+      "id": 117,
       "text": "We worry so much sometimes it feels like that’s all we do. But in the end it gets washed away. All of it, just washed away.",
       "character": "Carmela Soprano",
       "season": 6,
@@ -1229,38 +1515,43 @@
       ]
     },
     {
-      "id": 115,
+      "id": 118,
       "text": "Well in the future I ask that you extend to me the same courtesy as a crack addict.",
       "character": "Dr. Jennifer Melfi",
       "season": 4,
       "episode": 7,
       "tags": [
         "health",
-        "conversation"
+        "conversation",
+        "therapy"
       ]
     },
     {
-      "id": 116,
+      "id": 119,
       "text": "What do I find in a pork store? A bunch of guys beating their meat.",
       "character": "Tony Blundetto",
       "season": 5,
       "episode": 3,
       "tags": [
-        "food"
+        "food",
+        "business",
+        "work"
       ]
     },
     {
-      "id": 117,
+      "id": 120,
       "text": "What do they eat, tabooli?",
       "character": "Christopher Moltisanti",
       "season": 6,
       "episode": 1,
       "tags": [
-        "food"
+        "food",
+        "comedy",
+        "one-liner"
       ]
     },
     {
-      "id": 118,
+      "id": 121,
       "text": "What do you wanna talk about? Fucking Dick Barone. Well as long as the two of you are happy.",
       "character": "Tony Soprano",
       "season": 2,
@@ -1273,95 +1564,114 @@
       ]
     },
     {
-      "id": 119,
+      "id": 122,
       "text": "What kind of person can I be, where his own mother wants him dead?",
       "character": "Tony Soprano",
       "season": 1,
       "episode": 13,
       "tags": [
         "family",
-        "violence"
+        "violence",
+        "death",
+        "dark humor",
+        "grief",
+        "betrayal"
       ]
     },
     {
-      "id": 120,
+      "id": 123,
       "text": "What, your father never cut off anybody’s pinky?",
       "character": "Tony Soprano",
       "season": 3,
       "episode": 3,
       "tags": [
-        "family"
+        "family",
+        "threat",
+        "violence"
       ]
     },
     {
-      "id": 121,
+      "id": 124,
       "text": "Whatever you do, do not engage Silvio in conversation.",
       "character": "Christopher Moltisanti",
       "tags": [
-        "conversation"
+        "conversation",
+        "warning",
+        "mob protocol"
       ]
     },
     {
-      "id": 122,
+      "id": 125,
       "text": "When my time comes, tell me: will I stand up?",
       "character": "Paulie Gualtieri",
       "season": 6,
       "episode": 15,
       "tags": [
         "confusion",
-        "comedy"
+        "comedy",
+        "defiance"
       ]
     },
     {
-      "id": 123,
+      "id": 126,
       "text": "Where'd they get this bread? The bread museum?",
       "character": "Silvio Dante",
       "season": 6,
       "episode": 1,
       "tags": [
         "food",
-        "comedy"
+        "comedy",
+        "mob protocol",
+        "one-liner"
       ]
     },
     {
-      "id": 124,
+      "id": 127,
       "text": "Who am I, Mark Fuhrman over here?",
       "character": "Christopher Moltisanti",
       "season": 1,
       "episode": 8,
       "tags": [
         "pop culture",
-        "history"
-      ]
-    },
-    {
-      "id": 125,
-      "text": "Who's welfare check you gotta cash to get a burger here?",
-      "character": "Christopher Moltisanti",
-      "tags": [
-        "food",
-        "money"
-      ]
-    },
-    {
-      "id": 126,
-      "text": "Why'd they send you over, I'm lookin for a burger, not converted rice.",
-      "character": "Christopher Moltisanti",
-      "tags": [
-        "food",
-        "comedy"
-      ]
-    },
-    {
-      "id": 127,
-      "text": "Wonderful, I don't go down enough. That's not what I heard.",
-      "character": "Uncle Junior",
-      "tags": [
-        "sex"
+        "history",
+        "confusion",
+        "identity"
       ]
     },
     {
       "id": 128,
+      "text": "Who's welfare check you gotta cash to get a burger here?",
+      "character": "Christopher Moltisanti",
+      "tags": [
+        "food",
+        "money",
+        "class",
+        "insult"
+      ]
+    },
+    {
+      "id": 129,
+      "text": "Why'd they send you over, I'm lookin for a burger, not converted rice.",
+      "character": "Christopher Moltisanti",
+      "tags": [
+        "food",
+        "comedy",
+        "race",
+        "insult"
+      ]
+    },
+    {
+      "id": 130,
+      "text": "Wonderful, I don't go down enough. That's not what I heard.",
+      "character": "Uncle Junior",
+      "tags": [
+        "sex",
+        "one-liner",
+        "dark humor"
+      ]
+    },
+    {
+      "id": 131,
       "text": "You don’t have to love me, but you will respect me.",
       "character": "Tony Soprano",
       "season": 3,
@@ -1369,42 +1679,51 @@
       "tags": [
         "power",
         "respect",
-        "love"
+        "love",
+        "status",
+        "mob protocol",
+        "relationships"
       ]
     },
     {
-      "id": 129,
+      "id": 132,
       "text": "You don’t understand.",
       "character": "Tony Soprano",
       "season": 3,
       "episode": 13,
       "tags": [
-        "comedy"
+        "comedy",
+        "confusion",
+        "one-liner"
       ]
     },
     {
-      "id": 130,
+      "id": 133,
       "text": "You got any idea what my life would be worth if certain people found out I checked into a laughing academy?",
       "character": "Tony Soprano",
       "season": 1,
       "episode": 12,
       "tags": [
         "confusion",
-        "comedy"
+        "comedy",
+        "conversation"
       ]
     },
     {
-      "id": 131,
+      "id": 134,
       "text": "You got any thoughts? What else do I have left?",
       "character": "Tony Soprano",
       "season": 3,
       "episode": 8,
       "tags": [
-        "conversation"
+        "conversation",
+        "confusion",
+        "despair",
+        "dark humor"
       ]
     },
     {
-      "id": 132,
+      "id": 135,
       "text": "You gotta bee onna your hat.",
       "character": "Furio Giunta",
       "season": 2,
@@ -1413,82 +1732,97 @@
         "nature",
         "animals",
         "clothes",
-        "comedy"
+        "comedy",
+        "intimidation",
+        "one-liner"
       ]
     },
     {
-      "id": 133,
-      "text": "You hear that, T? I asked if he remembers his first blowjob. He says ya, so I says \"how long did it take the guy to cum?\" Hehehe.",
+      "id": 136,
+      "text": "You hear that, T? I asked if he remembers his first blowjob. He says ya, so I says how long did it take the guy to cum? Hehehe.",
       "character": "Paulie Gualtieri",
       "season": 2,
       "episode": 3,
       "tags": [
         "insult",
         "crude humor",
-        "sex"
+        "sex",
+        "comedy"
       ]
     },
     {
-      "id": 134,
+      "id": 137,
       "text": "You’ll never leave your wife. She might leave you, but you’ll never leave her.",
       "character": "Dr. Jennifer Melfi",
       "season": 3,
       "episode": 9,
       "tags": [
-        "family"
+        "family",
+        "therapy",
+        "relationships"
       ]
     },
     {
-      "id": 135,
+      "id": 138,
       "text": "You motherfucker! You shot me in my foot! It happens.",
       "character": "Bakery worker",
       "season": 1,
       "episode": 8,
       "tags": [
-        "violence"
+        "violence",
+        "crude humor",
+        "comedy",
+        "dark humor"
       ]
     },
     {
-      "id": 136,
+      "id": 139,
       "text": "You’re both very angry. Yeah, you must’ve been at the top of your fucking class.",
       "character": "Dr. Jennifer Melfi",
       "season": 3,
       "episode": 5,
       "tags": [
         "depression",
-        "mental health"
+        "mental health",
+        "therapy",
+        "crude humor"
       ]
     },
     {
-      "id": 137,
+      "id": 140,
       "text": "You’re five fucking time-zones behind your own ass.",
       "character": "Silvio Dante",
       "season": 1,
       "episode": 9,
       "tags": [
         "insult",
-        "crude humor"
+        "crude humor",
+        "mob protocol",
+        "one-liner"
       ]
     },
     {
-      "id": 138,
+      "id": 141,
       "text": "You're flexinnnng",
       "character": "Richie Aprile",
       "tags": [
-        "comedy"
+        "comedy",
+        "sports",
+        "one-liner"
       ]
     },
     {
-      "id": 139,
+      "id": 142,
       "text": "You’re looking at them, asshole.",
       "character": "Tony Soprano",
       "tags": [
         "insult",
-        "crude humor"
+        "crude humor",
+        "one-liner"
       ]
     },
     {
-      "id": 140,
+      "id": 143,
       "text": "You’re not gonna believe this. He killed 16 Czechoslovakians. Guy was an interior decorator. His house looked like shit.",
       "character": "Paulie Gualtieri",
       "season": 3,
@@ -1501,37 +1835,45 @@
       ]
     },
     {
-      "id": 141,
+      "id": 144,
       "text": "You say sign, I sign. You tell me to take a crap on the deck of the Queen Mary, an hour later they’re hosing it down with disinfectant.",
       "character": "Uncle Junior",
       "season": 3,
       "episode": 7,
       "tags": [
-        "comedy"
+        "comedy",
+        "one-liner",
+        "dark humor"
       ]
     },
     {
-      "id": 142,
+      "id": 145,
       "text": "You see I never could please my mother.",
       "character": "Tony Soprano",
       "season": 6,
       "episode": 21,
       "tags": [
-        "family"
+        "family",
+        "self-pity",
+        "childhood",
+        "therapy"
       ]
     },
     {
-      "id": 143,
+      "id": 146,
       "text": "You shoulda called your sponsor before you bought that jacket.",
       "character": "Raymond Curto",
       "season": 6,
       "episode": 1,
       "tags": [
-        "clothes"
+        "clothes",
+        "addiction",
+        "insult",
+        "fashion"
       ]
     },
     {
-      "id": 144,
+      "id": 147,
       "text": "You steer the ship the best way you know. Sometimes it’s smooth. Sometimes you hit the rocks. In the meantime, you find your pleasures where you can.",
       "character": "Uncle Junior",
       "season": 3,
@@ -1540,11 +1882,13 @@
         "optimism",
         "self-help",
         "duty",
-        "negativity"
+        "negativity",
+        "one-liner",
+        "dark humor"
       ]
     },
     {
-      "id": 145,
+      "id": 148,
       "text": "You strong-armed me, using the only weapon you have: your pussy.",
       "character": "Bob Wegler",
       "season": 5,
@@ -1557,7 +1901,7 @@
       ]
     },
     {
-      "id": 146,
+      "id": 149,
       "text": "You want compromise? Twenty years in the can, I wanted manicott. I compromised. I ate grilled cheese off the radiator instead.",
       "character": "Phil Leotardo",
       "season": 6,
@@ -1569,7 +1913,7 @@
       ]
     },
     {
-      "id": 147,
+      "id": 150,
       "text": "Your kids, though… it’s like when they’re little, and they get sick. You’d give anything in the world to trade places with them, so they don’t have to suffer!",
       "character": "Tony Soprano",
       "season": 6,
@@ -1582,76 +1926,107 @@
       ]
     },
     {
-      "id": 148,
+      "id": 151,
       "text": "Your thoughts have an Eastern flavor to them. I’ve lived in Jersey my whole life.",
       "character": "Dr. Jennifer Melfi",
       "season": 3,
       "episode": 9,
       "tags": [
         "place",
-        "conversation"
+        "conversation",
+        "therapy"
       ]
     },
     {
-      "id": 149,
+      "id": 152,
       "text": "You know, Quasimodo predicted all this",
       "character": "Bobby Bacala",
       "season": 4,
       "episode": 1,
       "tags": [
         "place",
-        "conversation"
+        "conversation",
+        "pop culture",
+        "history",
+        "comedy",
+        "one-liner"
       ]
     },
     {
-      "id": 150,
+      "id": 153,
+      "text": "Stupida fucking game",
+      "character": "Furio Giunta",
+      "season": 3,
+      "episode": 7,
+      "tags": [
+        "golf",
+        "intimidation",
+        "crude humor",
+        "sports",
+        "comedy",
+        "one-liner"
+      ]
+    },
+    {
+      "id": 154,
       "text": "Your brother, Billy, whatever happened there...",
-      "character": "Little Carmine Lupertazzi",
-      "season": 6,
-      "episode": 12,
+      "character": "Carmine Lupertazzi",
       "tags": [
         "brother",
-        "brothers"
+        "brothers",
+        "family"
       ]
     },
     {
-      "id": 151,
+      "id": 155,
       "text": "The fundamental question is, will I be as effective as a boss like my dad was? And I will be, even more so? But until I am, it's going to be hard to verify that I think I'll be more effective.",
-      "character": "Little Carmine Lupertazzi",
+      "character": "Carmine Lupertazzi",
       "season": 5,
       "episode": 9,
       "tags": [
         "leadership",
         "boss",
-        "management"
+        "management",
+        "family",
+        "mental health",
+        "power",
+        "status",
+        "mob protocol"
       ]
     },
     {
-      "id": 152,
+      "id": 156,
       "text": "It wasn't about being boss. It was about being happy.",
-      "character": "Little Carmine Lupertazzi",
+      "character": "Carmine Lupertazzi",
       "season": 6,
       "episode": 14,
       "tags": [
         "happiness",
         "thoughtfulness",
-        "psychology"
+        "psychology",
+        "power",
+        "status",
+        "mob protocol"
       ]
     },
     {
-      "id": 153,
+      "id": 157,
       "text": "I am reminded of Louis the whatever's finance minister...he built this chateau — Nicole and I saw it when we went to Paris — it even outshone Versailles, where the king lived. In the end, Louis clapped him in irons.",
-      "character": "Little Carmine Lupertazzi",
+      "character": "Carmine Lupertazzi",
       "season": 4,
       "episode": 11,
       "tags": [
-        "nonsense"
+        "nonsense",
+        "history",
+        "power",
+        "money",
+        "place"
       ]
     },
     {
-      "id": 154,
+      "id": 158,
       "text": "He's an old-fashioned guy, Pop, very allegorical",
-      "character": "Little Carmine Lupertazzi",
+      "character": "Carmine Lupertazzi",
       "season": 4,
       "episode": 12,
       "tags": [
@@ -1662,9 +2037,9 @@
       ]
     },
     {
-      "id": 155,
+      "id": 159,
       "text": "He's a bit of a poseur, you ask me.",
-      "character": "Little Carmine Lupertazzi",
+      "character": "Carmine Lupertazzi",
       "season": 4,
       "episode": 12,
       "tags": [
@@ -1674,31 +2049,34 @@
       ]
     },
     {
-      "id": 156,
+      "id": 160,
       "text": "Much like a child, a film has many parents, that is to say, many individuals who act like parents...or that by a version, the film is their baby. I, as an executive producer, am one of those individuals.",
-      "character": "Little Carmine Lupertazzi",
+      "character": "Carmine Lupertazzi",
       "season": 6,
       "episode": 14,
       "tags": [
         "movies",
-        "film"
+        "film",
+        "business",
+        "pretension"
       ]
     },
     {
-      "id": 157,
-      "text": "If there's one thing my father taught me, it's this: A pint of blood costs more than a gallon of gold.\"",
-      "character": "Little Carmine Lupertazzi",
+      "id": 161,
+      "text": "If there's one thing my father taught me, it's this: A pint of blood costs more than a gallon of gold.",
+      "character": "Carmine Lupertazzi",
       "season": 6,
       "episode": 12,
       "tags": [
         "quotes",
         "advice",
         "knowledge",
-        "leadership"
+        "leadership",
+        "family"
       ]
     },
     {
-      "id": 158,
+      "id": 162,
       "text": "“A. She was a hoowah. B. She hit me.”",
       "character": "Ralph Cifaretto",
       "season": 3,
@@ -1711,14 +2089,19 @@
       ]
     },
     {
-      "id": 159,
+      "id": 163,
       "text": "“Why didn’t you just leave some out? I love cheese at my feet!”",
       "character": "Silvio Dante",
       "season": 2,
-      "episode": 6
+      "episode": 6,
+      "tags": [
+        "mob protocol",
+        "food",
+        "love"
+      ]
     },
     {
-      "id": 160,
+      "id": 164,
       "text": "“I’ll have a Fresca.”",
       "character": "Ralph Cifaretto",
       "season": 3,
@@ -1731,18 +2114,20 @@
       ]
     },
     {
-      "id": 161,
+      "id": 165,
       "text": "“And I know it’s tough on ya, I’m the guy that’s dating your mom.”",
       "character": "Ralph Cifaretto",
       "season": 3,
       "episode": 12,
       "tags": [
         "moms",
-        "dating"
+        "dating",
+        "relationships",
+        "family"
       ]
     },
     {
-      "id": 162,
+      "id": 166,
       "text": "“You know, I don’t understand you, Anthony. We got lucky.”",
       "character": "Ralph Cifaretto",
       "season": 4,
@@ -1750,11 +2135,13 @@
       "tags": [
         "lucky",
         "winning",
-        "betting"
+        "betting",
+        "optimism",
+        "advice"
       ]
     },
     {
-      "id": 163,
+      "id": 167,
       "text": "“It was a fin’ horse! What are you, a vegetarian? You eat beef and sausage by the fin’ carload!”",
       "character": "Ralph Cifaretto",
       "season": 4,
@@ -1763,21 +2150,24 @@
         "horses",
         "horse racing",
         "insults",
-        "animals"
+        "animals",
+        "food"
       ]
     },
     {
-      "id": 164,
+      "id": 168,
       "text": "“No, I did not! But so what?!”",
       "character": "Ralph Cifaretto",
       "season": 4,
       "episode": 9,
       "tags": [
-        "rebuttal"
+        "rebuttal",
+        "defiance",
+        "denial"
       ]
     },
     {
-      "id": 165,
+      "id": 169,
       "text": "“She was a beautiful, innocent creature. What’d she ever do to you?”",
       "character": "Ralph Cifaretto",
       "season": 4,
@@ -1789,7 +2179,7 @@
       ]
     },
     {
-      "id": 166,
+      "id": 170,
       "text": "It's like the fuckin' regularness of everyday life is too hard for me",
       "character": "Christopher Moltisanti",
       "season": 1,
@@ -1799,11 +2189,12 @@
         "addiction",
         "boredom",
         "existential dread",
-        "ordinary life"
+        "ordinary life",
+        "crude humor"
       ]
     },
     {
-      "id": 167,
+      "id": 171,
       "text": "What's next - he get's to fuck her for a million!?!",
       "character": "Johnny Sack",
       "season": 4,
@@ -1813,11 +2204,12 @@
         "insult",
         "honor",
         "disrespect",
-        "revenge"
+        "revenge",
+        "crude humor"
       ]
     },
     {
-      "id": 168,
+      "id": 172,
       "text": "But I've been good to you, and you pay me back, with non-stop ass rape!",
       "character": "Artie Bucco",
       "season": 6,
@@ -1827,11 +2219,14 @@
         "workplace anger",
         "resentment",
         "humiliation",
-        "exploitation"
+        "exploitation",
+        "crude humor",
+        "anger",
+        "frustration"
       ]
     },
     {
-      "id": 169,
+      "id": 173,
       "text": "It won't be cinematic.",
       "character": "Patsy Parisi",
       "season": 3,
@@ -1841,11 +2236,12 @@
         "intimidation",
         "revenge",
         "fear",
-        "warning"
+        "warning",
+        "violence"
       ]
     },
     {
-      "id": 170,
+      "id": 174,
       "text": "You want to know what that crazy broad wanted to do to me? She wanted to stick a dildo up my ass and pretend to be pimping me out. I told her GET THE FUCK OUTTA HERE!!! That whole family is sick!",
       "character": "Ralph Cifaretto",
       "season": 4,
@@ -1855,11 +2251,13 @@
         "disgust",
         "family dysfunction",
         "denial",
-        "vulgarity"
+        "vulgarity",
+        "crude humor",
+        "family"
       ]
     },
     {
-      "id": 171,
+      "id": 175,
       "text": "We found him in a public men's room in Lafayette Park. I don't know how to put this delicately. He was sucking a cub scouts dick",
       "character": "Ralph Cifaretto",
       "season": 4,
@@ -1869,11 +2267,14 @@
         "revenge",
         "humiliation",
         "vulgarity",
-        "cruelty"
+        "cruelty",
+        "crude humor",
+        "confusion",
+        "sex"
       ]
     },
     {
-      "id": 172,
+      "id": 176,
       "text": "I hear Ginny Sack is having a 90-pound mole taken off her ass",
       "character": "Ralph Cifaretto",
       "season": 4,
@@ -1884,11 +2285,12 @@
         "fat",
         "disrespect",
         "mob humor",
-        "conflict"
+        "conflict",
+        "crude humor"
       ]
     },
     {
-      "id": 173,
+      "id": 177,
       "text": "THEY DIDN'T HAVE FLAT TOPS IN ANCIENT ROME!",
       "character": "Ralph Cifaretto",
       "season": 3,
@@ -1898,11 +2300,14 @@
         "absurdity",
         "ancient rome",
         "masculinity",
-        "comedy"
+        "comedy",
+        "pop culture",
+        "history",
+        "one-liner"
       ]
     },
     {
-      "id": 174,
+      "id": 178,
       "text": "Why was I born handsome instead of rich?",
       "character": "Ralph Cifaretto",
       "season": 3,
@@ -1916,7 +2321,7 @@
       ]
     },
     {
-      "id": 175,
+      "id": 179,
       "text": "I'm earnin' with three hands here and it's still not good enough for this cocksucker.",
       "character": "Ralph Cifaretto",
       "season": 3,
@@ -1926,11 +2331,14 @@
         "earning",
         "disrespect",
         "mob hierarchy",
-        "frustration"
+        "frustration",
+        "crude humor",
+        "insult",
+        "sex"
       ]
     },
     {
-      "id": 176,
+      "id": 180,
       "text": "If you brought along a pair of dirty chef whites my friend here will suck out the stains for ya",
       "character": "Ralph Cifaretto",
       "season": 4,
@@ -1940,11 +2348,12 @@
         "restaurant humor",
         "humiliation",
         "vulgarity",
-        "mockery"
+        "mockery",
+        "conversation"
       ]
     },
     {
-      "id": 177,
+      "id": 181,
       "text": "Hi, this is Detective Mike Hunt, Beaver Falls, Pennsylvania police department. You have a son Peter Paul?",
       "character": "Ralph Cifaretto",
       "season": 4,
@@ -1958,7 +2367,7 @@
       ]
     },
     {
-      "id": 178,
+      "id": 182,
       "text": "A gerbil, ma'am.",
       "character": "Ralph Cifaretto",
       "season": 4,
@@ -1972,7 +2381,7 @@
       ]
     },
     {
-      "id": 179,
+      "id": 183,
       "text": "Ma'am, I wish that was all, but I'm afraid we had to have emergency surgery performed upon arrival at headquarters, after discovery of a small rodent in the rectal passage.",
       "character": "Ralph Cifaretto",
       "season": 4,
@@ -1986,7 +2395,7 @@
       ]
     },
     {
-      "id": 180,
+      "id": 184,
       "text": "A. She was a hooah. B. She hit me.",
       "character": "Ralph Cifaretto",
       "season": 3,
@@ -2000,7 +2409,7 @@
       ]
     },
     {
-      "id": 181,
+      "id": 185,
       "text": "And that wasn't my kid she was carrying.",
       "character": "Ralph Cifaretto",
       "season": 3,
@@ -2014,7 +2423,7 @@
       ]
     },
     {
-      "id": 182,
+      "id": 186,
       "text": "I was doing a lot of coke at the time.",
       "character": "Ralph Cifaretto",
       "season": 3,
@@ -2028,7 +2437,7 @@
       ]
     },
     {
-      "id": 183,
+      "id": 187,
       "text": "What are you, a vegetarian? You eat beef and sausage by the fucking carload.",
       "character": "Ralph Cifaretto",
       "season": 4,
@@ -2038,11 +2447,13 @@
         "anger",
         "cruelty",
         "body shaming",
-        "confrontation"
+        "confrontation",
+        "crude humor",
+        "food"
       ]
     },
     {
-      "id": 184,
+      "id": 188,
       "text": "It's my fault she's a klutz?",
       "character": "Ralph Cifaretto",
       "season": 3,
@@ -2056,7 +2467,7 @@
       ]
     },
     {
-      "id": 185,
+      "id": 189,
       "text": "What is this, a handsome contest?",
       "character": "Ralph Cifaretto",
       "season": 3,
@@ -2070,7 +2481,7 @@
       ]
     },
     {
-      "id": 186,
+      "id": 190,
       "text": "That way the macaroni absorbs the gravy instead of just coats it.",
       "character": "Ralph Cifaretto",
       "season": 3,
@@ -2084,7 +2495,7 @@
       ]
     },
     {
-      "id": 187,
+      "id": 191,
       "text": "I represent a group of concerned citizens who are very upset about this protest you're spearheading, no puns intended.",
       "character": "Ralph Cifaretto",
       "season": 4,
@@ -2098,7 +2509,7 @@
       ]
     },
     {
-      "id": 188,
+      "id": 192,
       "text": "Who's he think's keeping that fat bitch in Devil Dogs anyway?",
       "character": "Ralph Cifaretto",
       "season": 4,
@@ -2112,7 +2523,7 @@
       ]
     },
     {
-      "id": 189,
+      "id": 193,
       "text": "Cause if you don't pay me back I ain't gonna be able to hurt you.",
       "character": "Ralph Cifaretto",
       "season": 4,
@@ -2122,11 +2533,13 @@
         "threat",
         "violence",
         "intimidation",
-        "money"
+        "money",
+        "anger",
+        "frustration"
       ]
     },
     {
-      "id": 190,
+      "id": 194,
       "text": "All this over some dead hooah?",
       "character": "Ralph Cifaretto",
       "season": 3,
@@ -2136,11 +2549,14 @@
         "denial",
         "misogyny",
         "violence",
-        "resentment"
+        "resentment",
+        "dark humor",
+        "one-liner",
+        "death"
       ]
     },
     {
-      "id": 191,
+      "id": 195,
       "text": "Fuck him and his turkey. I oughta shove a drumstick up his ass.",
       "character": "Ralph Cifaretto",
       "season": 3,
@@ -2150,11 +2566,13 @@
         "disrespect",
         "thanksgiving",
         "rebellion",
-        "insult"
+        "insult",
+        "crude humor",
+        "frustration"
       ]
     },
     {
-      "id": 192,
+      "id": 196,
       "text": "What? You think I'm afraid of that fat fuck?",
       "character": "Ralph Cifaretto",
       "season": 3,
@@ -2164,11 +2582,12 @@
         "defiance",
         "disrespect",
         "arrogance",
-        "conflict"
+        "conflict",
+        "crude humor"
       ]
     },
     {
-      "id": 193,
+      "id": 197,
       "text": "Don't get fucking filthy about it.",
       "character": "Ralph Cifaretto",
       "season": 3,
@@ -2178,11 +2597,13 @@
         "discomfort",
         "humor",
         "boundaries",
-        "vulgarity"
+        "vulgarity",
+        "crude humor",
+        "one-liner"
       ]
     },
     {
-      "id": 194,
+      "id": 198,
       "text": "I have come to reclaim Rome for my people.",
       "character": "Ralph Cifaretto",
       "season": 3,
@@ -2192,11 +2613,14 @@
         "fantasy",
         "arrogance",
         "roman history",
-        "comedy"
+        "comedy",
+        "pop culture",
+        "history",
+        "conversation"
       ]
     },
     {
-      "id": 195,
+      "id": 199,
       "text": "Tomorrow I can be on time, but you'll be stupid forever.",
       "character": "Ralph Cifaretto",
       "season": 3,
@@ -2210,7 +2634,7 @@
       ]
     },
     {
-      "id": 196,
+      "id": 200,
       "text": "A real lack of standards, your generation.",
       "character": "Ralph Cifaretto",
       "season": 4,
@@ -2220,11 +2644,12 @@
         "insult",
         "generational criticism",
         "hypocrisy",
-        "disrespect"
+        "disrespect",
+        "one-liner"
       ]
     },
     {
-      "id": 197,
+      "id": 201,
       "text": "You yap worse than six barbers.",
       "character": "Uncle Junior",
       "season": 1,
@@ -2234,11 +2659,13 @@
         "insult",
         "impatience",
         "humor",
-        "criticism"
+        "criticism",
+        "one-liner",
+        "dark humor"
       ]
     },
     {
-      "id": 198,
+      "id": 202,
       "text": "So what? No fuckin ziti now?",
       "character": "AJ Soprano",
       "season": 1,
@@ -2248,11 +2675,13 @@
         "disappointment",
         "food",
         "comedy",
-        "teenage attitude"
+        "teenage attitude",
+        "crude humor",
+        "one-liner"
       ]
     },
     {
-      "id": 199,
+      "id": 203,
       "text": "You look like a Puerto Rican whore.",
       "character": "Phil Leotardo",
       "season": 6,
@@ -2267,7 +2696,7 @@
       ]
     },
     {
-      "id": 200,
+      "id": 204,
       "text": "WHAT IS THIS, THE FUCKIN' UN NOW?!",
       "character": "Johnny Sack",
       "season": 5,
@@ -2278,11 +2707,13 @@
         "disagreement",
         "mob politics",
         "frustration",
-        "authority"
+        "authority",
+        "crude humor",
+        "one-liner"
       ]
     },
     {
-      "id": 201,
+      "id": 205,
       "text": "I'm the motherfuckin fuckin one who calls the shots.",
       "character": "Tony Soprano",
       "season": 2,
@@ -2292,11 +2723,12 @@
         "dominance",
         "leadership",
         "respect",
-        "intimidation"
+        "intimidation",
+        "crude humor"
       ]
     },
     {
-      "id": 202,
+      "id": 206,
       "text": "You got a bee on your hat.",
       "character": "Furio Giunta",
       "season": 3,
@@ -2306,11 +2738,13 @@
         "intimidation",
         "comedy",
         "menace",
-        "absurdity"
+        "absurdity",
+        "clothes",
+        "one-liner"
       ]
     },
     {
-      "id": 203,
+      "id": 207,
       "text": "Take it easy, we're not making a Western here.",
       "character": "Uncle Junior",
       "season": 1,
@@ -2320,11 +2754,13 @@
         "violence",
         "restraint",
         "mob strategy",
-        "humor"
+        "humor",
+        "one-liner",
+        "dark humor"
       ]
     },
     {
-      "id": 204,
+      "id": 208,
       "text": "You have a problem besides those fucking pants?",
       "character": "Paulie Gualtieri",
       "season": 3,
@@ -2332,13 +2768,16 @@
       "tags": [
         "insult",
         "intimidation",
-        "fashion",
+        "clothes",
         "annoyance",
-        "threat"
+        "threat",
+        "comedy",
+        "crude humor",
+        "one-liner"
       ]
     },
     {
-      "id": 205,
+      "id": 209,
       "text": "Sharp as a cue ball.",
       "character": "Uncle Junior",
       "season": 3,
@@ -2348,11 +2787,13 @@
         "stupidity",
         "sarcasm",
         "judgment",
-        "mockery"
+        "mockery",
+        "one-liner",
+        "dark humor"
       ]
     },
     {
-      "id": 206,
+      "id": 210,
       "text": "I'm with the Vipers!",
       "character": "Christopher Moltisanti",
       "season": 6,
@@ -2362,11 +2803,12 @@
         "robbery",
         "biker gang",
         "comedy",
-        "adrenaline"
+        "adrenaline",
+        "one-liner"
       ]
     },
     {
-      "id": 207,
+      "id": 211,
       "text": "He's got tremendous moxie for his size.",
       "character": "Uncle Junior",
       "season": 1,
@@ -2376,11 +2818,13 @@
         "toughness",
         "leadership",
         "size",
-        "mob judgment"
+        "mob judgment",
+        "one-liner",
+        "dark humor"
       ]
     },
     {
-      "id": 208,
+      "id": 212,
       "text": "You're supposed to push Webistics!",
       "character": "Christopher Moltisanti",
       "season": 2,
@@ -2396,7 +2840,7 @@
       ]
     },
     {
-      "id": 209,
+      "id": 213,
       "text": "It's all a big nothing. What makes you so special?",
       "character": "Livia Soprano",
       "season": 2,
@@ -2410,7 +2854,7 @@
       ]
     },
     {
-      "id": 210,
+      "id": 214,
       "text": "Timeline got fucked up.",
       "character": "Silvio Dante",
       "season": 3,
@@ -2422,11 +2866,12 @@
         "deflection",
         "absurdity",
         "time",
-        "late"
+        "late",
+        "crude humor"
       ]
     },
     {
-      "id": 211,
+      "id": 215,
       "text": "Fuck the tomatoes, I'll take the scarole.",
       "character": "Feech La Manna",
       "season": 5,
@@ -2436,11 +2881,13 @@
         "greed",
         "old-school",
         "food",
-        "priorities"
+        "priorities",
+        "crude humor",
+        "one-liner"
       ]
     },
     {
-      "id": 212,
+      "id": 216,
       "text": "All due respect, you got no fucking idea what it's like to be number one. Every decision you make affects every facet of every other fucking thing. It's too much to deal with almost. And in the end, you're completely alone with it all.",
       "character": "Tony Soprano",
       "season": 5,
@@ -2450,11 +2897,14 @@
         "loneliness",
         "pressure",
         "authority",
-        "responsibility"
+        "responsibility",
+        "crude humor",
+        "power",
+        "status"
       ]
     },
     {
-      "id": 213,
+      "id": 217,
       "text": "You call or go anywhere near him or his family, they'll be scraping your nipples off these fine leather seats. And here's the point to remember: my face will be the last one you see, not Tony's. We understand each other? It won't be cinematic.",
       "character": "Patsy Parisi",
       "season": 3,
@@ -2464,11 +2914,14 @@
         "intimidation",
         "revenge",
         "fear",
-        "warning"
+        "warning",
+        "family",
+        "violence",
+        "clothes"
       ]
     },
     {
-      "id": 214,
+      "id": 218,
       "text": "I put the grief behind me. Let me hear you say it.",
       "character": "Tony Soprano",
       "season": 2,
@@ -2482,7 +2935,7 @@
       ]
     },
     {
-      "id": 215,
+      "id": 219,
       "text": "You ever feel like nothing good was ever gonna happen to you?",
       "character": "Christopher Moltisanti",
       "season": 1,
@@ -2496,7 +2949,24 @@
       ]
     },
     {
-      "id": 216,
+      "id": 220,
+      "text": "I'm like King Midas in reverse. Everything I touch turns to shit.",
+      "character": "Tony Soprano",
+      "season": 1,
+      "episode": 12,
+      "tags": [
+        "depression",
+        "failure",
+        "self-loathing",
+        "despair",
+        "guilt",
+        "crude humor",
+        "negativity",
+        "pop culture"
+      ]
+    },
+    {
+      "id": 221,
       "text": "I don't even know why I come here. Got nothing else to do, I guess.",
       "character": "Tony Soprano",
       "season": 1,
@@ -2510,7 +2980,7 @@
       ]
     },
     {
-      "id": 217,
+      "id": 222,
       "text": "Discontinue the lithium.",
       "character": "Dr. Jennifer Melfi",
       "season": 1,
@@ -2524,7 +2994,7 @@
       ]
     },
     {
-      "id": 218,
+      "id": 223,
       "text": "Why do you think I'm talking to you like this?",
       "character": "Rosalie Aprile",
       "season": 6,
@@ -2538,7 +3008,7 @@
       ]
     },
     {
-      "id": 219,
+      "id": 224,
       "text": "Fucking nosy! Eat your manicott!",
       "character": "Uncle Junior",
       "season": 6,
@@ -2548,11 +3018,14 @@
         "family",
         "secrecy",
         "anger",
-        "food"
+        "food",
+        "one-liner",
+        "dark humor",
+        "crude humor"
       ]
     },
     {
-      "id": 220,
+      "id": 225,
       "text": "Don't you love me?",
       "character": "Tony Soprano",
       "season": 5,
@@ -2562,11 +3035,12 @@
         "vulnerability",
         "aging",
         "dementia",
-        "love"
+        "love",
+        "relationships"
       ]
     },
     {
-      "id": 221,
+      "id": 226,
       "text": "I gave that fuck pieces of my soul, Adriana. You know what he said to me? He said I should have a fucking drink.",
       "character": "Christopher Moltisanti",
       "season": 5,
@@ -2576,11 +3050,12 @@
         "addiction",
         "loyalty",
         "pain",
-        "disillusionment"
+        "disillusionment",
+        "crude humor"
       ]
     },
     {
-      "id": 222,
+      "id": 227,
       "text": "That's the guy, Adriana. My uncle Tony. The guy I'm going to hell for.",
       "character": "Christopher Moltisanti",
       "season": 5,
@@ -2590,11 +3065,13 @@
         "damnation",
         "guilt",
         "family",
-        "betrayal"
+        "betrayal",
+        "religion",
+        "morality"
       ]
     },
     {
-      "id": 223,
+      "id": 228,
       "text": "You're not listening. I'm not charging you because I won't take blood money. And you can't either. One thing you can never say: that you haven't been told.",
       "character": "Dr. Krakower",
       "season": 3,
@@ -2604,11 +3081,12 @@
         "warning",
         "blood money",
         "accountability",
-        "truth"
+        "truth",
+        "money"
       ]
     },
     {
-      "id": 224,
+      "id": 229,
       "text": "My father told me never get old. I should have listened to him.",
       "character": "Uncle Junior",
       "season": 4,
@@ -2618,11 +3096,14 @@
         "regret",
         "mortality",
         "bitterness",
-        "decline"
+        "decline",
+        "one-liner",
+        "dark humor",
+        "family"
       ]
     },
     {
-      "id": 225,
+      "id": 230,
       "text": "You're looking at them.",
       "character": "Tony Soprano",
       "season": 1,
@@ -2636,7 +3117,7 @@
       ]
     },
     {
-      "id": 226,
+      "id": 231,
       "text": "How could you fucking do this to us?",
       "character": "Christopher Moltisanti",
       "season": 4,
@@ -2646,11 +3127,27 @@
         "addiction",
         "rage",
         "relationship",
-        "grief"
+        "grief",
+        "crude humor",
+        "one-liner"
       ]
     },
     {
-      "id": 227,
+      "id": 232,
+      "text": "You're crowding me.",
+      "character": "Tony Blundetto",
+      "season": 5,
+      "episode": 12,
+      "tags": [
+        "pressure",
+        "trauma",
+        "warning",
+        "resentment",
+        "volatility"
+      ]
+    },
+    {
+      "id": 233,
       "text": "Let's be honest about the great Dickie Moltisanti, my dad, your hero. He wasn't much more than a fucking junkie.",
       "character": "Christopher Moltisanti",
       "season": 5,
@@ -2660,11 +3157,13 @@
         "disillusionment",
         "addiction",
         "truth",
-        "resentment"
+        "resentment",
+        "crude humor",
+        "family"
       ]
     },
     {
-      "id": 228,
+      "id": 234,
       "text": "I ordered some for the table.",
       "character": "Tony Soprano",
       "season": 6,
@@ -2678,7 +3177,7 @@
       ]
     },
     {
-      "id": 229,
+      "id": 235,
       "text": "We worry so much. Sometimes it feels like that's all we do, but in the end it just gets washed away. All of it just gets washed away.",
       "character": "Carmela Soprano",
       "season": 6,
@@ -2692,7 +3191,7 @@
       ]
     },
     {
-      "id": 230,
+      "id": 236,
       "text": "Sometimes, we're all hypocrites.",
       "character": "Meadow Soprano",
       "season": 6,
@@ -2702,11 +3201,13 @@
         "morality",
         "family",
         "self-awareness",
-        "judgment"
+        "judgment",
+        "trust",
+        "loyalty"
       ]
     },
     {
-      "id": 231,
+      "id": 237,
       "text": "No more of this, Butchie. No more.",
       "character": "Phil Leotardo",
       "season": 6,
@@ -2720,9 +3221,9 @@
       ]
     },
     {
-      "id": 232,
+      "id": 238,
       "text": "Yeah, again with the money. It's settled, John. So either name a price or get the fuck over it.",
-      "character": "Little Carmine Lupertazzi",
+      "character": "Carmine Lupertazzi",
       "season": 4,
       "episode": 4,
       "tags": [
@@ -2730,11 +3231,12 @@
         "negotiation",
         "authority",
         "conflict",
-        "finality"
+        "finality",
+        "crude humor"
       ]
     },
     {
-      "id": 233,
+      "id": 239,
       "text": "That sugarless motherfucker is the last drink you're ever gonna have.",
       "character": "Tony Soprano",
       "season": 2,
@@ -2744,11 +3246,12 @@
         "execution",
         "betrayal",
         "violence",
-        "finality"
+        "finality",
+        "crude humor"
       ]
     },
     {
-      "id": 234,
+      "id": 240,
       "text": "Next time you come in, you come heavy or not at all.",
       "character": "Uncle Junior",
       "season": 1,
@@ -2758,11 +3261,13 @@
         "power",
         "respect",
         "threat",
-        "mob protocol"
+        "mob protocol",
+        "one-liner",
+        "dark humor"
       ]
     },
     {
-      "id": 235,
+      "id": 241,
       "text": "It's in his blood, this miserable fucking existence. My rotten, fucking putrid genes have infected my kid's soul. That's my gift to my son.",
       "character": "Tony Soprano",
       "season": 6,
@@ -2772,11 +3277,12 @@
         "fatherhood",
         "guilt",
         "genetics",
-        "despair"
+        "despair",
+        "crude humor"
       ]
     },
     {
-      "id": 236,
+      "id": 242,
       "text": "Sometimes you tell a lie so long, you don't know when to stop. You don't know when it's safe.",
       "character": "Vito Spatafore",
       "season": 6,
@@ -2786,11 +3292,14 @@
         "lies",
         "fear",
         "survival",
-        "self-deception"
+        "self-deception",
+        "trust",
+        "loyalty",
+        "betrayal"
       ]
     },
     {
-      "id": 237,
+      "id": 243,
       "text": "Sometimes I feel like I've come in at the end. The best is over.",
       "character": "Tony Soprano",
       "season": 1,
@@ -2804,7 +3313,7 @@
       ]
     },
     {
-      "id": 238,
+      "id": 244,
       "text": "You don't understand. We can't send him to military school. How are we gonna save this kid?",
       "character": "Tony Soprano",
       "season": 3,
@@ -2814,11 +3323,26 @@
         "fear",
         "vulnerability",
         "family",
-        "panic"
+        "panic",
+        "confusion"
       ]
     },
     {
-      "id": 239,
+      "id": 245,
+      "text": "There's no geographical solution to an emotional problem.",
+      "character": "Dr. Jennifer Melfi",
+      "season": 4,
+      "episode": 13,
+      "tags": [
+        "therapy",
+        "avoidance",
+        "emotional pain",
+        "self-deception",
+        "truth"
+      ]
+    },
+    {
+      "id": 246,
       "text": "More is lost by indecision than wrong decision.",
       "character": "Tony Soprano",
       "season": 4,
@@ -2832,7 +3356,7 @@
       ]
     },
     {
-      "id": 240,
+      "id": 247,
       "text": "The only reason you have anything is because of my fucking sweat. You knew every step of the way where the money comes from. You walk around that fucking mansion with your $500 shoes and your diamond rings and you act like butter wouldn't melt in your mouth. You're entitled to shit.",
       "character": "Tony Soprano",
       "season": 4,
@@ -2842,11 +3366,13 @@
         "money",
         "hypocrisy",
         "resentment",
-        "confrontation"
+        "confrontation",
+        "crude humor",
+        "conversation"
       ]
     },
     {
-      "id": 241,
+      "id": 248,
       "text": "Don't put me to the test.",
       "character": "Tony Soprano",
       "season": 2,
@@ -2860,7 +3386,7 @@
       ]
     },
     {
-      "id": 242,
+      "id": 249,
       "text": "It's none of your fucking business which side of the bed I wake up on.",
       "character": "Tony Soprano",
       "season": 5,
@@ -2870,11 +3396,14 @@
         "anger",
         "defensiveness",
         "authority",
-        "boundaries"
+        "boundaries",
+        "crude humor",
+        "business",
+        "work"
       ]
     },
     {
-      "id": 243,
+      "id": 250,
       "text": "You don't shit where you eat. And you really don't shit where I eat.",
       "character": "Tony Soprano",
       "season": 4,
@@ -2884,11 +3413,12 @@
         "business",
         "warning",
         "respect",
-        "control"
+        "control",
+        "crude humor"
       ]
     },
     {
-      "id": 244,
+      "id": 251,
       "text": "If the proper response is not forthcoming in a businesslike time frame, my next move will not be further conversation.",
       "character": "Johnny Sack",
       "season": 5,
@@ -2898,11 +3428,14 @@
         "diplomacy",
         "mob politics",
         "pressure",
-        "finality"
+        "finality",
+        "business",
+        "work",
+        "conversation"
       ]
     },
     {
-      "id": 245,
+      "id": 252,
       "text": "Somebody's talking too much, and it's costing me money.",
       "character": "Johnny Sack",
       "season": 4,
@@ -2916,7 +3449,39 @@
       ]
     },
     {
-      "id": 246,
+      "id": 253,
+      "text": "We're soldiers. Soldiers don't go to hell.",
+      "character": "Tony Soprano",
+      "season": 2,
+      "episode": 9,
+      "tags": [
+        "morality",
+        "rationalization",
+        "violence",
+        "guilt",
+        "denial",
+        "religion"
+      ]
+    },
+    {
+      "id": 254,
+      "text": "What kind of person can I be, where his own mother wants him dead?",
+      "character": "Tony Soprano",
+      "season": 1,
+      "episode": 12,
+      "tags": [
+        "family",
+        "betrayal",
+        "depression",
+        "motherhood",
+        "despair",
+        "death",
+        "dark humor",
+        "grief"
+      ]
+    },
+    {
+      "id": 255,
       "text": "They needed us to build their cities and dig their subways, and make them richer. The Carnegies and the Rockefellers, they needed worker bees and there we were. But some of us didn't want to swarm around their hive and lose who we were. We wanted to stay Italian and preserve the things that meant something to us. Honor, and family, and loyalty. And some of us wanted a piece of the action.",
       "character": "Tony Soprano",
       "season": 4,
@@ -2926,51 +3491,69 @@
         "class",
         "history",
         "family",
-        "pride"
+        "pride",
+        "trust",
+        "loyalty",
+        "betrayal"
       ]
     },
     {
-      "id": 247,
+      "id": 256,
       "text": "He never had the makings of a varsity athlete",
       "character": "Uncle Junior",
       "season": 5,
       "episode": 3,
       "tags": [
-        "\" insult"
+        "insult",
+        "sports",
+        "one-liner",
+        "dark humor"
       ]
     },
     {
-      "id": 248,
+      "id": 257,
       "text": "I'm losing my balls over here! This fucking moron's playing hazelnuts!",
       "character": "Silvio Dante",
       "season": 2,
       "episode": 6,
       "tags": [
-        "\"frustration"
+        "frustration",
+        "losing",
+        "games",
+        "mob protocol",
+        "crude humor",
+        "insult"
       ]
     },
     {
-      "id": 249,
+      "id": 258,
       "text": "You equate love with money",
       "character": "Carmela Soprano",
       "season": 4,
       "episode": 4,
       "tags": [
-        "\"love"
+        "love",
+        "money",
+        "marriage",
+        "relationships",
+        "dysfunction",
+        "marriage issues"
       ]
     },
     {
-      "id": 250,
+      "id": 259,
       "text": "What's different between you and me is you're going to hell when you die!",
       "character": "Carmela Soprano",
       "season": 1,
       "episode": 13,
       "tags": [
-        "\"religion"
+        "religion",
+        "anger",
+        "morality"
       ]
     },
     {
-      "id": 251,
+      "id": 260,
       "text": "Is nothing sacred?!",
       "character": "Johnny Sack",
       "season": 4,
@@ -2978,11 +3561,16 @@
       "tags": [
         "anger",
         "respect",
-        "insult"
+        "insult",
+        "power",
+        "status",
+        "mob protocol",
+        "defiance",
+        "one-liner"
       ]
     },
     {
-      "id": 252,
+      "id": 261,
       "text": "It's a joke! I was here, it's a joke.",
       "character": "Vito Spatafore",
       "season": 6,
@@ -2995,7 +3583,7 @@
       ]
     },
     {
-      "id": 253,
+      "id": 262,
       "text": "Give me one thousand dollars.",
       "character": "Furio Giunta",
       "season": 2,
@@ -3003,77 +3591,89 @@
       "tags": [
         "extortion",
         "intimidation",
-        "comedy"
+        "comedy",
+        "money",
+        "one-liner"
       ]
     },
     {
-      "id": 254,
+      "id": 263,
       "text": "You tellin' me you never pondered that, the back thing with Notre Dame?",
       "character": "Bobby Bacala",
       "season": 4,
       "episode": 1,
       "tags": [
         "comedy",
-        "confusion"
+        "confusion",
+        "pop culture",
+        "malapropism"
       ]
     },
     {
-      "id": 255,
+      "id": 264,
       "text": "ROADIES?!",
       "character": "Bobby Bacala",
       "season": 6,
       "episode": 13,
       "tags": [
         "comedy",
-        "shock"
+        "shock",
+        "one-liner"
       ]
     },
     {
-      "id": 256,
+      "id": 265,
       "text": "Fuck this! It's not bad enough you wake me in the middle of the night, I gotta get my balls broken too? I got my limits too, Junior.",
       "character": "Bobby Bacala",
       "season": 2,
       "episode": 11,
       "tags": [
         "anger",
-        "boundaries"
+        "boundaries",
+        "crude humor"
       ]
     },
     {
-      "id": 257,
+      "id": 266,
       "text": "I get it, he drives a Lincoln. So what?",
       "character": "Bobby Bacala",
       "season": 4,
       "episode": 5,
       "tags": [
         "comedy",
-        "ignorance"
+        "ignorance",
+        "one-liner"
       ]
     },
     {
-      "id": 258,
+      "id": 267,
       "text": "It's hard to say. Flesh wound maybe. Head shot, I dunno. On the other hand, anything's possible.",
       "character": "Bobby Bacala",
       "season": 3,
       "episode": 11,
       "tags": [
         "comedy",
-        "indecision"
+        "indecision",
+        "confusion"
       ]
     },
     {
-      "id": 259,
+      "id": 268,
       "text": "I'm in awe of you.",
       "character": "Bobby Bacala",
       "season": 2,
       "episode": 12,
       "tags": [
         "respect",
-        "malapropism"
+        "malapropism",
+        "optimism",
+        "advice",
+        "admiration",
+        "sarcasm"
       ]
     },
     {
-      "id": 260,
+      "id": 269,
       "text": "Why don't you look in the mirror sometime, you insensitive cocksucker.",
       "character": "Bobby Bacala",
       "season": 4,
@@ -3082,11 +3682,13 @@
         "anger",
         "insult",
         "weight",
-        "fat"
+        "fat",
+        "crude humor",
+        "sex"
       ]
     },
     {
-      "id": 261,
+      "id": 270,
       "text": "It's like a whole different language with these computuhs!",
       "character": "Bobby Bacala",
       "season": 4,
@@ -3100,28 +3702,33 @@
       ]
     },
     {
-      "id": 262,
+      "id": 271,
       "text": "This guy ever stop breakin' balls?",
       "character": "Bobby Bacala",
       "season": 6,
       "episode": 6,
       "tags": [
-        "annoyance"
+        "annoyance",
+        "crude humor",
+        "one-liner"
       ]
     },
     {
-      "id": 263,
+      "id": 272,
       "text": "If I were to lend my support to a man like Dick Hoffman, I might as well put a bullet - here, here and here.",
       "character": "Bobby Bacala",
       "season": 4,
       "episode": 7,
       "tags": [
         "politics",
-        "drama"
+        "drama",
+        "crude humor",
+        "money",
+        "sex"
       ]
     },
     {
-      "id": 264,
+      "id": 273,
       "text": "I wouldn't mind sittin' around all day smokin' mushrooms and collectin' government checks.",
       "character": "Bobby Bacala",
       "season": 4,
@@ -3131,22 +3738,26 @@
         "comedy",
         "indians",
         "native americans",
-        "handouts"
+        "handouts",
+        "food",
+        "nature"
       ]
     },
     {
-      "id": 265,
+      "id": 274,
       "text": "Mud? What are you, Marge Hingenbrender now? What do you know about the mud? You been spying on me? What, I can't go to the cemetery? I got to get permission from you?",
       "character": "Bobby Bacala",
       "season": 4,
       "episode": 11,
       "tags": [
         "defensiveness",
-        "argument"
+        "argument",
+        "suspicion",
+        "family"
       ]
     },
     {
-      "id": 266,
+      "id": 275,
       "text": "The Parker Brothers took the time to think all this out. I think we should respect that.",
       "character": "Bobby Bacala",
       "season": 6,
@@ -3154,31 +3765,41 @@
       "tags": [
         "comedy",
         "rules",
-        "games"
+        "games",
+        "power",
+        "status",
+        "mob protocol"
       ]
     },
     {
-      "id": 267,
+      "id": 276,
       "text": "You probably don't even hear it when it happens",
       "character": "Bobby Bacala",
       "season": 6,
       "episode": 11,
       "tags": [
-        "\"death"
+        "death",
+        "confusion",
+        "foreshadowing",
+        "mortality"
       ]
     },
     {
-      "id": 268,
+      "id": 277,
       "text": "Karens Ziti?",
       "character": "Bobby Bacala",
       "season": 4,
       "episode": 11,
       "tags": [
-        "\"food"
+        "food",
+        "italian food",
+        "dinner",
+        "comedy",
+        "one-liner"
       ]
     },
     {
-      "id": 269,
+      "id": 278,
       "text": "I did, then I put it in drive.",
       "character": "Richie Aprile",
       "season": 2,
@@ -3186,11 +3807,12 @@
       "tags": [
         "violence",
         "dark humor",
-        "defiance"
+        "defiance",
+        "one-liner"
       ]
     },
     {
-      "id": 270,
+      "id": 279,
       "text": "Suckin up to Tony Soprano has done wonders for you. I go away, I come back... you're a tough guy.",
       "character": "Richie Aprile",
       "season": 2,
@@ -3202,7 +3824,7 @@
       ]
     },
     {
-      "id": 271,
+      "id": 280,
       "text": "I put you in action. You got bad memory, veal parmesan sandwich... fuck you. I'll be back every Saturday partner.",
       "character": "Richie Aprile",
       "season": 2,
@@ -3211,11 +3833,13 @@
         "intimidation",
         "food",
         "business",
-        "loyalty"
+        "loyalty",
+        "crude humor",
+        "insult"
       ]
     },
     {
-      "id": 272,
+      "id": 281,
       "text": "Look kid, I shouldn't have to explain myself. I'm from the old school. You wanna raise your hand, you give her your last name. Then it's none of my fuckin' business. Until then, keep your hands in your pockets.",
       "character": "Richie Aprile",
       "season": 2,
@@ -3224,11 +3848,14 @@
         "mob protocol",
         "family",
         "respect",
-        "old school"
+        "old school",
+        "crude humor",
+        "business",
+        "work"
       ]
     },
     {
-      "id": 273,
+      "id": 282,
       "text": "I'm the guy who saved you from the hit parade.",
       "character": "Richie Aprile",
       "season": 2,
@@ -3240,7 +3867,7 @@
       ]
     },
     {
-      "id": 274,
+      "id": 283,
       "text": "Not as crazy as I used to be, still crazy enough to take an eye out.",
       "character": "Richie Aprile",
       "season": 2,
@@ -3252,7 +3879,7 @@
       ]
     },
     {
-      "id": 275,
+      "id": 284,
       "text": "Did you ever notice he's the only motherfucker who can smoke a cigarette in the rain with his hands tied behind his back? That nose is like a natural canopy.",
       "character": "Richie Aprile",
       "season": 2,
@@ -3264,7 +3891,7 @@
       ]
     },
     {
-      "id": 276,
+      "id": 285,
       "text": "The attitude on that camel-nose fuck. He ever lays his hand on my niece again I'm gonna tear him apart piece by piece.",
       "character": "Richie Aprile",
       "season": 2,
@@ -3273,11 +3900,12 @@
         "family",
         "violence",
         "anger",
-        "intimidation"
+        "intimidation",
+        "crude humor"
       ]
     },
     {
-      "id": 277,
+      "id": 286,
       "text": "You crossed the line on me once, Anthony, and I held my tongue. She may be your sister, but back the fuck off.",
       "character": "Richie Aprile",
       "season": 2,
@@ -3286,11 +3914,12 @@
         "power",
         "family",
         "anger",
-        "defiance"
+        "defiance",
+        "crude humor"
       ]
     },
     {
-      "id": 278,
+      "id": 287,
       "text": "It's your ball. You make the rules.",
       "character": "Richie Aprile",
       "season": 2,
@@ -3298,11 +3927,13 @@
       "tags": [
         "power",
         "respect",
-        "submission"
+        "submission",
+        "trust",
+        "loyalty"
       ]
     },
     {
-      "id": 279,
+      "id": 288,
       "text": "When I think of that jacket I gave your brother and he spit on it. I could slice an ear off his head.",
       "character": "Richie Aprile",
       "season": 2,
@@ -3311,11 +3942,13 @@
         "anger",
         "loyalty",
         "respect",
-        "betrayal"
+        "betrayal",
+        "family",
+        "clothes"
       ]
     },
     {
-      "id": 280,
+      "id": 289,
       "text": "I've been in line for ten fuckin years.",
       "character": "Richie Aprile",
       "season": 2,
@@ -3324,11 +3957,13 @@
         "power",
         "status",
         "respect",
-        "entitlement"
+        "entitlement",
+        "crude humor",
+        "one-liner"
       ]
     },
     {
-      "id": 281,
+      "id": 290,
       "text": "Sooner or later, you gotta face facts.",
       "character": "Big Pussy Bonpensiero",
       "season": 2,
@@ -3341,7 +3976,7 @@
       ]
     },
     {
-      "id": 282,
+      "id": 291,
       "text": "You passed me over for promotion, Ton'. You knew.",
       "character": "Big Pussy Bonpensiero",
       "season": 2,
@@ -3354,7 +3989,7 @@
       ]
     },
     {
-      "id": 283,
+      "id": 292,
       "text": "Swimmin'! The best exercise. Works every muscle group.",
       "character": "Big Pussy Bonpensiero",
       "season": 2,
@@ -3362,11 +3997,12 @@
       "tags": [
         "comedy",
         "health",
-        "death"
+        "death",
+        "one-liner"
       ]
     },
     {
-      "id": 284,
+      "id": 293,
       "text": "There was a fuckin rat, so you finger me? You don't think I didn't realize what was going on?",
       "character": "Big Pussy Bonpensiero",
       "season": 2,
@@ -3375,11 +4011,12 @@
         "betrayal",
         "trust",
         "anger",
-        "identity"
+        "identity",
+        "crude humor"
       ]
     },
     {
-      "id": 285,
+      "id": 294,
       "text": "When you come to my house three o'clock in the fuckin afternoon telling me you're my friend. That's when I knew I was in trouble.",
       "character": "Big Pussy Bonpensiero",
       "season": 2,
@@ -3388,11 +4025,13 @@
         "betrayal",
         "trust",
         "loyalty",
-        "fear"
+        "fear",
+        "crude humor",
+        "conversation"
       ]
     },
     {
-      "id": 286,
+      "id": 295,
       "text": "Remind me to never get sick again. Remind me please to never have a serious illness because with you, Silvio, Paulie, and all you pricks weakness likes to spread around.",
       "character": "Big Pussy Bonpensiero",
       "season": 2,
@@ -3405,7 +4044,7 @@
       ]
     },
     {
-      "id": 287,
+      "id": 296,
       "text": "It was a broad Tony, it was complicated.",
       "character": "Big Pussy Bonpensiero",
       "season": 2,
@@ -3417,7 +4056,7 @@
       ]
     },
     {
-      "id": 288,
+      "id": 297,
       "text": "Nothing changed, that's the problem. I still got two kids in college, one just got married, and needs my help.",
       "character": "Big Pussy Bonpensiero",
       "season": 2,
@@ -3430,7 +4069,7 @@
       ]
     },
     {
-      "id": 289,
+      "id": 298,
       "text": "I came to you Tony. I'm in your hands.",
       "character": "Big Pussy Bonpensiero",
       "season": 2,
@@ -3443,7 +4082,7 @@
       ]
     },
     {
-      "id": 290,
+      "id": 299,
       "text": "Hey, do you want to pat this down too?",
       "character": "Big Pussy Bonpensiero",
       "season": 2,
@@ -3455,7 +4094,7 @@
       ]
     },
     {
-      "id": 291,
+      "id": 300,
       "text": "I know the man and I see he's the one who's different with me.",
       "character": "Big Pussy Bonpensiero",
       "season": 2,
@@ -3468,7 +4107,7 @@
       ]
     },
     {
-      "id": 292,
+      "id": 301,
       "text": "Jesus Christ... I gotta sit down. I feel like I can't stand.",
       "character": "Big Pussy Bonpensiero",
       "season": 2,
@@ -3476,11 +4115,13 @@
       "tags": [
         "death",
         "fear",
-        "grief"
+        "grief",
+        "religion",
+        "morality"
       ]
     },
     {
-      "id": 293,
+      "id": 302,
       "text": "Anyway, four dollars a pound.",
       "character": "Big Pussy Bonpensiero",
       "season": 2,
@@ -3488,11 +4129,13 @@
       "tags": [
         "death",
         "comedy",
-        "betrayal"
+        "betrayal",
+        "money",
+        "one-liner"
       ]
     },
     {
-      "id": 294,
+      "id": 303,
       "text": "You know who had an arc? Noah.",
       "character": "Big Pussy Bonpensiero",
       "season": 1,
@@ -3500,11 +4143,12 @@
       "tags": [
         "religion",
         "comedy",
-        "crude humor"
+        "crude humor",
+        "one-liner"
       ]
     },
     {
-      "id": 295,
+      "id": 304,
       "text": "He disappears. He never comes home. They know but they don't know. They hope, maybe, he'll turn up... if.",
       "character": "Big Pussy Bonpensiero",
       "season": 2,
@@ -3513,11 +4157,14 @@
         "death",
         "grief",
         "betrayal",
-        "family"
+        "family",
+        "optimism",
+        "advice",
+        "confusion"
       ]
     },
     {
-      "id": 296,
+      "id": 305,
       "text": "I've been careful! I've got this down! I'm mind-fucking these donkeys like you wouldn't believe!",
       "character": "Big Pussy Bonpensiero",
       "season": 2,
@@ -3526,11 +4173,12 @@
         "business",
         "deception",
         "betrayal",
-        "comedy"
+        "comedy",
+        "crude humor"
       ]
     },
     {
-      "id": 297,
+      "id": 306,
       "text": "Trust me my boy, there's two things I'm good at - pulling dents, and spotting good blowjobs.",
       "character": "Big Pussy Bonpensiero",
       "season": 2,
@@ -3538,11 +4186,13 @@
       "tags": [
         "crude humor",
         "sex",
-        "comedy"
+        "comedy",
+        "trust",
+        "loyalty"
       ]
     },
     {
-      "id": 298,
+      "id": 307,
       "text": "I just heard that they're gonna jack a load of these Pokémon cards.",
       "character": "Big Pussy Bonpensiero",
       "season": 2,
@@ -3555,7 +4205,7 @@
       ]
     },
     {
-      "id": 299,
+      "id": 308,
       "text": "Go ahead, make a statement. I got fuckin' Johnnie Cochran right here for you!",
       "character": "Big Pussy Bonpensiero",
       "season": 1,
@@ -3563,11 +4213,13 @@
       "tags": [
         "comedy",
         "pop culture",
-        "business"
+        "business",
+        "crude humor",
+        "history"
       ]
     },
     {
-      "id": 300,
+      "id": 309,
       "text": "I'm fuckin' Rockford over here.",
       "character": "Big Pussy Bonpensiero",
       "season": 1,
@@ -3575,11 +4227,13 @@
       "tags": [
         "comedy",
         "pop culture",
-        "identity"
+        "identity",
+        "crude humor",
+        "one-liner"
       ]
     },
     {
-      "id": 301,
+      "id": 310,
       "text": "I've eaten more queens than Lancelot.",
       "character": "Big Pussy Bonpensiero",
       "season": 1,
@@ -3588,11 +4242,12 @@
         "crude humor",
         "sex",
         "comedy",
-        "pop culture"
+        "pop culture",
+        "one-liner"
       ]
     },
     {
-      "id": 302,
+      "id": 311,
       "text": "President Franklin is my best friend, and he's in there.",
       "character": "Big Pussy Bonpensiero",
       "season": 2,
@@ -3600,11 +4255,12 @@
       "tags": [
         "money",
         "comedy",
-        "betrayal"
+        "betrayal",
+        "conversation"
       ]
     },
     {
-      "id": 303,
+      "id": 312,
       "text": "Not in the face, okay?",
       "character": "Big Pussy Bonpensiero",
       "season": 2,
@@ -3617,7 +4273,7 @@
       ]
     },
     {
-      "id": 304,
+      "id": 313,
       "text": "Oh, again with the rape of the culture!",
       "character": "Big Pussy Bonpensiero",
       "season": 2,
@@ -3625,11 +4281,12 @@
       "tags": [
         "comedy",
         "pop culture",
-        "anger"
+        "anger",
+        "one-liner"
       ]
     },
     {
-      "id": 305,
+      "id": 314,
       "text": "I'll build a ramp up to your ass, drive a Lionel up in there.",
       "character": "Richie Aprile",
       "season": 2,
@@ -3638,11 +4295,12 @@
         "defiance",
         "violence",
         "comedy",
-        "intimidation"
+        "intimidation",
+        "crude humor"
       ]
     },
     {
-      "id": 306,
+      "id": 315,
       "text": "If there's ever anything you can do for me, let me know.",
       "character": "Richie Aprile",
       "season": 2,
@@ -3655,7 +4313,7 @@
       ]
     },
     {
-      "id": 307,
+      "id": 316,
       "text": "Coolers are like scissors, everybody wants one. Nobody has any fucking idea how much they cost. You put a Nigerian out on the street, have him sell these for a couple three bucks a piece. Who's not gonna say 'fuck it, give me one.'",
       "character": "Richie Aprile",
       "season": 2,
@@ -3663,11 +4321,12 @@
       "tags": [
         "business",
         "money",
-        "comedy"
+        "comedy",
+        "crude humor"
       ]
     },
     {
-      "id": 308,
+      "id": 317,
       "text": "What's mine is not yours to give me.",
       "character": "Richie Aprile",
       "season": 2,
@@ -3680,7 +4339,7 @@
       ]
     },
     {
-      "id": 309,
+      "id": 318,
       "text": "If you wanna talk like a fuckin mulignan, we'll send you to slip and fall school.",
       "character": "Richie Aprile",
       "season": 2,
@@ -3689,11 +4348,12 @@
         "intimidation",
         "insult",
         "power",
-        "mob protocol"
+        "mob protocol",
+        "crude humor"
       ]
     },
     {
-      "id": 310,
+      "id": 319,
       "text": "Someone leave a cage open at Turtle Back Zoo?",
       "character": "Richie Aprile",
       "season": 2,
@@ -3705,7 +4365,7 @@
       ]
     },
     {
-      "id": 311,
+      "id": 320,
       "text": "He's a shopping cart from here on out.",
       "character": "Richie Aprile",
       "season": 2,
@@ -3713,11 +4373,12 @@
       "tags": [
         "violence",
         "dark humor",
-        "defiance"
+        "defiance",
+        "one-liner"
       ]
     },
     {
-      "id": 312,
+      "id": 321,
       "text": "You're flexin'... YOU'RE FLEXIN'!",
       "character": "Richie Aprile",
       "season": 2,
@@ -3726,11 +4387,13 @@
         "power",
         "anger",
         "intimidation",
-        "defiance"
+        "defiance",
+        "sports",
+        "one-liner"
       ]
     },
     {
-      "id": 313,
+      "id": 322,
       "text": "Like the pimp says to his hos: keep 'em coming.",
       "character": "Richie Aprile",
       "season": 2,
@@ -3743,7 +4406,7 @@
       ]
     },
     {
-      "id": 314,
+      "id": 323,
       "text": "Kid, you think I started this life ten minutes ago?",
       "character": "Richie Aprile",
       "season": 2,
@@ -3756,7 +4419,7 @@
       ]
     },
     {
-      "id": 315,
+      "id": 324,
       "text": "When your fuckin credit runs out, Diamond Jim, until then get on the fuckin horn and order.",
       "character": "Richie Aprile",
       "season": 2,
@@ -3765,11 +4428,12 @@
         "business",
         "money",
         "intimidation",
-        "power"
+        "power",
+        "crude humor"
       ]
     },
     {
-      "id": 316,
+      "id": 325,
       "text": "What, you gonna cry now?",
       "character": "Richie Aprile",
       "season": 2,
@@ -3778,11 +4442,12 @@
         "violence",
         "intimidation",
         "anger",
-        "dark humor"
+        "dark humor",
+        "one-liner"
       ]
     },
     {
-      "id": 317,
+      "id": 326,
       "text": "Oh what, you gonna cry now? Put my fuckin dinner on the table and keep your mouth shut.",
       "character": "Richie Aprile",
       "season": 2,
@@ -3791,21 +4456,26 @@
         "anger",
         "violence",
         "family",
-        "intimidation"
+        "intimidation",
+        "crude humor",
+        "conversation"
       ]
     },
     {
-      "id": 318,
+      "id": 327,
       "text": "It's the jaaaacket",
       "character": "Richie Aprile",
       "season": 2,
       "episode": 8,
       "tags": [
-        "\"fashion"
+        "clothes",
+        "gifts",
+        "comedy",
+        "one-liner"
       ]
     },
     {
-      "id": 319,
+      "id": 328,
       "text": "Richie had third degree burns from trying to grill that trout with a downed power line. The same time, being electrocuted turned his life around.",
       "character": "Adriana La Cerva",
       "season": 1,
@@ -3814,11 +4484,14 @@
         "comedy",
         "dark humor",
         "health",
-        "pop culture"
+        "pop culture",
+        "power",
+        "status",
+        "mob protocol"
       ]
     },
     {
-      "id": 320,
+      "id": 329,
       "text": "I know you talk about it. You say that but you're fairly negative all the time.",
       "character": "Adriana La Cerva",
       "season": 4,
@@ -3831,7 +4504,7 @@
       ]
     },
     {
-      "id": 321,
+      "id": 330,
       "text": "He's not a bad person. He's very religious. He prays like all the time. He went through this period where he discovered his religion. He don't even do drugs anymore. He just deals.",
       "character": "Adriana La Cerva",
       "season": 4,
@@ -3844,7 +4517,7 @@
       ]
     },
     {
-      "id": 322,
+      "id": 331,
       "text": "Why don't you go haunt a house or something.",
       "character": "Adriana La Cerva",
       "season": 4,
@@ -3857,7 +4530,7 @@
       ]
     },
     {
-      "id": 323,
+      "id": 332,
       "text": "God, don't transfer me now. How green was my fucking valley.",
       "character": "Adriana La Cerva",
       "season": 3,
@@ -3865,11 +4538,14 @@
       "tags": [
         "comedy",
         "relationship",
-        "dark humor"
+        "dark humor",
+        "crude humor",
+        "religion",
+        "morality"
       ]
     },
     {
-      "id": 324,
+      "id": 333,
       "text": "When we first started going out, we made love all the time. Now, because of the drugs...you can no longer function as a man.",
       "character": "Adriana La Cerva",
       "season": 4,
@@ -3878,11 +4554,12 @@
         "relationship",
         "sex",
         "drugs",
-        "dark humor"
+        "dark humor",
+        "love"
       ]
     },
     {
-      "id": 325,
+      "id": 334,
       "text": "If it had been Christopher alone in the car with a woman, I would have killed him.",
       "character": "Adriana La Cerva",
       "season": 5,
@@ -3891,11 +4568,13 @@
         "love",
         "anger",
         "relationship",
-        "jealousy"
+        "jealousy",
+        "religion",
+        "morality"
       ]
     },
     {
-      "id": 326,
+      "id": 335,
       "text": "If you think I'm gonna blow this guy for your sick purposes, you are sadly mistaken.",
       "character": "Adriana La Cerva",
       "season": 5,
@@ -3908,7 +4587,7 @@
       ]
     },
     {
-      "id": 327,
+      "id": 336,
       "text": "Fuck you. I do enough for you people. You're not bugging my club.",
       "character": "Adriana La Cerva",
       "season": 5,
@@ -3917,11 +4596,14 @@
         "defiance",
         "loyalty",
         "anger",
-        "business"
+        "business",
+        "crude humor",
+        "insult",
+        "conversation"
       ]
     },
     {
-      "id": 328,
+      "id": 337,
       "text": "They broke my fucking chair!",
       "character": "Adriana La Cerva",
       "season": 4,
@@ -3929,11 +4611,12 @@
       "tags": [
         "comedy",
         "anger",
-        "crude humor"
+        "crude humor",
+        "one-liner"
       ]
     },
     {
-      "id": 329,
+      "id": 338,
       "text": "You said she had a nice ass! I was tryin'a say somethin nice, because she's your friend.",
       "character": "Adriana La Cerva",
       "season": 4,
@@ -3941,11 +4624,12 @@
       "tags": [
         "relationship",
         "comedy",
-        "crude humor"
+        "crude humor",
+        "conversation"
       ]
     },
     {
-      "id": 330,
+      "id": 339,
       "text": "I don't want another dog.",
       "character": "Adriana La Cerva",
       "season": 4,
@@ -3954,11 +4638,12 @@
         "grief",
         "family",
         "anger",
-        "animals"
+        "animals",
+        "one-liner"
       ]
     },
     {
-      "id": 331,
+      "id": 340,
       "text": "He sat on her while he was high!",
       "character": "Adriana La Cerva",
       "season": 4,
@@ -3967,11 +4652,12 @@
         "drugs",
         "comedy",
         "dark humor",
-        "animals"
+        "animals",
+        "one-liner"
       ]
     },
     {
-      "id": 332,
+      "id": 341,
       "text": "You can tell everything about a man by the way he treats women.",
       "character": "Adriana La Cerva",
       "season": 4,
@@ -3979,11 +4665,12 @@
       "tags": [
         "relationship",
         "respect",
-        "identity"
+        "identity",
+        "negativity"
       ]
     },
     {
-      "id": 333,
+      "id": 342,
       "text": "Where the fuck are you? I was makin cheese dogs for you!!",
       "character": "Adriana La Cerva",
       "season": 4,
@@ -3992,11 +4679,12 @@
         "relationship",
         "comedy",
         "food",
-        "anger"
+        "anger",
+        "crude humor"
       ]
     },
     {
-      "id": 334,
+      "id": 343,
       "text": "I was tryin'a say somethin nice, because she's your friend.",
       "character": "Christopher Moltisanti",
       "season": 4,
@@ -4005,21 +4693,25 @@
         "relationship",
         "comedy",
         "crude humor",
-        "compliments"
+        "compliments",
+        "conversation"
       ]
     },
     {
-      "id": 335,
+      "id": 344,
       "text": "WHAT'S YOURS IS YOURS PAULIE. WHAT'S NOT, BELONGS TO ANYBODY ELSE.",
       "character": "Feech La Manna",
       "season": 5,
       "episode": 3,
       "tags": [
-        "\"negotiation"
+        "negotiation",
+        "greed",
+        "intimidation",
+        "business"
       ]
     },
     {
-      "id": 336,
+      "id": 345,
       "text": "Know what the biggest change is for me? Broads shavin' their bushes. I went over to Silvio's, it's like the Girl Scouts in there.",
       "character": "Feech La Manna",
       "season": 5,
@@ -4032,7 +4724,7 @@
       ]
     },
     {
-      "id": 337,
+      "id": 346,
       "text": "It's all about setting a precedent.",
       "character": "Feech La Manna",
       "season": 5,
@@ -4045,7 +4737,7 @@
       ]
     },
     {
-      "id": 338,
+      "id": 347,
       "text": "It's day one. I'm in the mess. I look around, and I spot the biggest, blackest motherfucker that I can find. And I walk right up to him and I say: 'What the fuck are you looking at?' And with that, I hit him right across the fucking coconut.",
       "character": "Feech La Manna",
       "season": 5,
@@ -4054,11 +4746,12 @@
         "violence",
         "intimidation",
         "power",
-        "identity"
+        "identity",
+        "crude humor"
       ]
     },
     {
-      "id": 339,
+      "id": 348,
       "text": "Me? I'm Fred Astaire.",
       "character": "Feech La Manna",
       "season": 5,
@@ -4067,11 +4760,12 @@
         "comedy",
         "power",
         "pop culture",
-        "defiance"
+        "defiance",
+        "one-liner"
       ]
     },
     {
-      "id": 340,
+      "id": 349,
       "text": "Which entitles me to earn!",
       "character": "Feech La Manna",
       "season": 5,
@@ -4084,7 +4778,7 @@
       ]
     },
     {
-      "id": 341,
+      "id": 350,
       "text": "Good thing for me then that your book don't mean oogatz to me. What's yours is yours, Paulie, but what ain't is anybody else's. Now do yourself a fucking favor and get the fuck out of my store!",
       "character": "Feech La Manna",
       "season": 5,
@@ -4093,11 +4787,12 @@
         "power",
         "respect",
         "business",
-        "defiance"
+        "defiance",
+        "crude humor"
       ]
     },
     {
-      "id": 342,
+      "id": 351,
       "text": "Eleven years I ran it, no fights, no raids. Not to mention I got it coming.",
       "character": "Feech La Manna",
       "season": 5,
@@ -4110,7 +4805,7 @@
       ]
     },
     {
-      "id": 343,
+      "id": 352,
       "text": "How's that? I look better than Sinatra.",
       "character": "Feech La Manna",
       "season": 5,
@@ -4119,11 +4814,12 @@
         "comedy",
         "status",
         "pop culture",
-        "identity"
+        "identity",
+        "one-liner"
       ]
     },
     {
-      "id": 344,
+      "id": 353,
       "text": "It's important these young guys know the history.",
       "character": "Feech La Manna",
       "season": 5,
@@ -4136,7 +4832,7 @@
       ]
     },
     {
-      "id": 345,
+      "id": 354,
       "text": "Nah. It's where I make my weapons of mass destruction.",
       "character": "Feech La Manna",
       "season": 5,
@@ -4149,7 +4845,7 @@
       ]
     },
     {
-      "id": 346,
+      "id": 355,
       "text": "You hit the ground running, and you don't look back.",
       "character": "Feech La Manna",
       "season": 5,
@@ -4162,7 +4858,7 @@
       ]
     },
     {
-      "id": 347,
+      "id": 356,
       "text": "The Boy King.",
       "character": "Feech La Manna",
       "season": 5,
@@ -4171,11 +4867,12 @@
         "power",
         "status",
         "insult",
-        "identity"
+        "identity",
+        "one-liner"
       ]
     },
     {
-      "id": 348,
+      "id": 357,
       "text": "What's this, the fuckin' U.N. now?!",
       "character": "Johnny Sack",
       "season": 5,
@@ -4184,11 +4881,13 @@
         "comedy",
         "power",
         "anger",
-        "defiance"
+        "defiance",
+        "crude humor",
+        "one-liner"
       ]
     },
     {
-      "id": 349,
+      "id": 358,
       "text": "You know it wasn't long ago you used to wait in the car. As far as I'm concerned, you should still be there.",
       "character": "Johnny Sack",
       "season": 5,
@@ -4201,7 +4900,7 @@
       ]
     },
     {
-      "id": 350,
+      "id": 359,
       "text": "Two hundred grand for insulting my wife? What's next, he gets to fuck her for a million?",
       "character": "Johnny Sack",
       "season": 4,
@@ -4210,11 +4909,14 @@
         "anger",
         "love",
         "respect",
-        "dark humor"
+        "dark humor",
+        "crude humor",
+        "family",
+        "relationships"
       ]
     },
     {
-      "id": 351,
+      "id": 360,
       "text": "Junior, if there are any flies on you, they're paying fuckin' rent.",
       "character": "Johnny Sack",
       "season": 4,
@@ -4222,11 +4924,12 @@
       "tags": [
         "comedy",
         "insult",
-        "dark humor"
+        "dark humor",
+        "crude humor"
       ]
     },
     {
-      "id": 352,
+      "id": 361,
       "text": "Nicotine's an addictive substance!",
       "character": "Johnny Sack",
       "season": 4,
@@ -4235,11 +4938,12 @@
         "comedy",
         "health",
         "anger",
-        "dark humor"
+        "dark humor",
+        "one-liner"
       ]
     },
     {
-      "id": 353,
+      "id": 362,
       "text": "Those goddamn Deal-a-Meal cards!",
       "character": "Johnny Sack",
       "season": 4,
@@ -4248,11 +4952,12 @@
         "comedy",
         "love",
         "family",
-        "anger"
+        "anger",
+        "one-liner"
       ]
     },
     {
-      "id": 354,
+      "id": 363,
       "text": "Is nothing sacred? What happened to this thing? We bend more rules than the Catholic Church.",
       "character": "Johnny Sack",
       "season": 4,
@@ -4261,11 +4966,15 @@
         "mob protocol",
         "respect",
         "religion",
-        "anger"
+        "anger",
+        "power",
+        "status",
+        "trust",
+        "loyalty"
       ]
     },
     {
-      "id": 355,
+      "id": 364,
       "text": "To me she's beautiful. Rubenesque. That woman is my life.",
       "character": "Johnny Sack",
       "season": 4,
@@ -4279,7 +4988,7 @@
       ]
     },
     {
-      "id": 356,
+      "id": 365,
       "text": "You either deliver that prick to my door, or I will rain a shitstorm down on you and your family like you have never fucking seen.",
       "character": "Johnny Sack",
       "season": 5,
@@ -4288,11 +4997,13 @@
         "intimidation",
         "violence",
         "power",
-        "anger"
+        "anger",
+        "crude humor",
+        "family"
       ]
     },
     {
-      "id": 357,
+      "id": 366,
       "text": "The lone gunman theory.",
       "character": "Johnny Sack",
       "season": 5,
@@ -4301,11 +5012,12 @@
         "dark humor",
         "pop culture",
         "defiance",
-        "power"
+        "power",
+        "one-liner"
       ]
     },
     {
-      "id": 358,
+      "id": 367,
       "text": "I want your cousin on a FUCKING SPIT!",
       "character": "Johnny Sack",
       "season": 5,
@@ -4314,11 +5026,14 @@
         "anger",
         "violence",
         "loyalty",
-        "power"
+        "power",
+        "crude humor",
+        "family",
+        "one-liner"
       ]
     },
     {
-      "id": 359,
+      "id": 368,
       "text": "We're done here.",
       "character": "Johnny Sack",
       "season": 5,
@@ -4331,7 +5046,7 @@
       ]
     },
     {
-      "id": 360,
+      "id": 369,
       "text": "In the museum of noses, there goes the freaking Mona Lisa.",
       "character": "Johnny Sack",
       "season": 3,
@@ -4344,7 +5059,7 @@
       ]
     },
     {
-      "id": 361,
+      "id": 370,
       "text": "Phil treats nickels like manhole covers.",
       "character": "Johnny Sack",
       "season": 5,
@@ -4353,11 +5068,14 @@
         "comedy",
         "money",
         "business",
-        "dark humor"
+        "dark humor",
+        "greed",
+        "cheapness",
+        "one-liner"
       ]
     },
     {
-      "id": 362,
+      "id": 371,
       "text": "Speak.",
       "character": "Johnny Sack",
       "season": 4,
@@ -4370,7 +5088,7 @@
       ]
     },
     {
-      "id": 363,
+      "id": 372,
       "text": "Tomorrow I go into work. Creeps on this petty pace. Do I take orders from him again? That disgusting fucking cocksucking idiot son of his?",
       "character": "Johnny Sack",
       "season": 4,
@@ -4379,11 +5097,15 @@
         "anger",
         "power",
         "status",
-        "dark humor"
+        "dark humor",
+        "crude humor",
+        "business",
+        "work",
+        "sex"
       ]
     },
     {
-      "id": 364,
+      "id": 373,
       "text": "I'm accused of being part of a certain Italian-American subculture.",
       "character": "Johnny Sack",
       "season": 6,
@@ -4396,7 +5118,7 @@
       ]
     },
     {
-      "id": 365,
+      "id": 374,
       "text": "In light of recent humiliations, it's an honor to be joined by men, and not faggot ass cornholing cocksuckers like married my cousin. He should fuckin die!",
       "character": "Phil Leotardo",
       "season": 6,
@@ -4405,11 +5127,14 @@
         "anger",
         "family",
         "crude humor",
-        "loyalty"
+        "loyalty",
+        "insult",
+        "identity",
+        "sex"
       ]
     },
     {
-      "id": 366,
+      "id": 375,
       "text": "You want compromise? Twenty years in the can I wanted manicott', but I compromised. I ate grilled cheese off the radiator instead. I wanted to fuck a woman, but I compromised. I jacked off into a tissue. You see where I'm goin'?",
       "character": "Phil Leotardo",
       "season": 6,
@@ -4418,11 +5143,13 @@
         "power",
         "defiance",
         "dark humor",
-        "business"
+        "business",
+        "crude humor",
+        "food"
       ]
     },
     {
-      "id": 367,
+      "id": 376,
       "text": "Well, we're anonymous.",
       "character": "Phil Leotardo",
       "season": 5,
@@ -4431,11 +5158,12 @@
         "comedy",
         "dark humor",
         "identity",
-        "pop culture"
+        "pop culture",
+        "one-liner"
       ]
     },
     {
-      "id": 368,
+      "id": 377,
       "text": "There's no scraps in my scrapbook.",
       "character": "Phil Leotardo",
       "season": 6,
@@ -4448,7 +5176,7 @@
       ]
     },
     {
-      "id": 369,
+      "id": 378,
       "text": "Let me tell you a couple or three things.",
       "character": "Phil Leotardo",
       "season": 6,
@@ -4460,7 +5188,7 @@
       ]
     },
     {
-      "id": 370,
+      "id": 379,
       "text": "I guess the turd doesn't fall far from the faggot's ass.",
       "character": "Phil Leotardo",
       "season": 6,
@@ -4473,7 +5201,20 @@
       ]
     },
     {
-      "id": 371,
+      "id": 380,
+      "text": "You look like a Puerto Rican whore.",
+      "character": "Phil Leotardo",
+      "season": 6,
+      "episode": 16,
+      "tags": [
+        "insult",
+        "anger",
+        "dark humor",
+        "one-liner"
+      ]
+    },
+    {
+      "id": 381,
       "text": "Because they're stupid, that's why. They disrespected a proud Italian heritage and named us after a ballet costume.",
       "character": "Phil Leotardo",
       "season": 6,
@@ -4482,11 +5223,13 @@
         "identity",
         "comedy",
         "history",
-        "status"
+        "status",
+        "power",
+        "mob protocol"
       ]
     },
     {
-      "id": 372,
+      "id": 382,
       "text": "That cocksucking piece of shit Tony Soprano's cousin — I can't even say his name — murdered Billy. No more, Butchie. No more of this.",
       "character": "Phil Leotardo",
       "season": 6,
@@ -4495,11 +5238,15 @@
         "death",
         "loyalty",
         "grief",
-        "anger"
+        "anger",
+        "crude humor",
+        "insult",
+        "family",
+        "sex"
       ]
     },
     {
-      "id": 373,
+      "id": 383,
       "text": "I'll take that Discman and ram it up your box.",
       "character": "Phil Leotardo",
       "season": 5,
@@ -4512,7 +5259,7 @@
       ]
     },
     {
-      "id": 374,
+      "id": 384,
       "text": "Captain? The good ship Lollipop?",
       "character": "Phil Leotardo",
       "season": 6,
@@ -4521,22 +5268,24 @@
         "comedy",
         "insult",
         "dark humor",
-        "pop culture"
+        "pop culture",
+        "one-liner"
       ]
     },
     {
-      "id": 375,
+      "id": 385,
       "text": "Hot and sticky, like my balls.",
       "character": "Phil Leotardo",
       "season": 6,
       "episode": 14,
       "tags": [
         "crude humor",
-        "comedy"
+        "comedy",
+        "one-liner"
       ]
     },
     {
-      "id": 376,
+      "id": 386,
       "text": "Next time, there won't be a next time.",
       "character": "Phil Leotardo",
       "season": 5,
@@ -4549,7 +5298,7 @@
       ]
     },
     {
-      "id": 377,
+      "id": 387,
       "text": "I did twenty fuckin' years.",
       "character": "Phil Leotardo",
       "season": 5,
@@ -4558,11 +5307,13 @@
         "identity",
         "loyalty",
         "anger",
-        "mob protocol"
+        "mob protocol",
+        "crude humor",
+        "one-liner"
       ]
     },
     {
-      "id": 378,
+      "id": 388,
       "text": "Where'd he get this bread? The bread museum?",
       "character": "Silvio Dante",
       "season": 6,
@@ -4571,11 +5322,13 @@
         "comedy",
         "food",
         "insult",
-        "dark humor"
+        "dark humor",
+        "mob protocol",
+        "one-liner"
       ]
     },
     {
-      "id": 379,
+      "id": 389,
       "text": "I don't know, Tone. I mean, he beat one to death just for... I forget. What was it again?",
       "character": "Silvio Dante",
       "season": 4,
@@ -4584,11 +5337,15 @@
         "dark humor",
         "comedy",
         "violence",
-        "loyalty"
+        "loyalty",
+        "mob protocol",
+        "confusion",
+        "death",
+        "grief"
       ]
     },
     {
-      "id": 380,
+      "id": 390,
       "text": "Leave the fucking cheese there! I love fuckin' cheese at my feet! I stick motherfuckin' provolone in my socks at night, so they smell like your sister's crotch in the morning!",
       "character": "Silvio Dante",
       "season": 2,
@@ -4597,11 +5354,15 @@
         "crude humor",
         "comedy",
         "anger",
-        "food"
+        "food",
+        "mob protocol",
+        "family",
+        "love",
+        "clothes"
       ]
     },
     {
-      "id": 381,
+      "id": 391,
       "text": "When I came to open up one morning, there you were with your head half in the toilet, your hair was in the toilet water... Disgusting.",
       "character": "Silvio Dante",
       "season": 4,
@@ -4609,11 +5370,14 @@
       "tags": [
         "comedy",
         "drugs",
-        "dark humor"
+        "dark humor",
+        "mob protocol",
+        "nature",
+        "health"
       ]
     },
     {
-      "id": 382,
+      "id": 392,
       "text": "I said my piece, Chrissy.",
       "character": "Silvio Dante",
       "season": 4,
@@ -4621,11 +5385,12 @@
       "tags": [
         "mob protocol",
         "loyalty",
-        "dark humor"
+        "dark humor",
+        "one-liner"
       ]
     },
     {
-      "id": 383,
+      "id": 393,
       "text": "I genuinely don't think there's anything to gain by keeping him around.",
       "character": "Silvio Dante",
       "season": 2,
@@ -4638,7 +5403,23 @@
       ]
     },
     {
-      "id": 384,
+      "id": 394,
+      "text": "Certain aspects of show business and our thing.",
+      "character": "Silvio Dante",
+      "season": 4,
+      "episode": 1,
+      "tags": [
+        "business",
+        "mob protocol",
+        "comedy",
+        "status",
+        "power",
+        "work",
+        "one-liner"
+      ]
+    },
+    {
+      "id": 395,
       "text": "I've known you since you were a kid, Tone. Frankly, you got a problem with authority. This attitude of yours, it's a lot of what's made you an effective leader. But we all got flaws, even you. Seven deadly sins, and yours is... pride.",
       "character": "Silvio Dante",
       "season": 5,
@@ -4647,11 +5428,15 @@
         "loyalty",
         "identity",
         "power",
-        "respect"
+        "respect",
+        "status",
+        "mob protocol",
+        "trust",
+        "religion"
       ]
     },
     {
-      "id": 385,
+      "id": 396,
       "text": "Gabagool? Over heeere.",
       "character": "Silvio Dante",
       "season": 1,
@@ -4659,11 +5444,14 @@
       "tags": [
         "comedy",
         "food",
-        "dark humor"
+        "dark humor",
+        "mob protocol",
+        "crude humor",
+        "one-liner"
       ]
     },
     {
-      "id": 386,
+      "id": 397,
       "text": "I'm losing my balls over here! This fucking moron's playing Hazel?",
       "character": "Silvio Dante",
       "season": 2,
@@ -4672,11 +5460,15 @@
         "comedy",
         "anger",
         "gambling",
-        "dark humor"
+        "dark humor",
+        "crude humor",
+        "insult",
+        "mob protocol",
+        "pop culture"
       ]
     },
     {
-      "id": 387,
+      "id": 398,
       "text": "Look, this thing of ours, the way it's going, it'd be better if we could admit to each other these painful, stressful times. But it'll never fucking happen.",
       "character": "Silvio Dante",
       "season": 1,
@@ -4685,11 +5477,14 @@
         "mob protocol",
         "identity",
         "mental health",
-        "loyalty"
+        "loyalty",
+        "crude humor",
+        "power",
+        "status"
       ]
     },
     {
-      "id": 388,
+      "id": 399,
       "text": "In my business, I see girls come and go. So I know. Time is the great enemy. You've got a very short window... It's called Passages, it's a book.",
       "character": "Silvio Dante",
       "season": 2,
@@ -4698,11 +5493,13 @@
         "comedy",
         "sex",
         "business",
-        "pop culture"
+        "pop culture",
+        "mob protocol",
+        "work"
       ]
     },
     {
-      "id": 389,
+      "id": 400,
       "text": "Stupida fucking game.",
       "character": "Furio Giunta",
       "season": 3,
@@ -4710,22 +5507,45 @@
       "tags": [
         "comedy",
         "dark humor",
-        "pop culture"
+        "pop culture",
+        "intimidation",
+        "crude humor",
+        "sports",
+        "one-liner"
       ]
     },
     {
-      "id": 390,
+      "id": 401,
       "text": "You got a bee on-a you hat.",
       "character": "Furio Giunta",
       "season": 3,
       "episode": 9,
       "tags": [
         "comedy",
-        "dark humor"
+        "dark humor",
+        "intimidation",
+        "nature",
+        "clothes",
+        "one-liner"
       ]
     },
     {
-      "id": 391,
+      "id": 402,
+      "text": "Give me one thousand dollars.",
+      "character": "Furio Giunta",
+      "season": 2,
+      "episode": 8,
+      "tags": [
+        "intimidation",
+        "business",
+        "dark humor",
+        "power",
+        "money",
+        "one-liner"
+      ]
+    },
+    {
+      "id": 403,
       "text": "I like a woman you can grab onto something.",
       "character": "Furio Giunta",
       "season": 3,
@@ -4733,11 +5553,12 @@
       "tags": [
         "sex",
         "crude humor",
-        "comedy"
+        "comedy",
+        "intimidation"
       ]
     },
     {
-      "id": 392,
+      "id": 404,
       "text": "In Napoli, a lot of people are not so happy for Columbus. They punish the south since hundreds of years. I hate the north.",
       "character": "Furio Giunta",
       "season": 2,
@@ -4746,11 +5567,14 @@
         "history",
         "identity",
         "place",
-        "anger"
+        "anger",
+        "intimidation",
+        "pop culture",
+        "conversation"
       ]
     },
     {
-      "id": 393,
+      "id": 405,
       "text": "What's the smell in this house? It's like the smell of heaven.",
       "character": "Furio Giunta",
       "season": 4,
@@ -4758,11 +5582,14 @@
       "tags": [
         "comedy",
         "food",
-        "love"
+        "love",
+        "intimidation",
+        "religion",
+        "morality"
       ]
     },
     {
-      "id": 394,
+      "id": 406,
       "text": "Cancer is everywhere in his body. Cancer don't respect nothing.",
       "character": "Furio Giunta",
       "season": 4,
@@ -4771,11 +5598,15 @@
         "death",
         "grief",
         "family",
-        "health"
+        "health",
+        "dark humor",
+        "power",
+        "status",
+        "mob protocol"
       ]
     },
     {
-      "id": 395,
+      "id": 407,
       "text": "Maybe you should lamb chop it for a while.",
       "character": "Furio Giunta",
       "season": 2,
@@ -4783,11 +5614,12 @@
       "tags": [
         "comedy",
         "dark humor",
-        "confusion"
+        "confusion",
+        "intimidation"
       ]
     },
     {
-      "id": 396,
+      "id": 408,
       "text": "You know there are worse things that can happen to a person than cancer.",
       "character": "Furio Giunta",
       "season": 3,
@@ -4795,11 +5627,16 @@
       "tags": [
         "intimidation",
         "dark humor",
-        "violence"
+        "violence",
+        "threat",
+        "nature",
+        "death",
+        "grief",
+        "health"
       ]
     },
     {
-      "id": 397,
+      "id": 409,
       "text": "We're here for the money.",
       "character": "Furio Giunta",
       "season": 2,
@@ -4808,11 +5645,12 @@
         "business",
         "intimidation",
         "power",
-        "mob protocol"
+        "mob protocol",
+        "money"
       ]
     },
     {
-      "id": 398,
+      "id": 410,
       "text": "No, I'm a pre board certified massage therapist.",
       "character": "Tony Blundetto",
       "season": 5,
@@ -4820,11 +5658,27 @@
       "tags": [
         "comedy",
         "identity",
-        "dark humor"
+        "dark humor",
+        "health",
+        "one-liner"
       ]
     },
     {
-      "id": 399,
+      "id": 411,
+      "text": "You're crowding me.",
+      "character": "Tony Blundetto",
+      "season": 5,
+      "episode": 2,
+      "tags": [
+        "intimidation",
+        "power",
+        "dark humor",
+        "identity",
+        "one-liner"
+      ]
+    },
+    {
+      "id": 412,
       "text": "Grandpa Munster over here.",
       "character": "Tony Blundetto",
       "season": 5,
@@ -4832,11 +5686,13 @@
       "tags": [
         "comedy",
         "insult",
-        "pop culture"
+        "pop culture",
+        "history",
+        "one-liner"
       ]
     },
     {
-      "id": 400,
+      "id": 413,
       "text": "So what do I find at the pork store? A bunch of guys beating the meat.",
       "character": "Tony Blundetto",
       "season": 5,
@@ -4844,11 +5700,14 @@
       "tags": [
         "comedy",
         "dark humor",
-        "crude humor"
+        "crude humor",
+        "food",
+        "business",
+        "work"
       ]
     },
     {
-      "id": 401,
+      "id": 414,
       "text": "When he first heard the term 'pie in the sky,' he volunteered for the 82nd Airborne.",
       "character": "Tony Blundetto",
       "season": 5,
@@ -4856,11 +5715,12 @@
       "tags": [
         "comedy",
         "dark humor",
-        "pop culture"
+        "pop culture",
+        "sports"
       ]
     },
     {
-      "id": 402,
+      "id": 415,
       "text": "Our bodies are 86 percent water. His last blood test, he was 65 percent zeppole.",
       "character": "Tony Blundetto",
       "season": 5,
@@ -4869,11 +5729,12 @@
         "comedy",
         "dark humor",
         "food",
-        "health"
+        "health",
+        "nature"
       ]
     },
     {
-      "id": 403,
+      "id": 416,
       "text": "They used to call me Ichabod Crane. Some very sorry people, that's who.",
       "character": "Tony Blundetto",
       "season": 5,
@@ -4882,11 +5743,13 @@
         "comedy",
         "identity",
         "dark humor",
-        "pop culture"
+        "pop culture",
+        "history",
+        "conversation"
       ]
     },
     {
-      "id": 404,
+      "id": 417,
       "text": "To think, when I got out of the joint, I thought an airbag was Paulie Walnuts.",
       "character": "Tony Blundetto",
       "season": 5,
@@ -4899,7 +5762,7 @@
       ]
     },
     {
-      "id": 405,
+      "id": 418,
       "text": "I didn't take your truck. I lost my study guide, my fucking flash cards. I'm sick of this fucking prejudice against ex-cons.",
       "character": "Tony Blundetto",
       "season": 5,
@@ -4908,11 +5771,12 @@
         "anger",
         "identity",
         "defiance",
-        "comedy"
+        "comedy",
+        "crude humor"
       ]
     },
     {
-      "id": 406,
+      "id": 419,
       "text": "It's hard to believe. My cousin in the old man's seat.",
       "character": "Tony Blundetto",
       "season": 5,
@@ -4921,11 +5785,12 @@
         "power",
         "status",
         "identity",
-        "dark humor"
+        "dark humor",
+        "family"
       ]
     },
     {
-      "id": 407,
+      "id": 420,
       "text": "Long John Silver maybe.",
       "character": "Tony Blundetto",
       "season": 5,
@@ -4934,11 +5799,14 @@
         "comedy",
         "dark humor",
         "defiance",
-        "pop culture"
+        "pop culture",
+        "history",
+        "confusion",
+        "one-liner"
       ]
     },
     {
-      "id": 408,
+      "id": 421,
       "text": "Maybe he could take a couple of steps out the fuckin' door so we can have some fun.",
       "character": "Tony Blundetto",
       "season": 5,
@@ -4946,11 +5814,13 @@
       "tags": [
         "comedy",
         "dark humor",
-        "defiance"
+        "defiance",
+        "crude humor",
+        "confusion"
       ]
     },
     {
-      "id": 409,
+      "id": 422,
       "text": "We lead the world in computerized data collection!!",
       "character": "Artie Bucco",
       "season": 6,
@@ -4959,11 +5829,13 @@
         "comedy",
         "anger",
         "identity",
-        "defiance"
+        "defiance",
+        "technology",
+        "one-liner"
       ]
     },
     {
-      "id": 410,
+      "id": 423,
       "text": "Two-fers. Wow... I'll give it back to the bank before I turn into a fucking IHOP!",
       "character": "Artie Bucco",
       "season": 6,
@@ -4972,11 +5844,14 @@
         "comedy",
         "pride",
         "defiance",
-        "dark humor"
+        "dark humor",
+        "crude humor",
+        "food",
+        "money"
       ]
     },
     {
-      "id": 411,
+      "id": 424,
       "text": "I don't know which one of you pieces of shit did this, but I've been good to you — and you pay me back, with non-stop ass rape?!",
       "character": "Artie Bucco",
       "season": 6,
@@ -4985,11 +5860,15 @@
         "anger",
         "defiance",
         "comedy",
-        "dark humor"
+        "dark humor",
+        "crude humor",
+        "insult",
+        "frustration",
+        "confusion"
       ]
     },
     {
-      "id": 412,
+      "id": 425,
       "text": "I can't do the math Ton', I'm an artiiist.",
       "character": "Artie Bucco",
       "season": 4,
@@ -5001,7 +5880,7 @@
       ]
     },
     {
-      "id": 413,
+      "id": 426,
       "text": "The cobwebs are now removed. Your mind goes through all the permutations at like internet speed.",
       "character": "Artie Bucco",
       "season": 4,
@@ -5010,11 +5889,12 @@
         "comedy",
         "identity",
         "pride",
-        "dark humor"
+        "dark humor",
+        "technology"
       ]
     },
     {
-      "id": 414,
+      "id": 427,
       "text": "I could have an empire, like Bobby Flay!",
       "character": "Artie Bucco",
       "season": 4,
@@ -5022,11 +5902,16 @@
       "tags": [
         "comedy",
         "pride",
-        "identity"
+        "identity",
+        "one-liner",
+        "defiance",
+        "business",
+        "work",
+        "pop culture"
       ]
     },
     {
-      "id": 415,
+      "id": 428,
       "text": "Jean-Philippe, you're home. I called you five times. Qu'est-ce que c'est? Message machine broken? Stand up you frog-eating faccia di caz, I will fuck you up!",
       "character": "Artie Bucco",
       "season": 4,
@@ -5035,11 +5920,15 @@
         "comedy",
         "anger",
         "dark humor",
-        "identity"
+        "identity",
+        "crude humor",
+        "insult",
+        "threat",
+        "violence"
       ]
     },
     {
-      "id": 416,
+      "id": 429,
       "text": "That better not be Columbus!",
       "character": "Artie Bucco",
       "season": 4,
@@ -5047,11 +5936,13 @@
       "tags": [
         "comedy",
         "identity",
-        "pop culture"
+        "pop culture",
+        "history",
+        "one-liner"
       ]
     },
     {
-      "id": 417,
+      "id": 430,
       "text": "Name me another fucking person who offered us anything except Tony Soprano.",
       "character": "Artie Bucco",
       "season": 4,
@@ -5059,39 +5950,45 @@
       "tags": [
         "loyalty",
         "defiance",
-        "dark humor"
+        "dark humor",
+        "crude humor"
       ]
     },
     {
-      "id": 418,
+      "id": 431,
       "text": "I've lent a lot of money, once the chiseling starts, 'oh I forgot,' who forgets? Fuck him.",
-      "character": "Hesh Rabkin",
+      "character": "Herman 'Hesh' Rabkin",
       "season": 6,
       "episode": 4,
       "tags": [
         "anger",
         "money",
         "power",
-        "dark humor"
+        "dark humor",
+        "crude humor",
+        "frustration"
       ]
     },
     {
-      "id": 419,
+      "id": 432,
       "text": "You're way out of line, kid. Let's get some cold fucking fizzy water on your head.",
-      "character": "Hesh Rabkin",
+      "character": "Herman 'Hesh' Rabkin",
       "season": 1,
       "episode": 10,
       "tags": [
         "comedy",
         "anger",
         "dark humor",
-        "power"
+        "power",
+        "crude humor",
+        "nature",
+        "health"
       ]
     },
     {
-      "id": 420,
+      "id": 433,
       "text": "For reasons we couldn't comprehend or codify, you pathetic schlepper.",
-      "character": "Hesh Rabkin",
+      "character": "Herman 'Hesh' Rabkin",
       "season": 1,
       "episode": 10,
       "tags": [
@@ -5101,57 +5998,63 @@
       ]
     },
     {
-      "id": 421,
+      "id": 434,
       "text": "She didn't mince words. Between brain and mouth, there was no interlocutor.",
-      "character": "Hesh Rabkin",
+      "character": "Herman 'Hesh' Rabkin",
       "season": 3,
       "episode": 2,
       "tags": [
         "wit",
         "dark humor",
-        "eulogy"
+        "eulogy",
+        "conversation"
       ]
     },
     {
-      "id": 422,
+      "id": 435,
       "text": "My people were the white man's nigger when yours were still painting their faces and chasing zebras.",
-      "character": "Hesh Rabkin",
+      "character": "Herman 'Hesh' Rabkin",
       "season": 1,
       "episode": 10,
       "tags": [
         "race",
         "identity",
         "confrontation",
-        "dark humor"
+        "dark humor",
+        "nature",
+        "conversation"
       ]
     },
     {
-      "id": 423,
+      "id": 436,
       "text": "If only his mother had taken that advice.",
-      "character": "Hesh Rabkin",
+      "character": "Herman 'Hesh' Rabkin",
       "season": 4,
       "episode": 5,
       "tags": [
         "comedy",
         "dark humor",
-        "insult"
+        "insult",
+        "family",
+        "one-liner"
       ]
     },
     {
-      "id": 424,
+      "id": 437,
       "text": "You wait.",
-      "character": "Hesh Rabkin",
+      "character": "Herman 'Hesh' Rabkin",
       "season": 6,
       "episode": 4,
       "tags": [
         "wit",
         "foreshadowing",
         "dark humor",
-        "identity"
+        "identity",
+        "one-liner"
       ]
     },
     {
-      "id": 425,
+      "id": 438,
       "text": "The fact that you would even say this in front of an outsider is amazing to me. Jesus Christ, some loyalty?",
       "character": "Meadow Soprano",
       "season": 3,
@@ -5160,11 +6063,15 @@
         "identity",
         "loyalty",
         "denial",
-        "dark humor"
+        "dark humor",
+        "religion",
+        "morality",
+        "trust",
+        "betrayal"
       ]
     },
     {
-      "id": 426,
+      "id": 439,
       "text": "The truth is, they bring certain modes of conflict resolution from all the way back in the old country, from the poverty of the Mezzogiorno, where all higher authority was corrupt.",
       "character": "Meadow Soprano",
       "season": 5,
@@ -5173,11 +6080,15 @@
         "identity",
         "denial",
         "hypocrisy",
-        "dark humor"
+        "dark humor",
+        "power",
+        "status",
+        "mob protocol",
+        "trust"
       ]
     },
     {
-      "id": 427,
+      "id": 440,
       "text": "Boot your computer, the cops are coming. You want them to see all that porno you downloaded?",
       "character": "Meadow Soprano",
       "season": 1,
@@ -5185,11 +6096,14 @@
       "tags": [
         "comedy",
         "family",
-        "dark humor"
+        "dark humor",
+        "crude humor",
+        "technology",
+        "sex"
       ]
     },
     {
-      "id": 428,
+      "id": 441,
       "text": "I could have taken ecstasy, but I didn't!",
       "character": "Meadow Soprano",
       "season": 3,
@@ -5197,11 +6111,12 @@
       "tags": [
         "comedy",
         "defiance",
-        "identity"
+        "identity",
+        "one-liner"
       ]
     },
     {
-      "id": 429,
+      "id": 442,
       "text": "But you got out a suitcase!",
       "character": "Meadow Soprano",
       "season": 5,
@@ -5209,11 +6124,13 @@
       "tags": [
         "comedy",
         "relationships",
-        "dark humor"
+        "dark humor",
+        "clothes",
+        "one-liner"
       ]
     },
     {
-      "id": 430,
+      "id": 443,
       "text": "Dad, are you in the mafia?",
       "character": "Meadow Soprano",
       "season": 1,
@@ -5225,7 +6142,7 @@
       ]
     },
     {
-      "id": 431,
+      "id": 444,
       "text": "I'm through telling people you help with environmental cleanup!",
       "character": "Meadow Soprano",
       "season": 4,
@@ -5234,11 +6151,13 @@
         "anger",
         "identity",
         "family",
-        "defiance"
+        "defiance",
+        "mental health",
+        "conversation"
       ]
     },
     {
-      "id": 432,
+      "id": 445,
       "text": "Here's some standard operating procedure. Stay the fuck away from Tony Soprano. Shut the fuck up and listen. It's over. If you call or go near him or his family, they'll be scraping your nipples off these fine leather seats. My face will be the last one you see. Not Tony's. It won't be cinematic.",
       "character": "Patsy Parisi",
       "season": 3,
@@ -5247,11 +6166,30 @@
         "intimidation",
         "power",
         "dark humor",
-        "threatening"
+        "threat",
+        "crude humor",
+        "family",
+        "violence",
+        "clothes"
       ]
     },
     {
-      "id": 433,
+      "id": 446,
+      "text": "It won't be cinematic.",
+      "character": "Patsy Parisi",
+      "season": 3,
+      "episode": 12,
+      "tags": [
+        "intimidation",
+        "power",
+        "dark humor",
+        "threat",
+        "violence",
+        "one-liner"
+      ]
+    },
+    {
+      "id": 447,
       "text": "11:30. Has to be. Look at the angle of the sun. Maybe even quarter to 12. Okay, look, now. Fuck me!",
       "character": "Vito Spatafore",
       "season": 6,
@@ -5260,11 +6198,13 @@
         "comedy",
         "work",
         "dark humor",
-        "identity"
+        "identity",
+        "crude humor",
+        "confusion"
       ]
     },
     {
-      "id": 434,
+      "id": 448,
       "text": "Oh, finally. Starting to grow mushrooms out my ass.",
       "character": "Vito Spatafore",
       "season": 6,
@@ -5272,11 +6212,13 @@
       "tags": [
         "comedy",
         "dark humor",
-        "crude humor"
+        "crude humor",
+        "food",
+        "nature"
       ]
     },
     {
-      "id": 435,
+      "id": 449,
       "text": "Meet me undah the bat at 7 sharp — I don't like to miss the anthem.",
       "character": "Vito Spatafore",
       "season": 6,
@@ -5289,7 +6231,24 @@
       ]
     },
     {
-      "id": 436,
+      "id": 450,
+      "text": "Sometimes you tell a lie so long you don't know when to stop. You don't know when it's safe.",
+      "character": "Vito Spatafore",
+      "season": 6,
+      "episode": 10,
+      "tags": [
+        "identity",
+        "honesty",
+        "drama",
+        "dark humor",
+        "trust",
+        "loyalty",
+        "negativity",
+        "betrayal"
+      ]
+    },
+    {
+      "id": 451,
       "text": "My brother's over there... He's just there, that's all.",
       "character": "Vito Spatafore",
       "season": 6,
@@ -5302,7 +6261,7 @@
       ]
     },
     {
-      "id": 437,
+      "id": 452,
       "text": "I'm a young man, and now without the weight, I'm a healthy man with longevity.",
       "character": "Vito Spatafore",
       "season": 6,
@@ -5315,569 +6274,155 @@
       ]
     },
     {
-      "id": 438,
+      "id": 453,
       "text": "That's dicked up.",
-      "character": "AJ Soprano",
+      "character": "Anthony 'A.J.' Soprano Jr.",
       "season": 1,
       "episode": 1,
       "tags": [
         "comedy",
         "dark humor",
-        "character"
+        "identity",
+        "obliviousness",
+        "family",
+        "one-liner"
       ]
     },
     {
-      "id": 439,
+      "id": 454,
       "text": "What gutters?",
-      "character": "AJ Soprano",
+      "character": "Anthony 'A.J.' Soprano Jr.",
       "season": 3,
       "episode": 11,
       "tags": [
         "comedy",
         "obliviousness",
-        "dark humor"
+        "dark humor",
+        "family",
+        "confusion",
+        "one-liner"
       ]
     },
     {
-      "id": 440,
+      "id": 455,
       "text": "So what, no fucking ziti now?",
-      "character": "AJ Soprano",
+      "character": "Anthony 'A.J.' Soprano Jr.",
       "season": 1,
       "episode": 1,
       "tags": [
         "comedy",
         "dark humor",
-        "family"
+        "family",
+        "crude humor",
+        "anger",
+        "frustration",
+        "one-liner",
+        "food"
       ]
     },
     {
-      "id": 441,
+      "id": 456,
       "text": "The bricks?",
-      "character": "AJ Soprano",
+      "character": "Anthony 'A.J.' Soprano Jr.",
       "season": 4,
       "episode": 3,
       "tags": [
         "comedy",
         "obliviousness",
-        "dark humor"
+        "dark humor",
+        "family",
+        "one-liner"
       ]
     },
     {
-      "id": 442,
+      "id": 457,
       "text": "So that's a crack ho.",
-      "character": "AJ Soprano",
+      "character": "Anthony 'A.J.' Soprano Jr.",
       "season": 4,
       "episode": 11,
       "tags": [
         "comedy",
         "dark humor",
-        "obliviousness"
+        "obliviousness",
+        "family",
+        "one-liner"
       ]
     },
     {
-      "id": 443,
+      "id": 458,
       "text": "They had PlayStation 2 right in the hotel room.",
-      "character": "AJ Soprano",
+      "character": "Anthony 'A.J.' Soprano Jr.",
       "season": 4,
       "episode": 11,
       "tags": [
         "comedy",
         "obliviousness",
-        "dark humor"
+        "dark humor",
+        "family",
+        "technology"
       ]
     },
     {
-      "id": 444,
+      "id": 459,
       "text": "Why am I always having to come here?",
-      "character": "AJ Soprano",
+      "character": "Anthony 'A.J.' Soprano Jr.",
       "season": 4,
       "episode": 13,
       "tags": [
         "comedy",
         "obliviousness",
-        "dark humor"
+        "dark humor",
+        "family",
+        "one-liner"
       ]
     },
     {
-      "id": 445,
+      "id": 460,
       "text": "I wear special socks.",
-      "character": "AJ Soprano",
+      "character": "Anthony 'A.J.' Soprano Jr.",
       "season": 4,
       "episode": 13,
       "tags": [
         "comedy",
         "obliviousness",
-        "dark humor"
+        "dark humor",
+        "family",
+        "clothes",
+        "one-liner"
       ]
     },
     {
-      "id": 446,
+      "id": 461,
       "text": "He's like... dead.",
-      "character": "AJ Soprano",
+      "character": "Anthony 'A.J.' Soprano Jr.",
       "season": 3,
       "episode": 13,
       "tags": [
         "comedy",
         "dark humor",
-        "obliviousness"
+        "obliviousness",
+        "family",
+        "death",
+        "grief",
+        "one-liner"
       ]
     },
     {
-      "id": 447,
+      "id": 462,
       "text": "Did it ever occur to you that I might have been self-medicating?",
-      "character": "AJ Soprano",
+      "character": "Anthony 'A.J.' Soprano Jr.",
       "season": 6,
       "episode": 19,
       "tags": [
         "comedy",
         "dark humor",
         "therapy",
-        "character"
-      ]
-    },
-    {
-      "character": "Paulie Gualtieri",
-      "text": "He's in a lot better shape than those fuckin' nuns ya got up there!",
-      "season": 6,
-      "episode": 2,
-      "tags": [
-        "comedy",
-        "religion",
-        "dark humor"
-      ],
-      "id": 448
-    },
-    {
-      "character": "Paulie Gualtieri",
-      "text": "They have both male and female sex organs. That's why somebody you don't trust you call a snake. How can you trust a guy who can literally go fuck themselves?",
-      "season": 3,
-      "episode": 11,
-      "tags": [
-        "nature",
-        "comedy",
-        "crude humor",
-        "animals"
-      ],
-      "id": 449
-    },
-    {
-      "character": "Paulie Gualtieri",
-      "text": "Word to the wise: remember Pearl Harbor.",
-      "season": 4,
-      "tags": [
-        "comedy",
-        "history",
-        "insult"
-      ],
-      "id": 450
-    },
-    {
-      "character": "Paulie Gualtieri",
-      "text": "Furio? Comin' here? What for? To see what indoor plumbin' looks like?",
-      "season": 3,
-      "tags": [
-        "comedy",
-        "insult",
-        "dark humor"
-      ],
-      "id": 451
-    },
-    {
-      "character": "Paulie Gualtieri",
-      "text": "Oof, Madonn'! He looks terrible!",
-      "season": 6,
-      "episode": 2,
-      "tags": [
-        "comedy",
-        "dark humor",
+        "identity",
+        "obliviousness",
+        "family",
+        "mental health",
         "health"
-      ],
-      "id": 452
-    },
-    {
-      "character": "Paulie Gualtieri",
-      "text": "Hasidim but I don't believe em.",
-      "season": 5,
-      "tags": [
-        "comedy",
-        "religion",
-        "dark humor"
-      ],
-      "id": 453
-    },
-    {
-      "character": "Paulie Gualtieri",
-      "text": "In the end, fuck Santa Claus.",
-      "tags": [
-        "comedy",
-        "dark humor"
-      ],
-      "id": 454
-    },
-    {
-      "character": "Paulie Gualtieri",
-      "text": "When I was a kid, you two were old ladies. Now I'm old, and you two are still old!",
-      "tags": [
-        "comedy",
-        "aging",
-        "dark humor"
-      ],
-      "id": 455
-    },
-    {
-      "character": "Paulie Gualtieri",
-      "text": "And I should've fucked Dale Evans, but I didn't!",
-      "season": 3,
-      "episode": 11,
-      "tags": [
-        "comedy",
-        "crude humor",
-        "dark humor"
-      ],
-      "id": 456
-    },
-    {
-      "character": "Paulie Gualtieri",
-      "text": "You think you got family. But in the end, they fuck you too.",
-      "season": 3,
-      "episode": 11,
-      "tags": [
-        "family",
-        "betrayal",
-        "negativity"
-      ],
-      "id": 457
-    },
-    {
-      "character": "Paulie Gualtieri",
-      "text": "What was it, barking?",
-      "season": 4,
-      "episode": 3,
-      "tags": [
-        "comedy",
-        "animals",
-        "dark humor"
-      ],
-      "id": 458
-    },
-    {
-      "character": "Paulie Gualtieri",
-      "text": "She's a malignant cunt. 'Scuse me for sayin' so.",
-      "tags": [
-        "insult",
-        "crude humor",
-        "comedy"
-      ],
-      "id": 459
-    },
-    {
-      "character": "Paulie Gualtieri",
-      "text": "Your mom was working the bon bon concession at the Eiffel Tower.",
-      "tags": [
-        "comedy",
-        "insult",
-        "family"
-      ],
-      "id": 460
-    },
-    {
-      "character": "Paulie Gualtieri",
-      "text": "He had two assholes when they buried him.",
-      "tags": [
-        "comedy",
-        "dark humor",
-        "violence"
-      ],
-      "id": 461
-    },
-    {
-      "character": "Christopher Moltisanti",
-      "text": "The highway was jammed with broken heroes on a last chance power drive.",
-      "season": 1,
-      "episode": 2,
-      "tags": [
-        "comedy",
-        "pop culture",
-        "music"
-      ],
-      "id": 462
-    },
-    {
-      "character": "Christopher Moltisanti",
-      "text": "Is this about the Easter baskets?",
-      "season": 3,
-      "episode": 11,
-      "tags": [
-        "comedy",
-        "confusion",
-        "dark humor"
-      ],
-      "id": 463
-    },
-    {
-      "character": "Christopher Moltisanti",
-      "text": "She must've crawled under there for warmth.",
-      "season": 4,
-      "episode": 3,
-      "tags": [
-        "comedy",
-        "dark humor",
-        "animals"
-      ],
-      "id": 464
-    },
-    {
-      "character": "Christopher Moltisanti",
-      "text": "He was gay, Gary Cooper?",
-      "season": 2,
-      "episode": 9,
-      "tags": [
-        "comedy",
-        "pop culture",
-        "confusion"
-      ],
-      "id": 465
-    },
-    {
-      "character": "Christopher Moltisanti",
-      "text": "Fuck you, Paulie. Captain or no captain, right now we're just two assholes lost in the woods.",
-      "season": 3,
-      "episode": 11,
-      "tags": [
-        "comedy",
-        "defiance",
-        "dark humor"
-      ],
-      "id": 466
-    },
-    {
-      "character": "Christopher Moltisanti",
-      "text": "I'll leave you here, you one-shoed cocksucker!",
-      "season": 3,
-      "episode": 11,
-      "tags": [
-        "comedy",
-        "insult",
-        "crude humor"
-      ],
-      "id": 467
-    },
-    {
-      "character": "Christopher Moltisanti",
-      "text": "This ain't negotiation time. This is Scarface, final scene, fuckin' bazookas under each arm, say hello to my little friend!",
-      "season": 1,
-      "tags": [
-        "comedy",
-        "pop culture",
-        "violence"
-      ],
-      "id": 468
-    },
-    {
-      "character": "Christopher Moltisanti",
-      "text": "You wanna talk about self-control? What about you, Sil? Fucking every slut in the place while you got a wife and kids at home? Or you, Paulie. Remember last winter with the Russian guy?",
-      "season": 4,
-      "episode": 3,
-      "tags": [
-        "anger",
-        "betrayal",
-        "addiction",
-        "dark humor"
-      ],
-      "id": 469
-    },
-    {
-      "character": "Christopher Moltisanti",
-      "text": "That smell in Blockbuster, that candy and carpet smell? I get high off it.",
-      "season": 4,
-      "episode": 3,
-      "tags": [
-        "addiction",
-        "comedy",
-        "pop culture"
-      ],
-      "id": 470
-    },
-    {
-      "character": "Christopher Moltisanti",
-      "text": "No, I thought you said I was alright, Spider.",
-      "season": 3,
-      "episode": 2,
-      "tags": [
-        "guilt",
-        "dark humor",
-        "violence"
-      ],
-      "id": 471
-    },
-    {
-      "character": "Christopher Moltisanti",
-      "text": "Where's my arc?",
-      "tags": [
-        "comedy",
-        "dark humor",
-        "identity"
-      ],
-      "id": 472
-    },
-    {
-      "character": "Christopher Moltisanti",
-      "text": "You smell like Paco Rabanne crawled up your ass and died.",
-      "season": 1,
-      "episode": 13,
-      "tags": [
-        "insult",
-        "comedy",
-        "crude humor"
-      ],
-      "id": 473
-    },
-    {
-      "character": "Christopher Moltisanti",
-      "text": "We should've stopped at Roy Rogers!",
-      "season": 3,
-      "episode": 11,
-      "tags": [
-        "comedy",
-        "food",
-        "dark humor"
-      ],
-      "id": 474
-    },
-    {
-      "character": "Uncle Junior",
-      "text": "Tony, if you're gonna lie to me, tell me there's a broad in the car waiting to tongue my balls.",
-      "season": 1,
-      "tags": [
-        "comedy",
-        "crude humor",
-        "family"
-      ],
-      "id": 475
-    },
-    {
-      "character": "Uncle Junior",
-      "text": "My nephew is one cunt hair away from controlling all of North Jersey. And I am that cunt hair.",
-      "season": 1,
-      "tags": [
-        "power",
-        "comedy",
-        "dark humor"
-      ],
-      "id": 476
-    },
-    {
-      "character": "Uncle Junior",
-      "text": "Who's speaking here? Is somebody speaking?",
-      "tags": [
-        "comedy",
-        "power",
-        "dark humor"
-      ],
-      "id": 477
-    },
-    {
-      "character": "Uncle Junior",
-      "text": "When we were kids in the navy, he had such a bad case of the crabs we used to call him the Governor of Maryland.",
-      "tags": [
-        "comedy",
-        "dark humor",
-        "history"
-      ],
-      "id": 478
-    },
-    {
-      "character": "Uncle Junior",
-      "text": "I wanna fuck Angie Dickinson, see who gets lucky first.",
-      "tags": [
-        "comedy",
-        "crude humor",
-        "dark humor"
-      ],
-      "id": 479
-    },
-    {
-      "character": "Uncle Junior",
-      "text": "Look at her like that. Mariolina. Gave me my first handjob, me and Vincent Minnescalco in the alley behind the chicken market. God, what am I saying at this poor woman's wake?",
-      "tags": [
-        "comedy",
-        "sex",
-        "dark humor",
-        "nostalgia"
-      ],
-      "id": 480
-    },
-    {
-      "character": "Uncle Junior",
-      "text": "I never understood why people collected baseball cards and not prayer cards. Hundreds of dollars for Honus Wagner... and jack shit for Jesus, eh Mikey?",
-      "tags": [
-        "comedy",
-        "religion",
-        "sports",
-        "dark humor"
-      ],
-      "id": 481
-    },
-    {
-      "character": "Uncle Junior",
-      "text": "The feds are so far up my ass I can taste Brylcreem.",
-      "tags": [
-        "comedy",
-        "dark humor",
-        "law enforcement"
-      ],
-      "id": 482
-    },
-    {
-      "character": "Uncle Junior",
-      "text": "Keep thinking you know everything. Some people are so far behind in the race that they actually believe they're leading.",
-      "tags": [
-        "comedy",
-        "insult",
-        "dark humor"
-      ],
-      "id": 483
-    },
-    {
-      "character": "Uncle Junior",
-      "text": "I been fartin into the same sofa cushion for 18 months.",
-      "tags": [
-        "comedy",
-        "dark humor"
-      ],
-      "id": 484
-    },
-    {
-      "character": "Uncle Junior",
-      "text": "They shot Bobby. Ambassador Hotel!",
-      "tags": [
-        "comedy",
-        "dark humor",
-        "pop culture",
-        "confusion"
-      ],
-      "id": 485
-    },
-    {
-      "character": "Uncle Junior",
-      "text": "Livia is like a woman with a Virginia ham under her arm, crying the blues 'cause she has no bread.",
-      "tags": [
-        "comedy",
-        "family",
-        "insult",
-        "dark humor"
-      ],
-      "id": 486
-    },
-    {
-      "character": "Uncle Junior",
-      "text": "He's a goddamn hothouse flower.",
-      "tags": [
-        "comedy",
-        "insult",
-        "dark humor"
-      ],
-      "id": 487
+      ]
     }
   ]
 }

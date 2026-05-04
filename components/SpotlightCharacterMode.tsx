@@ -44,7 +44,7 @@ function BackButton({ onClick }: { onClick: () => void }) {
 }
 
 // ── Internal grid cell ───────────────────────────────────────────────────────
-function CharacterGridCell({ name, onClick }: { name: string; onClick: () => void }) {
+function CharacterGridCell({ name, onClick, animationDelay = 0 }: { name: string; onClick: () => void; animationDelay?: number }) {
   const [hovered, setHovered] = useState(false);
   const [pressed, setPressed] = useState(false);
   const imgSrc = CHARACTER_IMAGES[name];
@@ -54,7 +54,12 @@ function CharacterGridCell({ name, onClick }: { name: string; onClick: () => voi
     <div
       className="flex flex-col items-center gap-1.5"
       style={{
-        transform: pressed ? 'scale(0.91)' : 'scale(1)',
+        animationName: 'gridCellIn',
+        animationDuration: '280ms',
+        animationTimingFunction: 'cubic-bezier(0.34, 1.4, 0.64, 1)',
+        animationDelay: `${animationDelay}ms`,
+        animationFillMode: 'both',
+        transform: pressed ? 'scale(0.91)' : undefined,
         transition: 'transform 100ms ease',
       }}
       onMouseDown={() => setPressed(true)}
@@ -110,7 +115,9 @@ export default function SpotlightCharacterMode({ allCharacters, quoteCounts, all
     setSelectedChar(name);
   };
 
-  const handleGridAnimationEnd = () => {
+  const handleGridAnimationEnd = (e: React.AnimationEvent<HTMLDivElement>) => {
+    // Only respond to the container's own animation, not bubbled child animations
+    if (e.target !== e.currentTarget) return;
     if (gridExiting) {
       setView('spotlight');
       setGridExiting(false);
@@ -119,6 +126,7 @@ export default function SpotlightCharacterMode({ allCharacters, quoteCounts, all
   };
 
   const handleBackToGrid = () => {
+    setGridExiting(false);
     setView('grid');
     setSelectedChar(null);
   };
@@ -151,8 +159,13 @@ export default function SpotlightCharacterMode({ allCharacters, quoteCounts, all
           </div>
 
           <div className="character-grid">
-            {allCharacters.map(name => (
-              <CharacterGridCell key={name} name={name} onClick={() => handleCharacterTap(name)} />
+            {allCharacters.map((name, i) => (
+              <CharacterGridCell
+                key={name}
+                name={name}
+                onClick={() => handleCharacterTap(name)}
+                animationDelay={Math.floor(i / 3) * 45}
+              />
             ))}
           </div>
         </div>

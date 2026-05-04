@@ -66,30 +66,27 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ message: 'Message is required.' }, { status: 400 });
   }
 
-  // LLM matching — character-filtered pool or full
-  const characterPool = character ? filterByCharacter(allQuotes, character) : allQuotes;
-  const useFullFallback = characterPool.length < 3;
-  const quotePool = useFullFallback ? allQuotes : characterPool;
+  // Character-filtered pool for LLM matching
+  const quotePool = character ? filterByCharacter(allQuotes, character) : allQuotes;
+  const useFullFallback = !!character && quotePool.length < 3;
+  const effectivePool = useFullFallback ? allQuotes : quotePool;
 
-  let matchedIds: number[];
+  let matched: Quote[];
   try {
-    matchedIds = await matchQuotes(message, quotePool);
+    matched = await matchQuotes(message, effectivePool);
   } catch (err) {
-    console.error('Groq error:', err);
+    console.error('matchQuotes error:', err);
     return NextResponse.json(
       { message: 'Everything turns to shit. Try again.' },
       { status: 500 }
     );
   }
 
-  const matched = matchedIds
-    .map(id => quotePool.find(q => q.id === id))
-    .filter((q): q is Quote => q !== undefined);
-
   const characterMismatch =
     !!character &&
     !useFullFallback &&
     matched.every(q => !q.character.toLowerCase().includes(character.toLowerCase()));
 
-  return NextResponse.json({ quotes: matched, characterMismatch: characterMismatch || undefined });
+  const clean = matched.map(({ ...q }) => { delete (q as Record<string, unknown>)['_score']; return q; });
+  return NextResponse.json({ quotes: clean, characterMismatch: characterMismatch || undefined });
 }
