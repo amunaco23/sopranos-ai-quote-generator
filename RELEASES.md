@@ -1,5 +1,24 @@
 # sopranos-ai-quote-generator — Releases
 
+## May 4, 2026 — AFM-178/176/177/179: Quote matching fix, View All animation, back button
+**Shipped:** 1:10 PM CT
+
+### What shipped
+- Fixed HTTP 413 error — search now works again; Groq only receives 30–60 scored candidates instead of the full 462-quote database
+- Local candidate scoring uses keyword matching, tag scoring, theme inference, character alias detection, and episode references
+- Graceful fallback: if Groq fails, returns the top locally scored quote instead of crashing
+- View All grid now animates avatars in row-by-row from top to bottom on load
+- Fixed back button bug from character spotlight → grid (race condition on animation end + child event bubbling)
+- Updated quote database regenerated from new CSV (462 quotes)
+
+### Stack
+- New: `lib/candidateSelector.ts` — standalone scoring/pre-filtering module
+- Updated: `lib/groq.ts` — new single-quote response format with local fallback
+- Updated: `app/api/quote/route.ts` — simplified to use new matchQuotes return type
+- Updated: `app/globals.css` — new `gridCellIn` keyframe
+- Updated: `components/SpotlightCharacterMode.tsx` — staggered animation delays + back button fix
+- Updated: `data/quotes.csv` + `data/quotes.json`
+
 ## May 4, 2026 — UI polish: border beam, avatar sizes, quote tags, mobile grid
 **Shipped:** 11:00 PM CT
 
