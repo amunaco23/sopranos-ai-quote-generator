@@ -1,5 +1,17 @@
 # sopranos-ai-quote-generator — Releases
 
+## May 4, 2026 — Border beam on input card
+**Shipped:** 12:00 AM CT
+
+### What shipped
+- Added animated border beam effect to the text entry box — mono color variant, 5s duration, 0.97 strength
+
+### Stack
+- Modified: `components/QuoteInput.tsx` — wrapped input card with `<BorderBeam>` component
+- Added: `border-beam@1.0.1` npm package
+
+---
+
 ## May 3, 2026 — Quote DB: 487 quotes + Meadow Soprano added to filters
 **Shipped:** 10:30 PM CT
 

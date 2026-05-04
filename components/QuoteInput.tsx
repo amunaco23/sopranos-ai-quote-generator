@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useCallback, useEffect, useRef, KeyboardEvent } from 'react';
+import { BorderBeam } from 'border-beam';
 import CharacterAvatars from './CharacterAvatars';
 
 function SubmitArrow() {
@@ -104,45 +105,46 @@ export default function QuoteInput({ onSubmit, onSurpriseMe, onViewAll, disabled
       <OnboardingHint />
 
       {/* Input card */}
-      <div
-        className={[
-          'bg-[#1C1C1C] rounded-2xl px-4 pt-4 pb-3',
-          shake ? 'animate-shake' : '',
-        ]
-          .filter(Boolean)
-          .join(' ')}
-        style={{ overflow: 'visible' }}
-      >
-        <textarea
-          ref={textareaRef}
-          value={value}
-          onChange={e => setValue(e.target.value)}
-          onKeyDown={handleKeyDown}
-          disabled={disabled}
-          placeholder="You talk. We quote."
-          rows={3}
-          enterKeyHint="send"
-          className="w-full bg-transparent text-white placeholder-[#555555] text-[15px] leading-relaxed resize-none focus:outline-none disabled:opacity-40 disabled:cursor-not-allowed"
-        />
-
-        {/* Bottom row: avatars left, submit right */}
-        <div className="flex items-center justify-between mt-2">
-          <CharacterAvatars
-            allCharacters={allCharacters}
-            selected={selectedCharacter}
-            onSelect={setSelectedCharacter}
+      <BorderBeam size="md" colorVariant="mono" duration={5} strength={0.97}>
+        <div
+          className={[
+            'bg-[#1C1C1C] rounded-2xl px-4 pt-4 pb-3',
+            shake ? 'animate-shake' : '',
+          ]
+            .filter(Boolean)
+            .join(' ')}
+        >
+          <textarea
+            ref={textareaRef}
+            value={value}
+            onChange={e => setValue(e.target.value)}
+            onKeyDown={handleKeyDown}
+            disabled={disabled}
+            placeholder="You talk. We quote."
+            rows={3}
+            enterKeyHint="send"
+            className="w-full bg-transparent text-white placeholder-[#555555] text-[15px] leading-relaxed resize-none focus:outline-none disabled:opacity-40 disabled:cursor-not-allowed"
           />
 
-          <button
-            onClick={handleSubmit}
-            disabled={disabled}
-            aria-label="Submit"
-            className="flex-shrink-0 ml-3 disabled:cursor-not-allowed transition-opacity active:scale-95"
-          >
-            {disabled ? <SubmitSpinner /> : <SubmitArrow />}
-          </button>
+          {/* Bottom row: avatars left, submit right */}
+          <div className="flex items-center justify-between mt-2">
+            <CharacterAvatars
+              allCharacters={allCharacters}
+              selected={selectedCharacter}
+              onSelect={setSelectedCharacter}
+            />
+
+            <button
+              onClick={handleSubmit}
+              disabled={disabled}
+              aria-label="Submit"
+              className="flex-shrink-0 ml-3 disabled:cursor-not-allowed transition-opacity active:scale-95"
+            >
+              {disabled ? <SubmitSpinner /> : <SubmitArrow />}
+            </button>
+          </div>
         </div>
-      </div>
+      </BorderBeam>
 
       {/* Surprise Me + View All */}
       <div className="flex justify-center items-center gap-3 mt-4">

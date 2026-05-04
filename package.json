@@ -10,10 +10,11 @@
     "convert-csv": "tsx scripts/convert-csv.ts"
   },
   "dependencies": {
+    "border-beam": "^1.0.1",
+    "groq-sdk": "^0.9.1",
     "next": "^15.3.1",
     "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "groq-sdk": "^0.9.1"
+    "react-dom": "^19.0.0"
   },
   "devDependencies": {
     "@types/node": "^22",
