@@ -105,7 +105,7 @@ export default function QuoteInput({ onSubmit, onSurpriseMe, onViewAll, disabled
       <OnboardingHint />
 
       {/* Input card */}
-      <BorderBeam size="md" colorVariant="mono" duration={5} strength={0.97}>
+      <BorderBeam size="md" colorVariant="mono" duration={8} strength={0.86}>
         <div
           className={[
             'bg-[#1C1C1C] rounded-2xl px-4 pt-4 pb-3',

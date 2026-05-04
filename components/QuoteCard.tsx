@@ -48,7 +48,7 @@ function CopyCheck() {
   );
 }
 
-const AVATAR_SIZE = 44;
+const AVATAR_SIZE = 51;
 
 export default function QuoteCard({ quote, showAvatar = true }: Props) {
   const [copied, setCopied] = useState(false);
@@ -58,16 +58,6 @@ export default function QuoteCard({ quote, showAvatar = true }: Props) {
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);
   };
-
-  const attribution = (() => {
-    if (quote.season && quote.episode) {
-      const ep = quote.episode_title
-        ? `S${quote.season}E${quote.episode} "${quote.episode_title}"`
-        : `S${quote.season}E${quote.episode}`;
-      return `— ${quote.character}, ${ep}`;
-    }
-    return `— ${quote.character}`;
-  })();
 
   const imgSrc = CHARACTER_IMAGES[quote.character];
 
@@ -104,10 +94,24 @@ export default function QuoteCard({ quote, showAvatar = true }: Props) {
         <p className="text-white text-base leading-relaxed">
           &ldquo;{quote.text}&rdquo;
         </p>
-        <p className="text-[#666666] text-xs mt-1.5">{attribution}</p>
         {quote.context && (
           <p className="text-[#444444] text-xs mt-1">{quote.context}</p>
         )}
+        <div className="flex flex-wrap gap-1.5 mt-2.5">
+          <span className="inline-flex items-center px-2 py-0.5 rounded bg-[#242424] border border-white/[0.07] text-[#888] text-[10px] font-medium tracking-wide">
+            {quote.character}
+          </span>
+          {quote.season && quote.episode && (
+            <span className="inline-flex items-center px-2 py-0.5 rounded bg-[#242424] border border-white/[0.07] text-[#555] text-[10px] font-medium tracking-wide">
+              S{quote.season} E{quote.episode}
+            </span>
+          )}
+          {quote.episode_title && (
+            <span className="inline-flex items-center px-2 py-0.5 rounded bg-[#242424] border border-white/[0.07] text-[#444] text-[10px] italic">
+              &ldquo;{quote.episode_title}&rdquo;
+            </span>
+          )}
+        </div>
       </div>
 
       {/* Copy button */}

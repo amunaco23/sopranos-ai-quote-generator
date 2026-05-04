@@ -1,5 +1,26 @@
 # sopranos-ai-quote-generator — Releases
 
+## May 4, 2026 — UI polish: border beam, avatar sizes, quote tags, mobile grid
+**Shipped:** 11:00 PM CT
+
+### What shipped
+- Border beam on View All grid hover (mono, 1.5s) + push/press state on character tap
+- Reverted filter row to original red ring — border beam stays on input card + View All only
+- Avatar sizes +15% across all spots: filter row 36→42px, grid 80→92px, hero 72→83px, quote cards 44→51px
+- Quote attribution replaced with styled pill tags: character name + episode (e.g. "S6 E14") + episode title
+- Episode format now reads "S2 E5" with a space instead of "S2E5"
+- View All grid: 3 tight columns on mobile (was 2 due to auto-fill), desktop unchanged
+- Input card border beam: duration and strength tuned (8s, 0.86)
+
+### Stack
+- Modified: `components/SpotlightCharacterMode.tsx` — push state, hover beam settings, avatar sizes, mobile grid class
+- Modified: `components/CharacterAvatars.tsx` — avatar size 36→42px
+- Modified: `components/QuoteCard.tsx` — attribution → pill tags, avatar size 44→51px, S2 E5 format
+- Modified: `components/QuoteInput.tsx` — beam duration/strength tuned
+- Modified: `app/globals.css` — `.character-grid` responsive class (3-col mobile, auto-fill desktop)
+
+---
+
 ## May 4, 2026 — Border beam on input card
 **Shipped:** 12:00 AM CT
 

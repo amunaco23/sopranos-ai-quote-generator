@@ -5,7 +5,7 @@ import { createPortal } from 'react-dom';
 import Image from 'next/image';
 import { CHARACTER_IMAGES, getInitials } from '@/lib/characterData';
 
-const AVATAR_SIZE = 36;
+const AVATAR_SIZE = 42;
 
 function AvatarTooltip({ name, anchorRect }: { name: string; anchorRect: DOMRect }) {
   const GAP = 6;
@@ -74,7 +74,6 @@ function Avatar({
         style={{
           width: AVATAR_SIZE,
           height: AVATAR_SIZE,
-          // NO filter here — filter would clip the box-shadow ring above
           transform: `translateY(${lift}px) scale(${scale})`,
           transformOrigin: 'center bottom',
           transition: 'transform 220ms cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 200ms ease',

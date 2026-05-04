@@ -2,6 +2,7 @@
 
 import { useState, useMemo } from 'react';
 import Image from 'next/image';
+import { BorderBeam } from 'border-beam';
 import QuoteCard from './QuoteCard';
 import { CHARACTER_IMAGES, getInitials } from '@/lib/characterData';
 import { Quote } from '@/lib/types';
@@ -45,19 +46,29 @@ function BackButton({ onClick }: { onClick: () => void }) {
 // ── Internal grid cell ───────────────────────────────────────────────────────
 function CharacterGridCell({ name, onClick }: { name: string; onClick: () => void }) {
   const [hovered, setHovered] = useState(false);
+  const [pressed, setPressed] = useState(false);
   const imgSrc = CHARACTER_IMAGES[name];
   const firstName = getGridFirstName(name);
 
   return (
-    <div className="flex flex-col items-center gap-1.5">
-      <div
-        className={[
-          'rounded-full flex-shrink-0 transition-shadow duration-150',
-          hovered
-            ? 'ring-2 ring-[#C41E1E] ring-offset-2 ring-offset-[#0D0D0D]'
-            : 'ring-1 ring-white/10',
-        ].join(' ')}
-        style={{ width: 80, height: 80 }}
+    <div
+      className="flex flex-col items-center gap-1.5"
+      style={{
+        transform: pressed ? 'scale(0.91)' : 'scale(1)',
+        transition: 'transform 100ms ease',
+      }}
+      onMouseDown={() => setPressed(true)}
+      onMouseUp={() => setPressed(false)}
+      onMouseLeave={() => { setPressed(false); setHovered(false); }}
+    >
+      <BorderBeam
+        size="sm"
+        colorVariant="mono"
+        duration={1.5}
+        active={hovered}
+        borderRadius={46}
+        className={['rounded-full flex-shrink-0', !hovered ? 'ring-1 ring-white/10' : ''].join(' ')}
+        style={{ width: 92, height: 92 }}
         onMouseEnter={() => setHovered(true)}
         onMouseLeave={() => setHovered(false)}
       >
@@ -67,14 +78,14 @@ function CharacterGridCell({ name, onClick }: { name: string; onClick: () => voi
           style={{ filter: 'drop-shadow(0 2px 6px rgba(0,0,0,0.6))' }}
         >
           {imgSrc ? (
-            <Image src={imgSrc} alt={name} width={160} height={160} className="w-full h-full object-cover" />
+            <Image src={imgSrc} alt={name} width={184} height={184} className="w-full h-full object-cover" />
           ) : (
             <div className="w-full h-full flex items-center justify-center bg-[#2a2a2a] text-white text-sm font-semibold">
               {getInitials(name)}
             </div>
           )}
         </button>
-      </div>
+      </BorderBeam>
       <span className="text-[11px] text-[#888] text-center leading-tight">{firstName}</span>
     </div>
   );
@@ -139,7 +150,7 @@ export default function SpotlightCharacterMode({ allCharacters, quoteCounts, all
             </p>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(96px, 1fr))', gap: '1.5rem' }}>
+          <div className="character-grid">
             {allCharacters.map(name => (
               <CharacterGridCell key={name} name={name} onClick={() => handleCharacterTap(name)} />
             ))}
@@ -166,17 +177,23 @@ export default function SpotlightCharacterMode({ allCharacters, quoteCounts, all
                 animationFillMode: 'both',
               }}
             >
-              <div
-                className="flex-shrink-0 rounded-full ring-2 ring-[#C41E1E] ring-offset-2 ring-offset-[#0D0D0D]"
-                style={{ width: 72, height: 72 }}
+              <BorderBeam
+                size="sm"
+                colorVariant="sunset"
+                duration={8}
+                strength={0.86}
+                active={true}
+                borderRadius={42}
+                className="flex-shrink-0 rounded-full"
+                style={{ width: 83, height: 83 }}
               >
                 <div className="w-full h-full rounded-full overflow-hidden">
                   {CHARACTER_IMAGES[selectedChar] ? (
                     <Image
                       src={CHARACTER_IMAGES[selectedChar]}
                       alt={selectedChar}
-                      width={144}
-                      height={144}
+                      width={166}
+                      height={166}
                       className="w-full h-full object-cover"
                     />
                   ) : (
@@ -185,7 +202,7 @@ export default function SpotlightCharacterMode({ allCharacters, quoteCounts, all
                     </div>
                   )}
                 </div>
-              </div>
+              </BorderBeam>
               <div>
                 <p className="text-white text-xl font-semibold leading-tight">{selectedChar}</p>
                 <p className="text-[#555] text-sm mt-1">
