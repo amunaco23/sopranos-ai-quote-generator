@@ -41,15 +41,18 @@ function OnboardingHint() {
 
   return (
     <div className="flex items-center justify-between gap-3 mb-3 px-4 py-2.5 rounded-xl bg-[#1C1C1C] border border-white/5">
-      <p className="text-sm text-[#666] leading-snug">
-        <span className="text-[#999]">Paste anything.</span>{' '}
-        Drop in a topic, mood, situation, or sentence — we'll find the quote.
+      <p className="text-[11px] text-[#666] leading-snug whitespace-nowrap overflow-hidden text-ellipsis">
+        <span className="text-[#999]">What&apos;s the mood?</span>{' '}
+        We got the quote.
       </p>
       <button
         onClick={dismiss}
-        className="flex-shrink-0 text-xs text-[#444] hover:text-white transition-colors px-2 py-1 rounded-md hover:bg-white/5"
+        aria-label="Dismiss"
+        className="flex-shrink-0 text-[#444] hover:text-white transition-colors p-1 rounded-md hover:bg-white/5"
       >
-        Got it
+        <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+          <path d="M2 2l8 8M10 2l-8 8" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round"/>
+        </svg>
       </button>
     </div>
   );
@@ -159,7 +162,7 @@ export default function QuoteInput({ onSubmit, onSurpriseMe, onViewAll, disabled
           disabled={disabled}
           className="flex items-center gap-2 px-5 py-2 rounded-full bg-[#1C1C1C] text-[#777] text-sm hover:text-white hover:bg-[#242424] transition-all disabled:opacity-40 disabled:cursor-not-allowed"
         >
-          <span className="text-xs" style={{ lineHeight: 1, transform: 'translateY(-1px)', display: 'inline-block' }}>✦</span>
+          <span style={{ fontSize: 16, lineHeight: 1, display: 'inline-block', verticalAlign: 'middle' }}>✦</span>
           Surprise Me
         </button>
       </div>

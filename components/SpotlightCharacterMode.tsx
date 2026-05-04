@@ -59,8 +59,6 @@ function CharacterGridCell({ name, onClick, animationDelay = 0 }: { name: string
         animationTimingFunction: 'cubic-bezier(0.34, 1.4, 0.64, 1)',
         animationDelay: `${animationDelay}ms`,
         animationFillMode: 'both',
-        transform: pressed ? 'scale(0.91)' : undefined,
-        transition: 'transform 100ms ease',
       }}
       onMouseDown={() => setPressed(true)}
       onMouseUp={() => setPressed(false)}
@@ -73,7 +71,13 @@ function CharacterGridCell({ name, onClick, animationDelay = 0 }: { name: string
         active={hovered}
         borderRadius={46}
         className={['rounded-full flex-shrink-0', !hovered ? 'ring-1 ring-white/10' : ''].join(' ')}
-        style={{ width: 92, height: 92 }}
+        style={{
+          width: 92,
+          height: 92,
+          transform: pressed ? 'scale(0.88)' : 'scale(1)',
+          transition: pressed ? 'transform 80ms ease' : 'transform 200ms cubic-bezier(0.34, 1.4, 0.64, 1)',
+          boxShadow: pressed ? '0 1px 4px rgba(0,0,0,0.8)' : '0 4px 12px rgba(0,0,0,0.5)',
+        }}
         onMouseEnter={() => setHovered(true)}
         onMouseLeave={() => setHovered(false)}
       >
@@ -152,9 +156,9 @@ export default function SpotlightCharacterMode({ allCharacters, quoteCounts, all
         <div className="max-w-[640px] mx-auto px-4 pt-6 pb-16">
           <div className="relative flex items-center mb-6">
             <BackButton onClick={onClose} />
-            <p className="absolute left-1/2 -translate-x-1/2 text-[#444] text-xs pointer-events-none">
-              <span className="hidden sm:inline">Tap a character to see their quotes</span>
-              <span className="sm:hidden">Tap to see quotes</span>
+            <p className="absolute left-1/2 -translate-x-1/2 text-[#666] text-xs tracking-wide uppercase pointer-events-none whitespace-nowrap">
+              <span className="hidden sm:inline">Tap a character</span>
+              <span className="sm:hidden">Tap a character</span>
             </p>
           </div>
 
