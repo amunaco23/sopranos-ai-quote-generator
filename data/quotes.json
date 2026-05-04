@@ -1239,7 +1239,7 @@
     {
       "id": 97,
       "text": "Sucks to be you. There’s more where that came from!",
-      "character": "AJ Soprano",
+      "character": "Anthony 'A.J.' Soprano Jr.",
       "season": 1,
       "episode": 7,
       "tags": [
@@ -2667,7 +2667,7 @@
     {
       "id": 202,
       "text": "So what? No fuckin ziti now?",
-      "character": "AJ Soprano",
+      "character": "Anthony 'A.J.' Soprano Jr.",
       "season": 1,
       "episode": 1,
       "tags": [
@@ -6422,6 +6422,28 @@
         "family",
         "mental health",
         "health"
+      ]
+    },
+    {
+      "id": 463,
+      "text": "“You realize we’re gonna bomb Iran?”",
+      "character": "Anthony 'A.J.' Soprano Jr.",
+      "season": 6,
+      "episode": 19,
+      "tags": [
+        "politics",
+        "world events",
+        "anxiety",
+        "depression",
+        "doom",
+        "fear",
+        "war",
+        "news",
+        "cnn",
+        "paranoia",
+        "serious",
+        "existential",
+        "current events"
       ]
     }
   ]
