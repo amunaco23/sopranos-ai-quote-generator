@@ -1,5 +1,21 @@
 # sopranos-ai-quote-generator — Releases
 
+## May 4, 2026 — UI polish: push state, hint copy, surprise icon, TAP label
+**Shipped:** 3:00 PM CT
+
+### What shipped
+- View All grid: avatar circles now have a tactile push/spring animation on tap (scale 88%, shadow drop, spring release)
+- "TAP A CHARACTER" label at top of grid — uppercase, letter-spaced, brighter
+- Surprise Me button ✦ icon doubled in size (16px) without changing button height
+- Hint tooltip copy changed to "What's the mood? We got the quote."
+- "Got it" replaced with an × icon to dismiss the hint
+
+### Stack
+- Modified: `components/SpotlightCharacterMode.tsx` — push state on BorderBeam, new TAP A CHARACTER label style
+- Modified: `components/QuoteInput.tsx` — icon size, hint copy, X dismiss button
+
+---
+
 ## May 4, 2026 — Font: Fira Mono site-wide, bold character names
 **Shipped:** 2:00 PM CT
 
