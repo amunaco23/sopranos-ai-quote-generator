@@ -1,5 +1,18 @@
 # sopranos-ai-quote-generator — Releases
 
+## May 5, 2026 — Sticky header in spotlight, hover zoom on View All grid
+**Shipped:** 12:30 AM CT
+
+### What shipped
+- Spotlight view: sticky header animates in from top when hero row scrolls out of view — contains back button, character avatar (32px), and character name with backdrop blur
+- View All grid: hovering a character avatar now scales it to 107% with a spring bounce, deeper shadow, and BorderBeam — makes the grid feel alive
+- Sticky header uses IntersectionObserver on the hero row (threshold 0.1) and renders outside the scroll container so it doesn't affect layout
+
+### Stack
+- Modified: `components/SpotlightCharacterMode.tsx` — extracted `SpotlightView` sub-component with IntersectionObserver + sticky header as absolute sibling; hover scale added to `CharacterGridCell`
+
+---
+
 ## May 5, 2026 — Fix AJ and Hesh missing avatars, display name overrides
 **Shipped:** 12:00 AM CT
 
