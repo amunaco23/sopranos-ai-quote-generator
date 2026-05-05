@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useMemo } from 'react';
+import { useState, useMemo, useRef, useEffect } from 'react';
 import Image from 'next/image';
 import { BorderBeam } from 'border-beam';
 import QuoteCard from './QuoteCard';
@@ -76,9 +76,13 @@ function CharacterGridCell({ name, onClick, animationDelay = 0 }: { name: string
         style={{
           width: 92,
           height: 92,
-          transform: pressed ? 'scale(0.88)' : 'scale(1)',
-          transition: pressed ? 'transform 80ms ease' : 'transform 200ms cubic-bezier(0.34, 1.4, 0.64, 1)',
-          boxShadow: pressed ? '0 1px 4px rgba(0,0,0,0.8)' : '0 4px 12px rgba(0,0,0,0.5)',
+          transform: pressed ? 'scale(0.88)' : hovered ? 'scale(1.07)' : 'scale(1)',
+          transition: pressed ? 'transform 80ms ease' : 'transform 220ms cubic-bezier(0.34, 1.4, 0.64, 1)',
+          boxShadow: pressed
+            ? '0 1px 4px rgba(0,0,0,0.8)'
+            : hovered
+            ? '0 8px 24px rgba(0,0,0,0.7)'
+            : '0 4px 12px rgba(0,0,0,0.5)',
         }}
         onMouseEnter={() => setHovered(true)}
         onMouseLeave={() => setHovered(false)}
@@ -102,13 +106,142 @@ function CharacterGridCell({ name, onClick, animationDelay = 0 }: { name: string
   );
 }
 
+// ── Spotlight view (scroll container + sticky header as siblings) ─────────────
+interface SpotlightViewProps {
+  selectedChar: string;
+  characterQuotes: Quote[];
+  quoteCounts: Record<string, number>;
+  onBack: () => void;
+}
+
+function SpotlightView({ selectedChar, characterQuotes, quoteCounts, onBack }: SpotlightViewProps) {
+  const heroRef = useRef<HTMLDivElement>(null);
+  const [stickyVisible, setStickyVisible] = useState(false);
+  const imgSrc = CHARACTER_IMAGES[selectedChar];
+
+  useEffect(() => {
+    const el = heroRef.current;
+    if (!el) return;
+    const observer = new IntersectionObserver(
+      ([entry]) => setStickyVisible(!entry.isIntersecting),
+      { threshold: 0.1 }
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
+
+  return (
+    <>
+      {/* Scroll container */}
+      <div className="absolute inset-0 overflow-y-auto">
+        <div className="max-w-[640px] mx-auto px-4 pt-6 pb-16">
+          <div className="mb-6">
+            <BackButton onClick={onBack} />
+          </div>
+
+          {/* Hero row */}
+          <div
+            ref={heroRef}
+            className="flex items-center gap-4 mb-6"
+            style={{
+              animationName: 'heroSlideIn',
+              animationDuration: '250ms',
+              animationTimingFunction: 'ease',
+              animationDelay: '0ms',
+              animationFillMode: 'both',
+            }}
+          >
+            <BorderBeam
+              size="sm"
+              colorVariant="sunset"
+              duration={8}
+              strength={0.86}
+              active={true}
+              borderRadius={42}
+              className="flex-shrink-0 rounded-full"
+              style={{ width: 83, height: 83 }}
+            >
+              <div className="w-full h-full rounded-full overflow-hidden">
+                {imgSrc ? (
+                  <Image
+                    src={imgSrc}
+                    alt={selectedChar}
+                    width={166}
+                    height={166}
+                    className="w-full h-full object-cover"
+                  />
+                ) : (
+                  <div className="w-full h-full flex items-center justify-center bg-[#2a2a2a] text-white text-base font-semibold">
+                    {getInitials(selectedChar)}
+                  </div>
+                )}
+              </div>
+            </BorderBeam>
+            <div>
+              <p className="text-white text-xl font-bold leading-tight">{selectedChar}</p>
+              <p className="text-[#555] text-sm mt-1">
+                {quoteCounts[selectedChar] ?? characterQuotes.length} quote{(quoteCounts[selectedChar] ?? characterQuotes.length) !== 1 ? 's' : ''}
+              </p>
+            </div>
+          </div>
+
+          {/* Quote cards */}
+          <div className="space-y-3">
+            {characterQuotes.map((quote, i) => (
+              <div
+                key={quote.id ?? i}
+                style={{
+                  animationName: 'quoteCardIn',
+                  animationDuration: '200ms',
+                  animationTimingFunction: 'ease',
+                  animationDelay: `${250 + i * 50}ms`,
+                  animationFillMode: 'both',
+                }}
+              >
+                <QuoteCard quote={quote} showAvatar={false} />
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      {/* Sticky header — absolute at top of the fixed overlay, outside scroll container */}
+      <div
+        className="absolute top-0 left-0 right-0 z-20 flex items-center gap-3 px-4 border-b border-white/[0.06]"
+        style={{
+          height: 56,
+          backdropFilter: 'blur(16px)',
+          WebkitBackdropFilter: 'blur(16px)',
+          backgroundColor: 'rgba(13,13,13,0.88)',
+          opacity: stickyVisible ? 1 : 0,
+          transform: stickyVisible ? 'translateY(0)' : 'translateY(-100%)',
+          transition: 'opacity 180ms ease, transform 180ms ease',
+          pointerEvents: stickyVisible ? 'auto' : 'none',
+        }}
+      >
+        <BackButton onClick={onBack} />
+        <div className="flex items-center gap-2.5 min-w-0">
+          <div className="w-8 h-8 rounded-full overflow-hidden flex-shrink-0 ring-1 ring-white/10">
+            {imgSrc ? (
+              <Image src={imgSrc} alt={selectedChar} width={64} height={64} className="w-full h-full object-cover" />
+            ) : (
+              <div className="w-full h-full bg-[#2a2a2a] flex items-center justify-center text-white text-xs font-semibold">
+                {getInitials(selectedChar)}
+              </div>
+            )}
+          </div>
+          <span className="text-white text-sm font-bold truncate">{selectedChar}</span>
+        </div>
+      </div>
+    </>
+  );
+}
+
 // ── Main export ──────────────────────────────────────────────────────────────
 export default function SpotlightCharacterMode({ allCharacters, quoteCounts, allQuotes, onClose }: Props) {
-  // All grid/spotlight state lives here — the fixed overlay never unmounts
   const [view, setView] = useState<'grid' | 'spotlight'>('grid');
   const [selectedChar, setSelectedChar] = useState<string | null>(null);
   const [gridExiting, setGridExiting] = useState(false);
-  // key forces SpotlightView to remount (re-run animations) when switching characters
   const [spotlightKey, setSpotlightKey] = useState(0);
 
   const characterQuotes = useMemo(
@@ -122,7 +255,6 @@ export default function SpotlightCharacterMode({ allCharacters, quoteCounts, all
   };
 
   const handleGridAnimationEnd = (e: React.AnimationEvent<HTMLDivElement>) => {
-    // Only respond to the container's own animation, not bubbled child animations
     if (e.target !== e.currentTarget) return;
     if (gridExiting) {
       setView('spotlight');
@@ -138,7 +270,6 @@ export default function SpotlightCharacterMode({ allCharacters, quoteCounts, all
   };
 
   return (
-    // Single fixed overlay — never unmounts during grid↔spotlight transition
     <div className="fixed inset-0 z-50 bg-[#0D0D0D]">
 
       {/* ── Grid view ── */}
@@ -149,7 +280,6 @@ export default function SpotlightCharacterMode({ allCharacters, quoteCounts, all
           animationDuration: '200ms',
           animationTimingFunction: 'ease',
           animationFillMode: 'both',
-          // Hidden behind spotlight when in spotlight view
           visibility: view === 'spotlight' && !gridExiting ? 'hidden' : 'visible',
           pointerEvents: view === 'spotlight' ? 'none' : 'auto',
         }}
@@ -159,8 +289,7 @@ export default function SpotlightCharacterMode({ allCharacters, quoteCounts, all
           <div className="relative flex items-center mb-6">
             <BackButton onClick={onClose} />
             <p className="absolute left-1/2 -translate-x-1/2 text-[#666] text-xs tracking-wide uppercase pointer-events-none whitespace-nowrap">
-              <span className="hidden sm:inline">Tap a character</span>
-              <span className="sm:hidden">Tap a character</span>
+              Tap a character
             </p>
           </div>
 
@@ -177,78 +306,15 @@ export default function SpotlightCharacterMode({ allCharacters, quoteCounts, all
         </div>
       </div>
 
-      {/* ── Spotlight view — rendered on top, animations reset via key ── */}
+      {/* ── Spotlight view ── */}
       {view === 'spotlight' && selectedChar && (
-        <div key={spotlightKey} className="absolute inset-0 overflow-y-auto">
-          <div className="max-w-[640px] mx-auto px-4 pt-6 pb-16">
-            <div className="mb-6">
-              <BackButton onClick={handleBackToGrid} />
-            </div>
-
-            {/* Hero row */}
-            <div
-              className="flex items-center gap-4 mb-6"
-              style={{
-                animationName: 'heroSlideIn',
-                animationDuration: '250ms',
-                animationTimingFunction: 'ease',
-                animationDelay: '0ms',
-                animationFillMode: 'both',
-              }}
-            >
-              <BorderBeam
-                size="sm"
-                colorVariant="sunset"
-                duration={8}
-                strength={0.86}
-                active={true}
-                borderRadius={42}
-                className="flex-shrink-0 rounded-full"
-                style={{ width: 83, height: 83 }}
-              >
-                <div className="w-full h-full rounded-full overflow-hidden">
-                  {CHARACTER_IMAGES[selectedChar] ? (
-                    <Image
-                      src={CHARACTER_IMAGES[selectedChar]}
-                      alt={selectedChar}
-                      width={166}
-                      height={166}
-                      className="w-full h-full object-cover"
-                    />
-                  ) : (
-                    <div className="w-full h-full flex items-center justify-center bg-[#2a2a2a] text-white text-base font-semibold">
-                      {getInitials(selectedChar)}
-                    </div>
-                  )}
-                </div>
-              </BorderBeam>
-              <div>
-                <p className="text-white text-xl font-bold leading-tight">{selectedChar}</p>
-                <p className="text-[#555] text-sm mt-1">
-                  {quoteCounts[selectedChar] ?? characterQuotes.length} quote{(quoteCounts[selectedChar] ?? characterQuotes.length) !== 1 ? 's' : ''}
-                </p>
-              </div>
-            </div>
-
-            {/* Quote cards */}
-            <div className="space-y-3">
-              {characterQuotes.map((quote, i) => (
-                <div
-                  key={quote.id ?? i}
-                  style={{
-                    animationName: 'quoteCardIn',
-                    animationDuration: '200ms',
-                    animationTimingFunction: 'ease',
-                    animationDelay: `${250 + i * 50}ms`,
-                    animationFillMode: 'both',
-                  }}
-                >
-                  <QuoteCard quote={quote} showAvatar={false} />
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
+        <SpotlightView
+          key={spotlightKey}
+          selectedChar={selectedChar}
+          characterQuotes={characterQuotes}
+          quoteCounts={quoteCounts}
+          onBack={handleBackToGrid}
+        />
       )}
     </div>
   );
