@@ -1,5 +1,18 @@
 # sopranos-ai-quote-generator — Releases
 
+## May 5, 2026 — Fix AJ and Hesh missing avatars, display name overrides
+**Shipped:** 12:00 AM CT
+
+### What shipped
+- Fixed AJ Soprano and Hesh Rabkin showing initials instead of photos in View All grid — image map keys now match exact DB character names
+- AJ displays as "AJ" (was "Anthony"), Hesh displays as "Hesh" (was "Herman")
+
+### Stack
+- Modified: `lib/characterData.ts` — corrected keys to `"Anthony 'A.J.' Soprano Jr."` and `"Herman 'Hesh' Rabkin"`
+- Modified: `components/SpotlightCharacterMode.tsx` — added AJ and Hesh display name overrides
+
+---
+
 ## May 4, 2026 — UI polish: push state, hint copy, surprise icon, TAP label
 **Shipped:** 3:00 PM CT
 
