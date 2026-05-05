@@ -21,6 +21,8 @@ const GRID_DISPLAY_NAMES: Record<string, string> = {
   'Big Pussy Bonpensiero': 'Pussy',
   'Dr. Jennifer Melfi': 'Dr. Melfi',
   'Little Carmine Lupertazzi': 'Carmine',
+  "Anthony 'A.J.' Soprano Jr.": 'AJ',
+  "Herman 'Hesh' Rabkin": 'Hesh',
 };
 
 function getGridFirstName(name: string): string {
