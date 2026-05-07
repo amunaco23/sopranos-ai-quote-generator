@@ -1,5 +1,19 @@
 # sopranos-ai-quote-generator — Releases
 
+## May 5, 2026 — ESC key navigation
+**Shipped:** 1:00 AM CT
+
+### What shipped
+- ESC from View All grid → closes overlay, returns to main page
+- ESC from character spotlight → returns to View All grid
+- ESC from main page with search results → clears everything, resets to initial state
+
+### Stack
+- Modified: `components/SpotlightCharacterMode.tsx` — `keydown` listener on `window`, scoped to current view
+- Modified: `app/page.tsx` — `keydown` listener clears results state when browse overlay is closed
+
+---
+
 ## May 5, 2026 — Sticky header in spotlight, hover zoom on View All grid
 **Shipped:** 12:30 AM CT
 
