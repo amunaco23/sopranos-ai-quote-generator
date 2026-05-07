@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useMemo, useRef, useEffect } from 'react';
+import { useState, useMemo, useRef, useEffect, useCallback } from 'react';
 import Image from 'next/image';
 import { BorderBeam } from 'border-beam';
 import QuoteCard from './QuoteCard';
@@ -263,11 +263,22 @@ export default function SpotlightCharacterMode({ allCharacters, quoteCounts, all
     }
   };
 
-  const handleBackToGrid = () => {
+  const handleBackToGrid = useCallback(() => {
     setGridExiting(false);
     setView('grid');
     setSelectedChar(null);
-  };
+  }, []);
+
+  // ESC key navigation
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== 'Escape') return;
+      if (view === 'spotlight') handleBackToGrid();
+      else onClose();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [view, handleBackToGrid, onClose]);
 
   return (
     <div className="fixed inset-0 z-50 bg-[#0D0D0D]">

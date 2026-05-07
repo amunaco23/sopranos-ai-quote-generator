@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useCallback } from 'react';
+import { useState, useCallback, useEffect } from 'react';
 import QuoteInput from '@/components/QuoteInput';
 import QuoteCard from '@/components/QuoteCard';
 import RateLimitToast from '@/components/RateLimitToast';
@@ -122,6 +122,23 @@ export default function Home() {
 
   const handleViewAll = useCallback(() => setBrowseMode('browse'), []);
   const handleCloseGrid = useCallback(() => setBrowseMode('default'), []);
+
+  // ESC on the main page clears results and resets to initial state.
+  // When the overlay is open, SpotlightCharacterMode handles ESC instead.
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== 'Escape' || browseMode === 'browse') return;
+      if (hasSubmitted) {
+        setQuotes([]);
+        setError(null);
+        setHasSubmitted(false);
+        setCharacterMismatch(false);
+        setLastBody(null);
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [browseMode, hasSubmitted]);
 
   return (
     <main className="min-h-screen bg-[#0D0D0D] text-white flex flex-col items-center px-4 pb-16">
