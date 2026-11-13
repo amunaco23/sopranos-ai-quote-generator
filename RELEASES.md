@@ -1,5 +1,16 @@
 # sopranos-ai-quote-generator — Releases
 
+## November 13, 2026 — Dev preview auto-port
+**Shipped:** 4:00 PM CT
+
+### What shipped
+- No user-facing changes
+
+### Stack
+- Modified: `.claude/launch.json` — `autoPort: true` so the dev preview picks a free port when 3000 is taken
+
+---
+
 ## November 13, 2026 — Smarter quote matching
 **Shipped:** 3:55 PM CT
 
