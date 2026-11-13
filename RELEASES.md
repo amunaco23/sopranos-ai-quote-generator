@@ -1,5 +1,24 @@
 # sopranos-ai-quote-generator — Releases
 
+## November 13, 2026 — Smarter quote matching
+**Shipped:** 3:55 PM CT
+
+### What shipped
+- Typed situations now return a fitting quote ~76–78% of the time on a 45-case test set, up from ~11%
+- Fixed: the AI picker was calling a retired Groq model, so every request silently fell back to the top keyword hit
+- Search understands everyday phrasing ("hungover", "got dumped", "stole my lunch") via per-quote "use when" notes and AI query expansion
+- Falls back to a smaller model, then to the top search hit, when Groq rate-limits
+
+### Stack
+- New: `lib/textSearch.ts` — BM25 search with field weights and a light stemmer (replaces substring scoring)
+- New: `data/quote-notes.json` — "use when" + keywords for all 464 quotes, keyed by quote text
+- Modified: `lib/candidateSelector.ts` — blended raw + expanded search, character aliases, top 20 candidates
+- Modified: `lib/groq.ts` — `gpt-oss-20b` query expansion, `gpt-oss-120b` pick with `gpt-oss-20b` fallback, JSON mode, pick by number
+- New: `scripts/generate-notes.ts` (`npm run generate-notes`) — writes notes for new quotes; added to the CSV workflow (needs `GROQ_API_KEY` repo secret)
+- New: `scripts/eval-matching.ts` + `scripts/eval/cases.json` (`npm run eval:matching [-- --e2e]`)
+
+---
+
 ## May 5, 2026 — ESC key navigation
 **Shipped:** 1:00 AM CT
 

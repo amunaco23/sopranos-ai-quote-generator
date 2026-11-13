@@ -1,39 +1,41 @@
 import { Quote } from './types';
+import quotesData from '@/data/quotes.json';
+import notesData from '@/data/quote-notes.json';
+import { Bm25Index, tokenize } from './textSearch';
 
-const STOP_WORDS = new Set([
-  'the', 'a', 'an', 'and', 'or', 'but', 'if', 'to', 'of', 'in', 'on', 'for',
-  'with', 'is', 'are', 'was', 'were', 'be', 'been', 'this', 'that', 'it', 'i',
-  'me', 'my', 'you', 'your', 'he', 'she', 'they', 'we', 'us', 'them', 'his',
-  'her', 'their', 'our', 'do', 'does', 'did', 'not', 'so', 'just', 'like', 'about',
-]);
+// ---------------------------------------------------------------------------
+// Quote notes ("use when" + everyday keywords), keyed by normalized quote text
+// so they survive the CSV → JSON regeneration renumbering ids.
+// ---------------------------------------------------------------------------
 
-const THEME_SYNONYMS: Record<string, string[]> = {
-  money: ['money', 'cash', 'rich', 'broke', 'earn', 'earning', 'pay', 'paid', 'wager', 'business', 'deal'],
-  anger: ['angry', 'mad', 'pissed', 'furious', 'rage', 'annoyed', 'frustrated'],
-  insult: ['insult', 'roast', 'burn', 'make fun', 'disrespect', 'clown', 'idiot', 'stupid'],
-  work: ['work', 'job', 'boss', 'career', 'office', 'earning', 'business'],
-  family: ['family', 'mother', 'father', 'mom', 'dad', 'son', 'daughter', 'wife', 'husband'],
-  food: ['food', 'eat', 'dinner', 'lunch', 'pasta', 'gabagool', 'ziti', 'restaurant'],
-  sadness: ['sad', 'depressed', 'lonely', 'hurt', 'grief', 'miserable', 'rough day'],
-  confidence: ['confident', 'strong', 'boss', 'power', 'alpha', 'respect'],
-  confusion: ['confused', 'lost', 'unclear', 'what happened', 'dont understand'],
-  relationship: ['girlfriend', 'boyfriend', 'wife', 'husband', 'dating', 'love', 'breakup', 'marriage'],
-  religion: ['god', 'catholic', 'church', 'hell', 'sacred', 'religion'],
-  death: ['death', 'die', 'dead', 'killed', 'murder', 'funeral'],
-  loyalty: ['loyal', 'loyalty', 'trust', 'betray', 'betrayal', 'rat'],
-  fear: ['scared', 'afraid', 'fear', 'worried', 'panic'],
-  sex: ['sex', 'horny', 'gay', 'wife', 'girlfriend', 'cheating'],
-  depression: ['depression', 'depressed', 'mental health', 'therapy', 'therapist'],
-  comedy: ['funny', 'joke', 'lol', 'comedy', 'ridiculous'],
-  intimidation: ['threat', 'warning', 'intimidate', 'pressure', 'danger'],
-  identity: ['italian', 'identity', 'who am i', 'culture', 'family'],
-  health: ['sick', 'health', 'doctor', 'cancer', 'weight'],
-};
+export interface QuoteNote {
+  use_when: string;
+  keywords: string[];
+}
+
+export function noteKey(text: string): string {
+  return text.toLowerCase().replace(/[’‘`]/g, "'").replace(/[^a-z0-9]+/g, ' ').trim();
+}
+
+const NOTES = notesData as Record<string, QuoteNote>;
+
+export function getNote(quote: Quote): QuoteNote | undefined {
+  return NOTES[noteKey(quote.text)];
+}
+
+// ---------------------------------------------------------------------------
+// Character aliases — "something from paulie about money"
+// ---------------------------------------------------------------------------
 
 const CHARACTER_ALIASES: Record<string, string> = {
   tony: 'Tony Soprano',
+  'tony soprano': 'Tony Soprano',
+  'tony b': 'Tony Blundetto',
+  blundetto: 'Tony Blundetto',
   paulie: 'Paulie Gualtieri',
+  'paulie walnuts': 'Paulie Gualtieri',
   christopher: 'Christopher Moltisanti',
+  chris: 'Christopher Moltisanti',
   chrissy: 'Christopher Moltisanti',
   carmela: 'Carmela Soprano',
   junior: 'Uncle Junior',
@@ -45,177 +47,171 @@ const CHARACTER_ALIASES: Record<string, string> = {
   johnny: 'Johnny Sack',
   'johnny sack': 'Johnny Sack',
   bobby: 'Bobby Bacala',
+  bacala: 'Bobby Bacala',
   richie: 'Richie Aprile',
   melfi: 'Dr. Jennifer Melfi',
   adriana: 'Adriana La Cerva',
+  ade: 'Adriana La Cerva',
   furio: 'Furio Giunta',
   phil: 'Phil Leotardo',
+  pussy: 'Big Pussy Bonpensiero',
+  'big pussy': 'Big Pussy Bonpensiero',
+  'big pussy bonpensiero': 'Big Pussy Bonpensiero',
+  feech: 'Feech La Manna',
+  vito: 'Vito Spatafore',
+  artie: 'Artie Bucco',
+  carmine: 'Carmine Lupertazzi',
+  meadow: 'Meadow Soprano',
+  aj: "Anthony 'A.J.' Soprano Jr.",
+  'a.j.': "Anthony 'A.J.' Soprano Jr.",
+  hesh: "Herman 'Hesh' Rabkin",
+  patsy: 'Patsy Parisi',
+  livia: 'Livia Soprano',
 };
 
-const HIGH_SIGNAL_TAGS = new Set([
-  'insult', 'anger', 'money', 'family', 'power', 'respect', 'food',
-  'depression', 'intimidation', 'relationship',
-]);
-
-const FALLBACK_TAGS = ['comedy', 'dark humor', 'insult', 'power'];
-
-function tokenize(text: string): string[] {
-  return text
-    .toLowerCase()
-    .replace(/[^a-z0-9\s]/g, ' ')
-    .split(/\s+/)
-    .filter(w => w.length > 0 && !STOP_WORDS.has(w));
-}
-
-function inferThemes(keywords: string[], rawInput: string): string[] {
-  const lower = rawInput.toLowerCase();
-  const themes: Set<string> = new Set();
-  for (const [theme, synonyms] of Object.entries(THEME_SYNONYMS)) {
-    if (synonyms.some(s => keywords.includes(s) || lower.includes(s))) {
-      themes.add(theme);
-    }
-  }
-  return [...themes];
-}
-
-function detectCharacterAlias(rawInput: string): string | null {
-  const lower = rawInput.toLowerCase().trim();
-  // Check multi-word aliases first (longer matches win)
+export function detectCharacter(rawInput: string): string | null {
+  const lower = ` ${rawInput.toLowerCase().replace(/[^a-z.' ]/g, ' ')} `;
   const sorted = Object.entries(CHARACTER_ALIASES).sort((a, b) => b[0].length - a[0].length);
   for (const [alias, fullName] of sorted) {
-    if (lower.includes(alias)) return fullName;
+    if (lower.includes(` ${alias} `) || lower.includes(` ${alias}'s `) || lower.includes(` ${alias}s `)) {
+      return fullName;
+    }
   }
   return null;
 }
 
-function detectEpisodeRef(rawInput: string): { season?: number; episode?: number } | null {
-  const match = rawInput.match(/S(\d+)(?:\s*E(\d+))?/i);
-  if (!match) return null;
-  return { season: parseInt(match[1], 10), episode: match[2] ? parseInt(match[2], 10) : undefined };
-}
+// ---------------------------------------------------------------------------
+// Index (built once per server instance over the full quote list)
+// ---------------------------------------------------------------------------
 
-function scoreQuote(
-  quote: Quote,
-  keywords: string[],
-  themes: string[],
-  characterAlias: string | null,
-  episodeRef: { season?: number; episode?: number } | null
-): number {
-  let score = 0;
-  const tags = (quote.tags ?? []).map(t => t.toLowerCase());
-  const quoteLower = quote.text.toLowerCase();
-  const speakerLower = quote.character.toLowerCase();
+const ALL_QUOTES = quotesData.quotes as Quote[];
 
-  // Character alias boost
-  if (characterAlias && quote.character === characterAlias) score += 20;
+const FIELD_WEIGHTS = { text: 1, tags: 1.2, useWhen: 1.3, keywords: 2 };
 
-  // Episode reference
-  if (episodeRef) {
-    if (episodeRef.season && quote.season === episodeRef.season) {
-      score += 5;
-      if (episodeRef.episode && quote.episode === episodeRef.episode) score += 5;
-    }
-  }
+const index = new Bm25Index(
+  ALL_QUOTES.filter(q => q.id !== undefined).map(q => {
+    const note = getNote(q);
+    return {
+      id: q.id as number,
+      fields: [
+        { text: q.text, weight: FIELD_WEIGHTS.text },
+        { text: (q.tags ?? []).join(' '), weight: FIELD_WEIGHTS.tags },
+        { text: note?.use_when ?? '', weight: FIELD_WEIGHTS.useWhen },
+        { text: (note?.keywords ?? []).join(' '), weight: FIELD_WEIGHTS.keywords },
+      ],
+    };
+  })
+);
 
-  // Theme matches tag
-  for (const theme of themes) {
-    if (tags.includes(theme)) score += 10;
-  }
+const LIGHT_TAGS = new Set(['comedy', 'one-liner', 'crude humor', 'dark humor', 'insult']);
 
-  for (const kw of keywords) {
-    // Exact tag match
-    if (tags.some(t => t === kw)) score += 9;
-    // Exact speaker word match
-    if (speakerLower.split(/\s+/).includes(kw)) score += 8;
-    // Partial tag match
-    else if (tags.some(t => t.includes(kw) || kw.includes(t))) score += 3;
-    // Exact word in quote text
-    const quoteWords = quoteLower.split(/\s+/);
-    if (quoteWords.includes(kw)) score += 4;
-    // Partial match in quote text
-    else if (quoteLower.includes(kw)) score += 2;
-  }
+// ---------------------------------------------------------------------------
+// Candidate selection
+// ---------------------------------------------------------------------------
 
-  // Vague input fallback: comedy/dark humor gets a small boost
-  if (keywords.length === 0) {
-    if (tags.includes('comedy') || tags.includes('dark humor')) score += 2;
-  }
-
-  // High-signal tags passive boost
-  if (tags.some(t => HIGH_SIGNAL_TAGS.has(t))) score += 1;
-
-  return score;
+export interface QueryExpansion {
+  situation?: string;
+  keywords?: string[];
 }
 
 export interface CandidateQuote extends Quote {
   _score?: number;
 }
 
+function shuffle<T>(arr: T[]): T[] {
+  const a = [...arr];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+export function buildQueryTerms(userInput: string, expansion?: QueryExpansion | null): Map<string, number> {
+  const terms = new Map<string, number>();
+  const add = (text: string, weight: number) => {
+    for (const t of tokenize(text)) terms.set(t, Math.max(terms.get(t) ?? 0, weight));
+  };
+  add(userInput, 1);
+  if (expansion?.keywords?.length) add(expansion.keywords.join(' '), 0.6);
+  if (expansion?.situation) add(expansion.situation, 0.35);
+  return terms;
+}
+
 export function selectQuoteCandidates({
   userInput,
   quotes,
-  maxCandidates = 60,
-  minCandidates = 30,
+  expansion,
+  maxCandidates = 20,
+  minCandidates = 15,
 }: {
   userInput: string;
   quotes: Quote[];
+  expansion?: QueryExpansion | null;
   maxCandidates?: number;
   minCandidates?: number;
 }): CandidateQuote[] {
-  const keywords = tokenize(userInput);
-  const themes = inferThemes(keywords, userInput);
-  const characterAlias = detectCharacterAlias(userInput);
-  const episodeRef = detectEpisodeRef(userInput);
-
-  // Score all quotes
-  const scored: CandidateQuote[] = quotes.map(q => ({
-    ...q,
-    _score: scoreQuote(q, keywords, themes, characterAlias, episodeRef),
-  }));
-
-  // Sort by score descending
-  scored.sort((a, b) => (b._score ?? 0) - (a._score ?? 0));
-
-  // Take positively scored quotes up to maxCandidates
-  let candidates = scored.filter(q => (q._score ?? 0) > 0).slice(0, maxCandidates);
-
-  // Fill up to minCandidates if needed
-  if (candidates.length < minCandidates) {
-    const candidateIds = new Set(candidates.map(q => q.id));
-    const remaining = scored.filter(q => !candidateIds.has(q.id));
-
-    // Fill from fallback tag pools first
-    const fallbackPool: CandidateQuote[] = [];
-    for (const tag of FALLBACK_TAGS) {
-      for (const q of remaining) {
-        if ((q.tags ?? []).map(t => t.toLowerCase()).includes(tag) && !new Set(fallbackPool.map(x => x.id)).has(q.id)) {
-          fallbackPool.push(q);
-        }
-      }
-    }
-
-    // Then random from the rest
-    const fallbackIds = new Set(fallbackPool.map(q => q.id));
-    const randomPool = remaining.filter(q => !fallbackIds.has(q.id)).sort(() => Math.random() - 0.5);
-
-    const fill = [...fallbackPool, ...randomPool];
-    const needed = minCandidates - candidates.length;
-    candidates = [...candidates, ...fill.slice(0, needed)];
+  const allowed = new Map(quotes.filter(q => q.id !== undefined).map(q => [q.id as number, q]));
+  // Blend a plain search of what they typed with the AI-expanded search, each
+  // normalized to 0..1, so expansion can add good matches but never bury the
+  // ones the literal words already found.
+  const normalize = (m: Map<number, number>) => {
+    const max = Math.max(0, ...m.values());
+    return new Map([...m].map(([id, v]) => [id, max ? v / max : 0]));
+  };
+  const raw = normalize(index.search(buildQueryTerms(userInput)));
+  const scores = new Map(raw);
+  if (expansion?.keywords?.length || expansion?.situation) {
+    const expanded = normalize(index.search(buildQueryTerms(userInput, expansion)));
+    for (const [id, v] of expanded) scores.set(id, (scores.get(id) ?? 0) + v);
   }
 
-  // Deduplicate by text
+  const character = detectCharacter(userInput);
+  const scored: CandidateQuote[] = [];
+  for (const [id, quote] of allowed) {
+    let score = scores.get(id) ?? 0;
+    if (character && quote.character === character) score = score * 1.5 + 0.5;
+    if (score > 0) scored.push({ ...quote, _score: score });
+  }
+  scored.sort((a, b) => (b._score ?? 0) - (a._score ?? 0));
+
+  // Dedupe near-identical quotes (the database has a few duplicates)
   const seen = new Set<string>();
-  const deduped = candidates.filter(q => {
-    if (seen.has(q.text)) return false;
-    seen.add(q.text);
+  let candidates = scored.filter(q => {
+    const k = noteKey(q.text);
+    if (seen.has(k)) return false;
+    seen.add(k);
     return true;
   });
 
-  return deduped.slice(0, maxCandidates);
+  // Make sure a named character gets a fair showing
+  if (character) {
+    const own = candidates.filter(q => q.character === character);
+    const rest = candidates.filter(q => q.character !== character);
+    candidates = [...own.slice(0, Math.ceil(maxCandidates * 0.6)), ...rest, ...own.slice(Math.ceil(maxCandidates * 0.6))];
+  }
+
+  candidates = candidates.slice(0, maxCandidates);
+
+  // Vague input ("bad day", "make me laugh"): pad with crowd-pleasers
+  if (candidates.length < minCandidates) {
+    const have = new Set(candidates.map(q => noteKey(q.text)));
+    const pool = [...allowed.values()].filter(q => !have.has(noteKey(q.text)));
+    const light = shuffle(
+      pool.filter(q => (character ? q.character === character : true) && (q.tags ?? []).some(t => LIGHT_TAGS.has(t)))
+    );
+    const other = shuffle(pool.filter(q => !light.includes(q)));
+    for (const q of [...light, ...other]) {
+      if (candidates.length >= minCandidates) break;
+      candidates.push({ ...q, _score: 0 });
+    }
+  }
+
+  return candidates;
 }
 
 export function getTopCandidates(candidates: CandidateQuote[], n = 5) {
   return candidates
     .slice(0, n)
-    .map(q => ({ score: q._score, quote: q.text.slice(0, 60), speaker: q.character }));
+    .map(q => ({ score: Number((q._score ?? 0).toFixed(2)), quote: q.text.slice(0, 60), speaker: q.character }));
 }

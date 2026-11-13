@@ -23,8 +23,16 @@ jobs:
 
       - run: npm run convert-csv -- data/quotes.csv
 
+      # Write "use when" notes for new quotes so text matching can find them.
+      # Needs a GROQ_API_KEY repository secret; skipped harmlessly without one.
+      - name: Generate notes for new quotes
+        run: npm run generate-notes
+        continue-on-error: true
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+
       - name: Commit updated quotes.json
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: 'chore: regenerate quotes.json from CSV'
-          file_pattern: data/quotes.json
+          file_pattern: data/quotes.json data/quote-notes.json

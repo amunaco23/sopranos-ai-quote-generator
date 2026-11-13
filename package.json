@@ -7,7 +7,9 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "convert-csv": "tsx scripts/convert-csv.ts"
+    "convert-csv": "tsx scripts/convert-csv.ts",
+    "eval:matching": "tsx scripts/eval-matching.ts",
+    "generate-notes": "tsx scripts/generate-notes.ts"
   },
   "dependencies": {
     "border-beam": "^1.0.1",
