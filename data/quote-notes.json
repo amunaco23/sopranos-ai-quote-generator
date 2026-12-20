@@ -1817,6 +1817,30 @@
       "employees"
     ]
   },
+  "i don t stick my beak in": {
+    "use_when": "When someone is prying into your affairs or you need to set a clear boundary and tell them to stay out of it.",
+    "keywords": [
+      "nosy",
+      "meddling",
+      "mind your own business",
+      "stay out",
+      "keep out",
+      "personal space",
+      "privacy",
+      "don't interfere",
+      "boundaries",
+      "respect",
+      "not my problem",
+      "stop asking",
+      "keep your distance",
+      "hands off",
+      "stop being nosy",
+      "stop meddling",
+      "don't get involved",
+      "stay out of it",
+      "leave me alone"
+    ]
+  },
   "i don t want another dog": {
     "use_when": "Grieving a pet and someone suggests getting a new one; refusing a replacement after a loss.",
     "keywords": [
@@ -1921,22 +1945,6 @@
       "drop him"
     ]
   },
-  "i get it he drives a lincoln so what": {
-    "use_when": "Someone is bragging about their car or status and you're unimpressed; so what, who cares.",
-    "keywords": [
-      "so what",
-      "who cares",
-      "bragging",
-      "flexing",
-      "unimpressed",
-      "fancy car",
-      "new car",
-      "show off",
-      "big deal",
-      "status symbol",
-      "rich neighbor"
-    ]
-  },
   "i get it": {
     "use_when": "Someone keeps over-explaining, nagging or repeating the same point; you understand already, stop lecturing.",
     "keywords": [
@@ -1953,6 +1961,22 @@
       "shut up",
       "heard you",
       "frustrated"
+    ]
+  },
+  "i get it he drives a lincoln so what": {
+    "use_when": "Someone is bragging about their car or status and you're unimpressed; so what, who cares.",
+    "keywords": [
+      "so what",
+      "who cares",
+      "bragging",
+      "flexing",
+      "unimpressed",
+      "fancy car",
+      "new car",
+      "show off",
+      "big deal",
+      "status symbol",
+      "rich neighbor"
     ]
   },
   "i got fuckin johnnie cochran right here for you": {
@@ -3125,6 +3149,22 @@
       "family"
     ]
   },
+  "is nothing sacred": {
+    "use_when": "Someone disrespected something you consider untouchable — your food, your seat, your parking spot, your team, your family; outrage at an insult.",
+    "keywords": [
+      "disrespect",
+      "sacred",
+      "outrage",
+      "how dare",
+      "offended",
+      "insult",
+      "nothing is sacred",
+      "my wife",
+      "crossed a line",
+      "appalled",
+      "violated"
+    ]
+  },
   "is nothing sacred what happened to this thing we bend more rules than the catholic church": {
     "use_when": "Complaining that standards, traditions or rules have totally gone out the window; nothing is respected anymore and everybody cuts corners.",
     "keywords": [
@@ -3141,22 +3181,6 @@
       "whats the world coming to",
       "outrage",
       "principles"
-    ]
-  },
-  "is nothing sacred": {
-    "use_when": "Someone disrespected something you consider untouchable — your food, your seat, your parking spot, your team, your family; outrage at an insult.",
-    "keywords": [
-      "disrespect",
-      "sacred",
-      "outrage",
-      "how dare",
-      "offended",
-      "insult",
-      "nothing is sacred",
-      "my wife",
-      "crossed a line",
-      "appalled",
-      "violated"
     ]
   },
   "isaac newton invented gravity cause some asshole hit him with an apple": {
@@ -5380,6 +5404,31 @@
       "manic"
     ]
   },
+  "the coffee with the fucking chicory": {
+    "use_when": "When you’re annoyed by a coffee that tastes off or you want to vent about a messed‑up drink order.",
+    "keywords": [
+      "coffee",
+      "chicory",
+      "bad coffee",
+      "tasting weird",
+      "bitter",
+      "wrong order",
+      "coffee sucks",
+      "caffeine",
+      "morning drink",
+      "coffee complaint",
+      "frustrated",
+      "annoyed",
+      "taste off",
+      "gross coffee",
+      "bad brew",
+      "coffee shop",
+      "order messed up",
+      "coffee flavor",
+      "coffee rant",
+      "coffee disappointment"
+    ]
+  },
   "the fact that you would even say this in front of an outsider is amazing to me jesus christ some loyalty": {
     "use_when": "A family member embarrassed you or aired dirty laundry in front of a guest, date or outsider; where's the loyalty?",
     "keywords": [
@@ -6956,23 +7005,6 @@
       "my space"
     ]
   },
-  "you don t understand we can t send him to military school how are we gonna save this kid": {
-    "use_when": "A parent panicking about a troubled or lazy kid and running out of ideas; desperate about how to straighten out their teenager.",
-    "keywords": [
-      "my kid",
-      "teenager",
-      "parenting",
-      "troubled son",
-      "military school",
-      "worried parent",
-      "out of options",
-      "kid is lazy",
-      "discipline",
-      "desperate",
-      "what do i do",
-      "failing school"
-    ]
-  },
   "you don t understand": {
     "use_when": "Nobody gets what you're going through; trying to explain something and people just don't get it; feeling misunderstood.",
     "keywords": [
@@ -6988,6 +7020,23 @@
       "not understood",
       "annoyed",
       "exasperated"
+    ]
+  },
+  "you don t understand we can t send him to military school how are we gonna save this kid": {
+    "use_when": "A parent panicking about a troubled or lazy kid and running out of ideas; desperate about how to straighten out their teenager.",
+    "keywords": [
+      "my kid",
+      "teenager",
+      "parenting",
+      "troubled son",
+      "military school",
+      "worried parent",
+      "out of options",
+      "kid is lazy",
+      "discipline",
+      "desperate",
+      "what do i do",
+      "failing school"
     ]
   },
   "you either deliver that prick to my door or i will rain a shitstorm down on you and your family like you have never fucking seen": {
@@ -7446,6 +7495,23 @@
       "workout"
     ]
   },
+  "you re looking at them": {
+    "use_when": "Someone asks where the real ones, the tough guys, or the experts are, and you point at yourself; Italian-American pride.",
+    "keywords": [
+      "right here",
+      "me",
+      "italian pride",
+      "tough guy",
+      "proud",
+      "the real deal",
+      "confidence",
+      "who's the best",
+      "heritage",
+      "bragging",
+      "standing here",
+      "you're looking at"
+    ]
+  },
   "you re looking at them asshole": {
     "use_when": "Someone asks who's responsible, who's the best, or where the real ones are, and you're pointing at yourself with attitude.",
     "keywords": [
@@ -7462,23 +7528,6 @@
       "answer",
       "proud",
       "standing here"
-    ]
-  },
-  "you re looking at them": {
-    "use_when": "Someone asks where the real ones, the tough guys, or the experts are, and you point at yourself; Italian-American pride.",
-    "keywords": [
-      "right here",
-      "me",
-      "italian pride",
-      "tough guy",
-      "proud",
-      "the real deal",
-      "confidence",
-      "who's the best",
-      "heritage",
-      "bragging",
-      "standing here",
-      "you're looking at"
     ]
   },
   "you re not gonna believe this he killed 16 czechoslovakians guy was an interior decorator his house looked like shit": {

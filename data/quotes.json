@@ -6458,6 +6458,34 @@
         "humor",
         "hero"
       ]
+    },
+    {
+      "id": 465,
+      "text": "I don't stick my beak in.",
+      "character": "Johnny Sack",
+      "season": 3,
+      "episode": 13,
+      "tags": [
+        "mob protocol",
+        "boundaries",
+        "respect",
+        "business",
+        "one-liner"
+      ]
+    },
+    {
+      "id": 466,
+      "text": "The coffee with the fucking chicory...",
+      "character": "Johnny Sack",
+      "season": 6,
+      "episode": 10,
+      "tags": [
+        "comedy",
+        "food",
+        "frustration",
+        "crude humor",
+        "one-liner"
+      ]
     }
   ]
 }
